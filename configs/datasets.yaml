@@ -1,0 +1,36 @@
+# Section 3.1, Table 2. Shapes are [sections, height, width].
+lucchi: &lucchi
+  files:
+    train: {images: training.tif, masks: training_groundtruth.tif}
+    test: {images: testing.tif, masks: testing_groundtruth.tif}
+  train_shape: [165, 768, 1024]
+  test_shape: [165, 768, 1024]
+  foreground: [1, 255]
+  ignore: []
+lucchi_pp:
+  <<: *lucchi
+  files: &folders
+    train: {images: Train_In, masks: Train_Out}
+    test: {images: Test_In, masks: Test_Out}
+
+kasthuri: &kasthuri
+  files: *folders
+  train_shape: [85, 1613, 1463]
+  test_shape: [75, 1553, 1334]
+  foreground: [1, 255]
+  ignore: [2]
+kasthuri_pp:
+  <<: *kasthuri
+
+mitoem_r: &mitoem
+  train_shape: [400, 4096, 4096]
+  validation_shape: [100, 4096, 4096]
+  validation_sections: [400, 500]
+mitoem_h:
+  <<: *mitoem
+  # The original single-section reference read the full padded image stack.
+  padded_input:
+    experiment: mitoem_k0
+    seed_role: reference
+    padding_zyx: [20, 512, 512]
+    offset_zyx: [0, 0, 0]

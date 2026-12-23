@@ -1,0 +1,46 @@
+# Sections 4.2–4.8. Each variant changes only the fields shown.
+reference: {model: residual_unet, k: 3, repeated_center: false, modules: []}
+benchmarks: [lucchi, kasthuri, lucchi_pp, kasthuri_pp]
+sources: [lucchi, kasthuri]
+targets: [mitoem_r, mitoem_h]
+
+benchmark:
+  k0: {k: 0}
+  k1: {k: 1, sources_only: true}
+  k2: {k: 2, sources_only: true}
+  k3: {additional_seeds_on_sources: true}
+  repeated_center: {repeated_center: true}
+  unet: {model: unet}
+  unet_plus_plus: {model: unet_plus_plus}
+  deeplabv3: {model: deeplabv3}
+  nnunet: {model: nnunet, k: 0}
+
+transfer:
+  transfer_k0: {k: 0}
+  transfer_k3: {}
+
+mitoem:
+  mitoem_k0: {k: 0}
+  mitoem_k3: {}
+
+ablation_fold: 0
+ablation:
+  flips_rotations: {disable: [affine, intensity, clahe]}
+  no_affine: {disable: [affine]}
+  no_clahe: {disable: [clahe]}
+  no_intensity: {disable: [intensity, clahe]}
+  no_augmentation: {disable: [horizontal, vertical, rot90, affine, intensity, clahe]}
+  # Each mapping replaces the entire reference loss.
+  bce: {weights: {bce: 1.0}}
+  dice: {weights: {dice: 1.0}}
+  tversky: {weights: {tversky: 1.0}}
+  bce_dice: {weights: {bce: 1.0, dice: 1.0}}
+  bce_tversky: {weights: {bce: 1.0, tversky: 1.0}}
+  dice_tversky: {weights: {dice: 1.0, tversky: 1.0}}
+  aspp: {modules: [aspp]}
+  ag: {modules: [ag]}
+  sk: {modules: [sk]}
+  aspp_ag: {modules: [aspp, ag]}
+  sk_aspp: {modules: [sk, aspp]}
+  sk_ag: {modules: [sk, ag]}
+  sk_aspp_ag: {modules: [sk, aspp, ag]}

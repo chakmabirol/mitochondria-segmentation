@@ -1,0 +1,111 @@
+# Sections 3.2–3.8 and 4.1–4.3. Custom models unless otherwise specified.
+seeds:
+  reference: 1337
+  additional: [2027, 3407]
+  fold_multiplier: 100003
+  cublas_workspace: ":4096:8"
+
+splits:
+  folds: 5
+  embargo_radius: 3
+  inner_fraction: 0.10
+  inner_seed: 1337
+  inner_fold_multiplier: 1009
+
+normalization: {percentiles: [1, 99], epsilon: 1.0e-6}
+sampling:
+  probabilities: {component: 0.25, boundary: 0.15, foreground: 0.35, valid: 0.25}
+  coordinate_limits: {component: 4000, boundary: 20000, foreground: 20000, valid: 30000}
+
+augmentation:
+  probabilities: {horizontal: 0.5, vertical: 0.5, rot90: 0.75, affine: 0.35, intensity: 1.0, clahe: 0.25}
+  affine: {degrees: 12, scale: [0.90, 1.10], translation_fraction: 0.05}
+  intensity: {brightness_shift: 0.02, contrast: [0.90, 1.10]}
+  clahe: {clip_limit: 2.0, grid: [8, 8]}
+
+network:
+  widths: [32, 64, 128, 256, 512]
+  group_norm: {groups: 32, epsilon: 1.0e-5}
+  sk: {stages: 3, kernels: [3, 5], reduction: 8}
+  aspp: {rates: [1, 2, 4], filters: 128}
+  ag: {widths: [16, 32, 64, 128]}
+  deeplabv3: {blocks: [3, 4, 6, 3], rates: [6, 12, 18], dropout: 0.1}
+
+loss:
+  weights: {bce: 1.0, dice: 1.0, tversky: 0.35}
+  tversky_fp: 0.60
+  tversky_fn: 0.40
+  smoothing: 1.0e-6
+
+training:
+  patch_size: 256
+  batch_size: 6
+  epochs: 100
+  steps_per_epoch: 250
+  adam: {clipnorm: 1.0}
+  warmup_epochs: 5
+  peak_lr: 0.0002
+  minimum_lr: 1.0e-6
+  ema_decay: 0.999
+  checkpoint_checks: {first_epochs: 10, interval: 10, last_epochs: 10}
+  checkpoint_score: pooled_iou
+  checkpoint_tta: flip4
+  early_stopping: {patience: 20, min_delta: 0.0001}
+
+inference:
+  tile_size: 256
+  stride: 64
+  batch_size: 4
+  test_batch_size: 8
+  gaussian_sigma_divisor: 6.0
+  minimum_weight: 0.001
+  logit_clip: 40.0
+  tta: flip4
+
+semantic:
+  thresholds: {start: 0.10, stop: 0.90, step: 0.005}
+  tie_center: 0.5
+  iou_epsilon: 1.0e-7
+  cleanup: {neighbors: 4, opening: 1, closing: 1, min_pixels: 256, fill_holes: false}
+
+instance:
+  thresholds: {start: 0.40, stop: 0.75, step: 0.05}
+  min_pixels: [0, 128, 256, 384]
+  opening: [0, 1]
+  closing: [0, 1, 2]
+  fill_holes: true
+  label_neighbors: 8
+  morphology_neighbors: 4
+  match_iou: 0.5
+  objective: {pq: 0.75, aji_plus: 0.25}
+
+memory_sample_seconds: 1.0
+
+# Section 4.2.2. All section ranges are zero-based and half-open.
+mitoem:
+  fitting: [0, 334]
+  inner_validation: [340, 400]
+  inner_step: 5
+  stride: 128
+  sampling: {foreground_attempt: 0.75, grid_step: 8, max_points: 4000, jitter_fraction: 0.25}
+  training:
+    batch_size: 2
+    epochs: 150
+    steps_per_epoch: 350
+    checkpoint_score: mean_section_iou
+    checkpoint_tta: none
+    early_stopping: null
+
+# Section 4.2.1. Native 2D planning determines batch size and patch size.
+nnunet:
+  dataset_id: 901
+  gpu_memory_target_gb: 8.0
+  workers: 2
+  preprocess_processes: 2
+  cpu_threads: 2
+  epochs: 100
+  iterations_per_epoch: 250
+  validation_iterations: 32
+  checkpoint: checkpoint_final
+  tile_step: 0.5
+  mirroring: true

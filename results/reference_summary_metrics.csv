@@ -1,0 +1,1097 @@
+result_id,table,dataset,experiment,evaluation,metric,operation,operands,scale,unit,value,manuscript_value,display_decimals
+S0001,4,lucchi,k0,cross_validation,dice,value,Rcfa05bee606348.dice,100,percent,94.0859420684376,94.09,2
+S0002,4,lucchi,k0,cross_validation,pooled_delta_dice,difference,Rcfa05bee606348.dice Rcfa05bee606348.dice,100,percentage_points,0.0,0.00,2
+S0003,4,lucchi,k0,cross_validation,equal_fold_delta_dice,paired_mean_difference,R9ea293d43f6c3b.dice R9ea293d43f6c3b.dice R38f8aa71267174.dice R38f8aa71267174.dice Rf2b0bb4efe5ecb.dice Rf2b0bb4efe5ecb.dice Rbdf6a32f2d62c2.dice Rbdf6a32f2d62c2.dice R83a1701d2fc420.dice R83a1701d2fc420.dice,100,percentage_points,0.0,0.00,2
+S0004,4,lucchi,k0,official_test_ensemble,dice,value,Rd6f6de75ecef44.dice,100,percent,93.33965865305105,93.34,2
+S0005,4,lucchi,k0,official_test_ensemble,delta_dice,difference,Rd6f6de75ecef44.dice Rd6f6de75ecef44.dice,100,percentage_points,0.0,0.00,2
+S0006,4,lucchi,k0,cross_validation,iou,value,Rcfa05bee606348.iou,100,percent,88.83234568279154,88.83,2
+S0007,4,lucchi,k0,cross_validation,pooled_delta_iou,difference,Rcfa05bee606348.iou Rcfa05bee606348.iou,100,percentage_points,0.0,0.00,2
+S0008,4,lucchi,k0,cross_validation,equal_fold_delta_iou,paired_mean_difference,R9ea293d43f6c3b.iou R9ea293d43f6c3b.iou R38f8aa71267174.iou R38f8aa71267174.iou Rf2b0bb4efe5ecb.iou Rf2b0bb4efe5ecb.iou Rbdf6a32f2d62c2.iou Rbdf6a32f2d62c2.iou R83a1701d2fc420.iou R83a1701d2fc420.iou,100,percentage_points,0.0,0.00,2
+S0009,4,lucchi,k0,official_test_ensemble,iou,value,Rd6f6de75ecef44.iou,100,percent,87.51111938544445,87.51,2
+S0010,4,lucchi,k0,official_test_ensemble,delta_iou,difference,Rd6f6de75ecef44.iou Rd6f6de75ecef44.iou,100,percentage_points,0.0,0.00,2
+S0011,4,lucchi,k0,official_test_fold_models,dice_mean,mean,R1e360a6a6e0fcc.dice R53222dd34f99cf.dice R764c0e96423af0.dice Rce353ab3447bb1.dice R96e1f015a8ea09.dice,100,percent,93.12890630998214,93.13,2
+S0012,4,lucchi,k0,official_test_fold_models,dice_sample_sd,sample_sd,R1e360a6a6e0fcc.dice R53222dd34f99cf.dice R764c0e96423af0.dice Rce353ab3447bb1.dice R96e1f015a8ea09.dice,100,percentage_points,0.675918620829118,0.68,2
+S0013,4,lucchi,k3,cross_validation,dice,value,R75683af62a4868.dice,100,percent,94.11704518599265,94.12,2
+S0014,4,lucchi,k3,cross_validation,pooled_delta_dice,difference,R75683af62a4868.dice Rcfa05bee606348.dice,100,percentage_points,0.031103117555053572,+0.03,2
+S0015,4,lucchi,k3,cross_validation,equal_fold_delta_dice,paired_mean_difference,R1004456de0b747.dice R9ea293d43f6c3b.dice R494d22f6198785.dice R38f8aa71267174.dice R4f606d2ad8426f.dice Rf2b0bb4efe5ecb.dice Rdd35ce7e97d247.dice Rbdf6a32f2d62c2.dice Rdcaf9df256724d.dice R83a1701d2fc420.dice,100,percentage_points,-0.096366471347753,-0.10,2
+S0016,4,lucchi,k3,official_test_ensemble,dice,value,R3aceea4f3c13eb.dice,100,percent,93.66884135554491,93.67,2
+S0017,4,lucchi,k3,official_test_ensemble,delta_dice,difference,R3aceea4f3c13eb.dice Rd6f6de75ecef44.dice,100,percentage_points,0.3291827024938687,+0.33,2
+S0018,4,lucchi,k3,cross_validation,iou,value,R75683af62a4868.iou,100,percent,88.88781518358404,88.89,2
+S0019,4,lucchi,k3,cross_validation,pooled_delta_iou,difference,R75683af62a4868.iou Rcfa05bee606348.iou,100,percentage_points,0.055469500792504345,+0.06,2
+S0020,4,lucchi,k3,cross_validation,equal_fold_delta_iou,paired_mean_difference,R1004456de0b747.iou R9ea293d43f6c3b.iou R494d22f6198785.iou R38f8aa71267174.iou R4f606d2ad8426f.iou Rf2b0bb4efe5ecb.iou Rdd35ce7e97d247.iou Rbdf6a32f2d62c2.iou Rdcaf9df256724d.iou R83a1701d2fc420.iou,100,percentage_points,-0.12929534718759017,-0.13,2
+S0021,4,lucchi,k3,official_test_ensemble,iou,value,R3aceea4f3c13eb.iou,100,percent,88.09162107294458,88.09,2
+S0022,4,lucchi,k3,official_test_ensemble,delta_iou,difference,R3aceea4f3c13eb.iou Rd6f6de75ecef44.iou,100,percentage_points,0.5805016875001234,+0.58,2
+S0023,4,lucchi,k3,official_test_fold_models,dice_mean,mean,R1dd88018df543a.dice R63a7da9b00ff5d.dice Reb43092ac23b20.dice R640b7d88e325ac.dice R424dee9b48f5ff.dice,100,percent,93.49925946785798,93.50,2
+S0024,4,lucchi,k3,official_test_fold_models,dice_sample_sd,sample_sd,R1dd88018df543a.dice R63a7da9b00ff5d.dice Reb43092ac23b20.dice R640b7d88e325ac.dice R424dee9b48f5ff.dice,100,percentage_points,0.34730772733666476,0.35,2
+S0025,4,lucchi,repeated_center,cross_validation,dice,value,R88e1b4430a6f5d.dice,100,percent,94.27764107016685,94.28,2
+S0026,4,lucchi,repeated_center,cross_validation,pooled_delta_dice,difference,R88e1b4430a6f5d.dice Rcfa05bee606348.dice,100,percentage_points,0.1916990017292508,+0.19,2
+S0027,4,lucchi,repeated_center,cross_validation,equal_fold_delta_dice,paired_mean_difference,Rb8fbb2d018642a.dice R9ea293d43f6c3b.dice Rca38ac89bddc6b.dice R38f8aa71267174.dice R822a7ca38f0deb.dice Rf2b0bb4efe5ecb.dice R375c65e1ff3f90.dice Rbdf6a32f2d62c2.dice R68e379cd428040.dice R83a1701d2fc420.dice,100,percentage_points,0.2892670950870113,+0.29,2
+S0028,4,lucchi,repeated_center,official_test_ensemble,dice,value,Rb55480205aff30.dice,100,percent,93.60518600746973,93.61,2
+S0029,4,lucchi,repeated_center,official_test_ensemble,delta_dice,difference,Rb55480205aff30.dice Rd6f6de75ecef44.dice,100,percentage_points,0.265527354418682,+0.27,2
+S0030,4,lucchi,repeated_center,cross_validation,iou,value,R88e1b4430a6f5d.iou,100,percent,89.17474224420017,89.17,2
+S0031,4,lucchi,repeated_center,cross_validation,pooled_delta_iou,difference,R88e1b4430a6f5d.iou Rcfa05bee606348.iou,100,percentage_points,0.34239656140864216,+0.34,2
+S0032,4,lucchi,repeated_center,cross_validation,equal_fold_delta_iou,paired_mean_difference,Rb8fbb2d018642a.iou R9ea293d43f6c3b.iou Rca38ac89bddc6b.iou R38f8aa71267174.iou R822a7ca38f0deb.iou Rf2b0bb4efe5ecb.iou R375c65e1ff3f90.iou Rbdf6a32f2d62c2.iou R68e379cd428040.iou R83a1701d2fc420.iou,100,percentage_points,0.4952684791271378,+0.50,2
+S0033,4,lucchi,repeated_center,official_test_ensemble,iou,value,Rb55480205aff30.iou,100,percent,87.97908703899941,87.98,2
+S0034,4,lucchi,repeated_center,official_test_ensemble,delta_iou,difference,Rb55480205aff30.iou Rd6f6de75ecef44.iou,100,percentage_points,0.46796765355496817,+0.47,2
+S0035,4,lucchi,repeated_center,official_test_fold_models,dice_mean,mean,R2e5d5caf332153.dice R6a2ef78d3ce52d.dice R17b284231c504b.dice Rc299fa5ac8c9f6.dice R2493a7071112bd.dice,100,percent,93.32353251371111,93.32,2
+S0036,4,lucchi,repeated_center,official_test_fold_models,dice_sample_sd,sample_sd,R2e5d5caf332153.dice R6a2ef78d3ce52d.dice R17b284231c504b.dice Rc299fa5ac8c9f6.dice R2493a7071112bd.dice,100,percentage_points,0.36907836383522086,0.37,2
+S0037,4,kasthuri,k0,cross_validation,dice,value,Ra7a4c4646b0c07.dice,100,percent,94.00484500270025,94.00,2
+S0038,4,kasthuri,k0,cross_validation,pooled_delta_dice,difference,Ra7a4c4646b0c07.dice Ra7a4c4646b0c07.dice,100,percentage_points,0.0,0.00,2
+S0039,4,kasthuri,k0,cross_validation,equal_fold_delta_dice,paired_mean_difference,Ra3f7fbb84933ea.dice Ra3f7fbb84933ea.dice Rca830d3c9db4d4.dice Rca830d3c9db4d4.dice Rdef7687d2b3849.dice Rdef7687d2b3849.dice R42509490bab295.dice R42509490bab295.dice Rd53e8d0b35537a.dice Rd53e8d0b35537a.dice,100,percentage_points,0.0,0.00,2
+S0040,4,kasthuri,k0,official_test_ensemble,dice,value,R9a0d745142d8cf.dice,100,percent,92.62050990043839,92.62,2
+S0041,4,kasthuri,k0,official_test_ensemble,delta_dice,difference,R9a0d745142d8cf.dice R9a0d745142d8cf.dice,100,percentage_points,0.0,0.00,2
+S0042,4,kasthuri,k0,cross_validation,iou,value,Ra7a4c4646b0c07.iou,100,percent,88.68786974753236,88.69,2
+S0043,4,kasthuri,k0,cross_validation,pooled_delta_iou,difference,Ra7a4c4646b0c07.iou Ra7a4c4646b0c07.iou,100,percentage_points,0.0,0.00,2
+S0044,4,kasthuri,k0,cross_validation,equal_fold_delta_iou,paired_mean_difference,Ra3f7fbb84933ea.iou Ra3f7fbb84933ea.iou Rca830d3c9db4d4.iou Rca830d3c9db4d4.iou Rdef7687d2b3849.iou Rdef7687d2b3849.iou R42509490bab295.iou R42509490bab295.iou Rd53e8d0b35537a.iou Rd53e8d0b35537a.iou,100,percentage_points,0.0,0.00,2
+S0045,4,kasthuri,k0,official_test_ensemble,iou,value,R9a0d745142d8cf.iou,100,percent,86.25530798717821,86.26,2
+S0046,4,kasthuri,k0,official_test_ensemble,delta_iou,difference,R9a0d745142d8cf.iou R9a0d745142d8cf.iou,100,percentage_points,0.0,0.00,2
+S0047,4,kasthuri,k0,official_test_fold_models,dice_mean,mean,R49a78193fbd535.dice Raea11845cc77b2.dice Rf05d8323f120fa.dice R7d8ca48f85a485.dice R57bac09ff43dc8.dice,100,percent,92.52356705570351,92.52,2
+S0048,4,kasthuri,k0,official_test_fold_models,dice_sample_sd,sample_sd,R49a78193fbd535.dice Raea11845cc77b2.dice Rf05d8323f120fa.dice R7d8ca48f85a485.dice R57bac09ff43dc8.dice,100,percentage_points,0.08562083491321522,0.09,2
+S0049,4,kasthuri,k3,cross_validation,dice,value,R9a2d74b111df37.dice,100,percent,93.99756472570395,94.00,2
+S0050,4,kasthuri,k3,cross_validation,pooled_delta_dice,difference,R9a2d74b111df37.dice Ra7a4c4646b0c07.dice,100,percentage_points,-0.007280276996302071,-0.01,2
+S0051,4,kasthuri,k3,cross_validation,equal_fold_delta_dice,paired_mean_difference,R8b758813b4adbe.dice Ra3f7fbb84933ea.dice Ra0f03d58a9a3c7.dice Rca830d3c9db4d4.dice R0088039de9ff67.dice Rdef7687d2b3849.dice R686062b37f3b9b.dice R42509490bab295.dice R4fc77268758934.dice Rd53e8d0b35537a.dice,100,percentage_points,0.027651842503106927,+0.03,2
+S0052,4,kasthuri,k3,official_test_ensemble,dice,value,Ra01d1786ffc915.dice,100,percent,92.361573754355,92.36,2
+S0053,4,kasthuri,k3,official_test_ensemble,delta_dice,difference,Ra01d1786ffc915.dice R9a0d745142d8cf.dice,100,percentage_points,-0.25893614608338833,-0.26,2
+S0054,4,kasthuri,k3,cross_validation,iou,value,R9a2d74b111df37.iou,100,percent,88.67491061169697,88.67,2
+S0055,4,kasthuri,k3,cross_validation,pooled_delta_iou,difference,R9a2d74b111df37.iou Ra7a4c4646b0c07.iou,100,percentage_points,-0.01295913583539976,-0.01,2
+S0056,4,kasthuri,k3,cross_validation,equal_fold_delta_iou,paired_mean_difference,R8b758813b4adbe.iou Ra3f7fbb84933ea.iou Ra0f03d58a9a3c7.iou Rca830d3c9db4d4.iou R0088039de9ff67.iou Rdef7687d2b3849.iou R686062b37f3b9b.iou R42509490bab295.iou R4fc77268758934.iou Rd53e8d0b35537a.iou,100,percentage_points,0.048194355597492855,+0.05,2
+S0057,4,kasthuri,k3,official_test_ensemble,iou,value,Ra01d1786ffc915.iou,100,percent,85.80725023196993,85.81,2
+S0058,4,kasthuri,k3,official_test_ensemble,delta_iou,difference,Ra01d1786ffc915.iou R9a0d745142d8cf.iou,100,percentage_points,-0.4480577552082865,-0.45,2
+S0059,4,kasthuri,k3,official_test_fold_models,dice_mean,mean,R3261cb0000e84e.dice R68c7ea05bd0356.dice R474e74d21598f3.dice Ra69efd4a7e0636.dice Ref11d324b903c9.dice,100,percent,92.2696519853009,92.27,2
+S0060,4,kasthuri,k3,official_test_fold_models,dice_sample_sd,sample_sd,R3261cb0000e84e.dice R68c7ea05bd0356.dice R474e74d21598f3.dice Ra69efd4a7e0636.dice Ref11d324b903c9.dice,100,percentage_points,0.12953927540613863,0.13,2
+S0061,4,kasthuri,repeated_center,cross_validation,dice,value,Rb0b3505f5cae13.dice,100,percent,94.06531591148291,94.07,2
+S0062,4,kasthuri,repeated_center,cross_validation,pooled_delta_dice,difference,Rb0b3505f5cae13.dice Ra7a4c4646b0c07.dice,100,percentage_points,0.06047090878265049,+0.06,2
+S0063,4,kasthuri,repeated_center,cross_validation,equal_fold_delta_dice,paired_mean_difference,R5e8d6d22013dc9.dice Ra3f7fbb84933ea.dice Rdb3c7aa8276fd1.dice Rca830d3c9db4d4.dice R5cd422cca493eb.dice Rdef7687d2b3849.dice R7cb87fdebf5ec4.dice R42509490bab295.dice Rbf75d14ab4b864.dice Rd53e8d0b35537a.dice,100,percentage_points,0.07849778917496719,+0.08,2
+S0064,4,kasthuri,repeated_center,official_test_ensemble,dice,value,R585b1e64783d24.dice,100,percent,92.48820646418416,92.49,2
+S0065,4,kasthuri,repeated_center,official_test_ensemble,delta_dice,difference,R585b1e64783d24.dice R9a0d745142d8cf.dice,100,percentage_points,-0.13230343625423302,-0.13,2
+S0066,4,kasthuri,repeated_center,cross_validation,iou,value,Rb0b3505f5cae13.iou,100,percent,88.79557882372467,88.80,2
+S0067,4,kasthuri,repeated_center,cross_validation,pooled_delta_iou,difference,Rb0b3505f5cae13.iou Ra7a4c4646b0c07.iou,100,percentage_points,0.10770907619229719,+0.11,2
+S0068,4,kasthuri,repeated_center,cross_validation,equal_fold_delta_iou,paired_mean_difference,R5e8d6d22013dc9.iou Ra3f7fbb84933ea.iou Rdb3c7aa8276fd1.iou Rca830d3c9db4d4.iou R5cd422cca493eb.iou Rdef7687d2b3849.iou R7cb87fdebf5ec4.iou R42509490bab295.iou Rbf75d14ab4b864.iou Rd53e8d0b35537a.iou,100,percentage_points,0.13730010882658572,+0.14,2
+S0069,4,kasthuri,repeated_center,official_test_ensemble,iou,value,R585b1e64783d24.iou,100,percent,86.02610320455048,86.03,2
+S0070,4,kasthuri,repeated_center,official_test_ensemble,delta_iou,difference,R585b1e64783d24.iou R9a0d745142d8cf.iou,100,percentage_points,-0.22920478262773436,-0.23,2
+S0071,4,kasthuri,repeated_center,official_test_fold_models,dice_mean,mean,Rb685b5b4d0265c.dice R430adf920a2366.dice R043db1fabe8f8c.dice R2678336cccc30f.dice R5a5a42e9f4b92e.dice,100,percent,92.40113608711815,92.40,2
+S0072,4,kasthuri,repeated_center,official_test_fold_models,dice_sample_sd,sample_sd,Rb685b5b4d0265c.dice R430adf920a2366.dice R043db1fabe8f8c.dice R2678336cccc30f.dice R5a5a42e9f4b92e.dice,100,percentage_points,0.10525050864542383,0.11,2
+S0073,4,lucchi_pp,k0,cross_validation,dice,value,Rcec9642e4c5958.dice,100,percent,96.02551506379599,96.03,2
+S0074,4,lucchi_pp,k0,cross_validation,pooled_delta_dice,difference,Rcec9642e4c5958.dice Rcec9642e4c5958.dice,100,percentage_points,0.0,0.00,2
+S0075,4,lucchi_pp,k0,cross_validation,equal_fold_delta_dice,paired_mean_difference,R9b2b90bffa740f.dice R9b2b90bffa740f.dice Re8c79ab2fa10fd.dice Re8c79ab2fa10fd.dice Ra6a67751bcf195.dice Ra6a67751bcf195.dice R0b7c6a6469e5ee.dice R0b7c6a6469e5ee.dice R3d4553a2d20ebd.dice R3d4553a2d20ebd.dice,100,percentage_points,0.0,0.00,2
+S0076,4,lucchi_pp,k0,official_test_ensemble,dice,value,R96a135d988763b.dice,100,percent,94.1596112315368,94.16,2
+S0077,4,lucchi_pp,k0,official_test_ensemble,delta_dice,difference,R96a135d988763b.dice R96a135d988763b.dice,100,percentage_points,0.0,0.00,2
+S0078,4,lucchi_pp,k0,cross_validation,iou,value,Rcec9642e4c5958.iou,100,percent,92.35488410711022,92.35,2
+S0079,4,lucchi_pp,k0,cross_validation,pooled_delta_iou,difference,Rcec9642e4c5958.iou Rcec9642e4c5958.iou,100,percentage_points,0.0,0.00,2
+S0080,4,lucchi_pp,k0,cross_validation,equal_fold_delta_iou,paired_mean_difference,R9b2b90bffa740f.iou R9b2b90bffa740f.iou Re8c79ab2fa10fd.iou Re8c79ab2fa10fd.iou Ra6a67751bcf195.iou Ra6a67751bcf195.iou R0b7c6a6469e5ee.iou R0b7c6a6469e5ee.iou R3d4553a2d20ebd.iou R3d4553a2d20ebd.iou,100,percentage_points,0.0,0.00,2
+S0081,4,lucchi_pp,k0,official_test_ensemble,iou,value,R96a135d988763b.iou,100,percent,88.96378058240194,88.96,2
+S0082,4,lucchi_pp,k0,official_test_ensemble,delta_iou,difference,R96a135d988763b.iou R96a135d988763b.iou,100,percentage_points,0.0,0.00,2
+S0083,4,lucchi_pp,k0,official_test_fold_models,dice_mean,mean,Rf84e625183cd99.dice R6453b39f5935e0.dice R7a0a5da71cac7d.dice R98a9a19cc36d6f.dice Rb712c630b096cc.dice,100,percent,93.89402100760181,93.89,2
+S0084,4,lucchi_pp,k0,official_test_fold_models,dice_sample_sd,sample_sd,Rf84e625183cd99.dice R6453b39f5935e0.dice R7a0a5da71cac7d.dice R98a9a19cc36d6f.dice Rb712c630b096cc.dice,100,percentage_points,0.387250588864569,0.39,2
+S0085,4,lucchi_pp,k3,cross_validation,dice,value,R61acded93ea1df.dice,100,percent,96.16759111106964,96.17,2
+S0086,4,lucchi_pp,k3,cross_validation,pooled_delta_dice,difference,R61acded93ea1df.dice Rcec9642e4c5958.dice,100,percentage_points,0.14207604727364265,+0.14,2
+S0087,4,lucchi_pp,k3,cross_validation,equal_fold_delta_dice,paired_mean_difference,R6a0970043deec1.dice R9b2b90bffa740f.dice Ra2c04540f3b089.dice Re8c79ab2fa10fd.dice Ra81e0dbfcf2bb8.dice Ra6a67751bcf195.dice R37964391f71533.dice R0b7c6a6469e5ee.dice R786789a69a6661.dice R3d4553a2d20ebd.dice,100,percentage_points,0.15433251639204837,+0.15,2
+S0088,4,lucchi_pp,k3,official_test_ensemble,dice,value,R58d4f17d403231.dice,100,percent,94.83829918132626,94.84,2
+S0089,4,lucchi_pp,k3,official_test_ensemble,delta_dice,difference,R58d4f17d403231.dice R96a135d988763b.dice,100,percentage_points,0.6786879497894693,+0.68,2
+S0090,4,lucchi_pp,k3,cross_validation,iou,value,R61acded93ea1df.iou,100,percent,92.618087300604,92.62,2
+S0091,4,lucchi_pp,k3,cross_validation,pooled_delta_iou,difference,R61acded93ea1df.iou Rcec9642e4c5958.iou,100,percentage_points,0.2632031934937773,+0.26,2
+S0092,4,lucchi_pp,k3,cross_validation,equal_fold_delta_iou,paired_mean_difference,R6a0970043deec1.iou R9b2b90bffa740f.iou Ra2c04540f3b089.iou Re8c79ab2fa10fd.iou Ra81e0dbfcf2bb8.iou Ra6a67751bcf195.iou R37964391f71533.iou R0b7c6a6469e5ee.iou R786789a69a6661.iou R3d4553a2d20ebd.iou,100,percentage_points,0.2929136748418415,+0.29,2
+S0093,4,lucchi_pp,k3,official_test_ensemble,iou,value,R58d4f17d403231.iou,100,percent,90.18330670103207,90.18,2
+S0094,4,lucchi_pp,k3,official_test_ensemble,delta_iou,difference,R58d4f17d403231.iou R96a135d988763b.iou,100,percentage_points,1.219526118630121,+1.22,2
+S0095,4,lucchi_pp,k3,official_test_fold_models,dice_mean,mean,R69f3ac26d71153.dice R75a1937d2b1395.dice R159c7fc1cd0a71.dice Re3fb7088c948e5.dice R56ef1912a16d12.dice,100,percent,94.67493984291309,94.67,2
+S0096,4,lucchi_pp,k3,official_test_fold_models,dice_sample_sd,sample_sd,R69f3ac26d71153.dice R75a1937d2b1395.dice R159c7fc1cd0a71.dice Re3fb7088c948e5.dice R56ef1912a16d12.dice,100,percentage_points,0.17927248071259186,0.18,2
+S0097,4,lucchi_pp,repeated_center,cross_validation,dice,value,Rc3243b8bbe7753.dice,100,percent,96.19071202044697,96.19,2
+S0098,4,lucchi_pp,repeated_center,cross_validation,pooled_delta_dice,difference,Rc3243b8bbe7753.dice Rcec9642e4c5958.dice,100,percentage_points,0.16519695665097034,+0.17,2
+S0099,4,lucchi_pp,repeated_center,cross_validation,equal_fold_delta_dice,paired_mean_difference,R340f6dee3dd5b6.dice R9b2b90bffa740f.dice Rc710abce5d3666.dice Re8c79ab2fa10fd.dice R02f4e02d8ec429.dice Ra6a67751bcf195.dice Rc498fbdc52181f.dice R0b7c6a6469e5ee.dice R42e87c8d23bcab.dice R3d4553a2d20ebd.dice,100,percentage_points,0.18898431516956027,+0.19,2
+S0100,4,lucchi_pp,repeated_center,official_test_ensemble,dice,value,Rc7039029f7bc44.dice,100,percent,94.4163652358957,94.42,2
+S0101,4,lucchi_pp,repeated_center,official_test_ensemble,delta_dice,difference,Rc7039029f7bc44.dice R96a135d988763b.dice,100,percentage_points,0.2567540043588945,+0.26,2
+S0102,4,lucchi_pp,repeated_center,cross_validation,iou,value,Rc3243b8bbe7753.iou,100,percent,92.66098813758681,92.66,2
+S0103,4,lucchi_pp,repeated_center,cross_validation,pooled_delta_iou,difference,Rc3243b8bbe7753.iou Rcec9642e4c5958.iou,100,percentage_points,0.30610403047658385,+0.31,2
+S0104,4,lucchi_pp,repeated_center,cross_validation,equal_fold_delta_iou,paired_mean_difference,R340f6dee3dd5b6.iou R9b2b90bffa740f.iou Rc710abce5d3666.iou Re8c79ab2fa10fd.iou R02f4e02d8ec429.iou Ra6a67751bcf195.iou Rc498fbdc52181f.iou R0b7c6a6469e5ee.iou R42e87c8d23bcab.iou R3d4553a2d20ebd.iou,100,percentage_points,0.3421815507509707,+0.34,2
+S0105,4,lucchi_pp,repeated_center,official_test_ensemble,iou,value,Rc7039029f7bc44.iou,100,percent,89.42329504647326,89.42,2
+S0106,4,lucchi_pp,repeated_center,official_test_ensemble,delta_iou,difference,Rc7039029f7bc44.iou R96a135d988763b.iou,100,percentage_points,0.4595144640713089,+0.46,2
+S0107,4,lucchi_pp,repeated_center,official_test_fold_models,dice_mean,mean,R8ffcb95baf7c71.dice R374cd24fcf3baa.dice R763055f64ff278.dice R971c9b7dc49b66.dice Rb8983bfc20fc7f.dice,100,percent,94.18070256332668,94.18,2
+S0108,4,lucchi_pp,repeated_center,official_test_fold_models,dice_sample_sd,sample_sd,R8ffcb95baf7c71.dice R374cd24fcf3baa.dice R763055f64ff278.dice R971c9b7dc49b66.dice Rb8983bfc20fc7f.dice,100,percentage_points,0.2826295611100971,0.28,2
+S0109,4,kasthuri_pp,k0,cross_validation,dice,value,R2d08035c224aea.dice,100,percent,96.54050733095832,96.54,2
+S0110,4,kasthuri_pp,k0,cross_validation,pooled_delta_dice,difference,R2d08035c224aea.dice R2d08035c224aea.dice,100,percentage_points,0.0,0.00,2
+S0111,4,kasthuri_pp,k0,cross_validation,equal_fold_delta_dice,paired_mean_difference,R92f016ffa3a6a3.dice R92f016ffa3a6a3.dice Rb4b2129a04d4cc.dice Rb4b2129a04d4cc.dice R9ab7721596f15b.dice R9ab7721596f15b.dice R2241b967dc7d19.dice R2241b967dc7d19.dice Recc6a7cb66d726.dice Recc6a7cb66d726.dice,100,percentage_points,0.0,0.00,2
+S0112,4,kasthuri_pp,k0,official_test_ensemble,dice,value,Rd86b29bbc2546e.dice,100,percent,95.66557924120205,95.67,2
+S0113,4,kasthuri_pp,k0,official_test_ensemble,delta_dice,difference,Rd86b29bbc2546e.dice Rd86b29bbc2546e.dice,100,percentage_points,0.0,0.00,2
+S0114,4,kasthuri_pp,k0,cross_validation,iou,value,R2d08035c224aea.iou,100,percent,93.31237264016303,93.31,2
+S0115,4,kasthuri_pp,k0,cross_validation,pooled_delta_iou,difference,R2d08035c224aea.iou R2d08035c224aea.iou,100,percentage_points,0.0,0.00,2
+S0116,4,kasthuri_pp,k0,cross_validation,equal_fold_delta_iou,paired_mean_difference,R92f016ffa3a6a3.iou R92f016ffa3a6a3.iou Rb4b2129a04d4cc.iou Rb4b2129a04d4cc.iou R9ab7721596f15b.iou R9ab7721596f15b.iou R2241b967dc7d19.iou R2241b967dc7d19.iou Recc6a7cb66d726.iou Recc6a7cb66d726.iou,100,percentage_points,0.0,0.00,2
+S0117,4,kasthuri_pp,k0,official_test_ensemble,iou,value,Rd86b29bbc2546e.iou,100,percent,91.69129281156727,91.69,2
+S0118,4,kasthuri_pp,k0,official_test_ensemble,delta_iou,difference,Rd86b29bbc2546e.iou Rd86b29bbc2546e.iou,100,percentage_points,0.0,0.00,2
+S0119,4,kasthuri_pp,k0,official_test_fold_models,dice_mean,mean,Rf83394e848fdbd.dice Rcc5b3345f3be04.dice R46f35b9fd62c54.dice R9ba8033742b654.dice R0be44c86729d7d.dice,100,percent,95.48994503709083,95.49,2
+S0120,4,kasthuri_pp,k0,official_test_fold_models,dice_sample_sd,sample_sd,Rf83394e848fdbd.dice Rcc5b3345f3be04.dice R46f35b9fd62c54.dice R9ba8033742b654.dice R0be44c86729d7d.dice,100,percentage_points,0.13412441390162969,0.13,2
+S0121,4,kasthuri_pp,k3,cross_validation,dice,value,R7b4864ca4063c3.dice,100,percent,96.54335427452361,96.54,2
+S0122,4,kasthuri_pp,k3,cross_validation,pooled_delta_dice,difference,R7b4864ca4063c3.dice R2d08035c224aea.dice,100,percentage_points,0.002846943565282256,0.00,2
+S0123,4,kasthuri_pp,k3,cross_validation,equal_fold_delta_dice,paired_mean_difference,Rfdacce00e8c4a6.dice R92f016ffa3a6a3.dice R87a71d509a7034.dice Rb4b2129a04d4cc.dice Re9c32de8c898c1.dice R9ab7721596f15b.dice Rd4af1ab4c4fa56.dice R2241b967dc7d19.dice R74ad322288f49e.dice Recc6a7cb66d726.dice,100,percentage_points,-0.03423000122976694,-0.03,2
+S0124,4,kasthuri_pp,k3,official_test_ensemble,dice,value,R6ad662906d2679.dice,100,percent,95.56252099587428,95.56,2
+S0125,4,kasthuri_pp,k3,official_test_ensemble,delta_dice,difference,R6ad662906d2679.dice Rd86b29bbc2546e.dice,100,percentage_points,-0.10305824532776953,-0.10,2
+S0126,4,kasthuri_pp,k3,cross_validation,iou,value,R7b4864ca4063c3.iou,100,percent,93.31769225410875,93.32,2
+S0127,4,kasthuri_pp,k3,cross_validation,pooled_delta_iou,difference,R7b4864ca4063c3.iou R2d08035c224aea.iou,100,percentage_points,0.005319613945720114,+0.01,2
+S0128,4,kasthuri_pp,k3,cross_validation,equal_fold_delta_iou,paired_mean_difference,Rfdacce00e8c4a6.iou R92f016ffa3a6a3.iou R87a71d509a7034.iou Rb4b2129a04d4cc.iou Re9c32de8c898c1.iou R9ab7721596f15b.iou Rd4af1ab4c4fa56.iou R2241b967dc7d19.iou R74ad322288f49e.iou Recc6a7cb66d726.iou,100,percentage_points,-0.062270256937484454,-0.06,2
+S0129,4,kasthuri_pp,k3,official_test_ensemble,iou,value,R6ad662906d2679.iou,100,percent,91.50213305330662,91.50,2
+S0130,4,kasthuri_pp,k3,official_test_ensemble,delta_iou,difference,R6ad662906d2679.iou Rd86b29bbc2546e.iou,100,percentage_points,-0.18915975826063747,-0.19,2
+S0131,4,kasthuri_pp,k3,official_test_fold_models,dice_mean,mean,R5be74953f6557c.dice R96d4de279407f4.dice Rd38e615ab0d470.dice Rc2da329c34a079.dice R1cac0ee179c2c7.dice,100,percent,95.55215894324172,95.55,2
+S0132,4,kasthuri_pp,k3,official_test_fold_models,dice_sample_sd,sample_sd,R5be74953f6557c.dice R96d4de279407f4.dice Rd38e615ab0d470.dice Rc2da329c34a079.dice R1cac0ee179c2c7.dice,100,percentage_points,0.10707601249325847,0.11,2
+S0133,4,kasthuri_pp,repeated_center,cross_validation,dice,value,R7d2dd3545268dc.dice,100,percent,96.48798934632916,96.49,2
+S0134,4,kasthuri_pp,repeated_center,cross_validation,pooled_delta_dice,difference,R7d2dd3545268dc.dice R2d08035c224aea.dice,100,percentage_points,-0.05251798462916346,-0.05,2
+S0135,4,kasthuri_pp,repeated_center,cross_validation,equal_fold_delta_dice,paired_mean_difference,Rb73eb7e921c641.dice R92f016ffa3a6a3.dice R5296e6e00abca4.dice Rb4b2129a04d4cc.dice R2ebcc2bdb0b55b.dice R9ab7721596f15b.dice Rbea9927a30d85d.dice R2241b967dc7d19.dice R4648ba5acd5a50.dice Recc6a7cb66d726.dice,100,percentage_points,-0.07081275026649791,-0.07,2
+S0136,4,kasthuri_pp,repeated_center,official_test_ensemble,dice,value,R69a095503be5f2.dice,100,percent,95.6617626213602,95.66,2
+S0137,4,kasthuri_pp,repeated_center,official_test_ensemble,delta_dice,difference,R69a095503be5f2.dice Rd86b29bbc2546e.dice,100,percentage_points,-0.00381661984185655,0.00,2
+S0138,4,kasthuri_pp,repeated_center,cross_validation,iou,value,R7d2dd3545268dc.iou,100,percent,93.2142934303126,93.21,2
+S0139,4,kasthuri_pp,repeated_center,cross_validation,pooled_delta_iou,difference,R7d2dd3545268dc.iou R2d08035c224aea.iou,100,percentage_points,-0.0980792098504435,-0.10,2
+S0140,4,kasthuri_pp,repeated_center,cross_validation,equal_fold_delta_iou,paired_mean_difference,Rb73eb7e921c641.iou R92f016ffa3a6a3.iou R5296e6e00abca4.iou Rb4b2129a04d4cc.iou R2ebcc2bdb0b55b.iou R9ab7721596f15b.iou Rbea9927a30d85d.iou R2241b967dc7d19.iou R4648ba5acd5a50.iou Recc6a7cb66d726.iou,100,percentage_points,-0.12907178734798075,-0.13,2
+S0141,4,kasthuri_pp,repeated_center,official_test_ensemble,iou,value,R69a095503be5f2.iou,100,percent,91.68428087797477,91.68,2
+S0142,4,kasthuri_pp,repeated_center,official_test_ensemble,delta_iou,difference,R69a095503be5f2.iou Rd86b29bbc2546e.iou,100,percentage_points,-0.007011933592482311,-0.01,2
+S0143,4,kasthuri_pp,repeated_center,official_test_fold_models,dice_mean,mean,Rcba7c354850d43.dice R6e1d9c297b080c.dice Rfab9606435ddd5.dice Rbd1166616b05bd.dice R91eaecb63001ec.dice,100,percent,95.464432211907,95.46,2
+S0144,4,kasthuri_pp,repeated_center,official_test_fold_models,dice_sample_sd,sample_sd,Rcba7c354850d43.dice R6e1d9c297b080c.dice Rfab9606435ddd5.dice Rbd1166616b05bd.dice R91eaecb63001ec.dice,100,percentage_points,0.14296290193958192,0.14,2
+S0145,5,lucchi,k0,cross_validation,pq,value,Rcfa05bee606348.pq,100,percent,84.67310591058667,84.67,2
+S0146,5,lucchi,k0,cross_validation,pooled_delta_pq,difference,Rcfa05bee606348.pq Rcfa05bee606348.pq,100,percentage_points,0.0,0.00,2
+S0147,5,lucchi,k0,official_test_ensemble,delta_pq,difference,Rd6f6de75ecef44.pq Rd6f6de75ecef44.pq,100,percentage_points,0.0,0.00,2
+S0148,5,lucchi,k0,cross_validation,aji_plus,value,Rcfa05bee606348.aji_plus,100,percent,88.19195096406526,88.19,2
+S0149,5,lucchi,k0,cross_validation,pooled_delta_aji_plus,difference,Rcfa05bee606348.aji_plus Rcfa05bee606348.aji_plus,100,percentage_points,0.0,0.00,2
+S0150,5,lucchi,k0,official_test_ensemble,delta_aji_plus,difference,Rd6f6de75ecef44.aji_plus Rd6f6de75ecef44.aji_plus,100,percentage_points,0.0,0.00,2
+S0151,5,lucchi,k0,official_test_ensemble,pq,value,Rd6f6de75ecef44.pq,100,percent,84.48048540557363,84.48,2
+S0152,5,lucchi,k0,official_test_ensemble,sq,value,Rd6f6de75ecef44.sq,100,percent,89.823606340784,89.82,2
+S0153,5,lucchi,k0,official_test_ensemble,rq,value,Rd6f6de75ecef44.rq,100,percent,94.05154039914746,94.05,2
+S0154,5,lucchi,k0,official_test_ensemble,aji_plus,value,Rd6f6de75ecef44.aji_plus,100,percent,88.4139304592139,88.41,2
+S0155,5,lucchi,k3,cross_validation,pq,value,R75683af62a4868.pq,100,percent,85.5443099970047,85.54,2
+S0156,5,lucchi,k3,cross_validation,pooled_delta_pq,difference,R75683af62a4868.pq Rcfa05bee606348.pq,100,percentage_points,0.8712040864180315,+0.87,2
+S0157,5,lucchi,k3,official_test_ensemble,delta_pq,difference,R3aceea4f3c13eb.pq Rd6f6de75ecef44.pq,100,percentage_points,0.870488425384186,+0.87,2
+S0158,5,lucchi,k3,cross_validation,aji_plus,value,R75683af62a4868.aji_plus,100,percent,88.39556937775028,88.40,2
+S0159,5,lucchi,k3,cross_validation,pooled_delta_aji_plus,difference,R75683af62a4868.aji_plus Rcfa05bee606348.aji_plus,100,percentage_points,0.20361841368502498,+0.20,2
+S0160,5,lucchi,k3,official_test_ensemble,delta_aji_plus,difference,R3aceea4f3c13eb.aji_plus Rd6f6de75ecef44.aji_plus,100,percentage_points,0.6394451187813233,+0.64,2
+S0161,5,lucchi,k3,official_test_ensemble,pq,value,R3aceea4f3c13eb.pq,100,percent,85.35097383095783,85.35,2
+S0162,5,lucchi,k3,official_test_ensemble,sq,value,R3aceea4f3c13eb.sq,100,percent,90.05757074180076,90.06,2
+S0163,5,lucchi,k3,official_test_ensemble,rq,value,R3aceea4f3c13eb.rq,100,percent,94.77379095163808,94.77,2
+S0164,5,lucchi,k3,official_test_ensemble,aji_plus,value,R3aceea4f3c13eb.aji_plus,100,percent,89.05337557799523,89.05,2
+S0165,5,lucchi,repeated_center,cross_validation,pq,value,R88e1b4430a6f5d.pq,100,percent,84.37785573056699,84.38,2
+S0166,5,lucchi,repeated_center,cross_validation,pooled_delta_pq,difference,R88e1b4430a6f5d.pq Rcfa05bee606348.pq,100,percentage_points,-0.2952501800196905,-0.30,2
+S0167,5,lucchi,repeated_center,official_test_ensemble,delta_pq,difference,Rb55480205aff30.pq Rd6f6de75ecef44.pq,100,percentage_points,0.060694960307661194,+0.06,2
+S0168,5,lucchi,repeated_center,cross_validation,aji_plus,value,R88e1b4430a6f5d.aji_plus,100,percent,88.59490679709965,88.59,2
+S0169,5,lucchi,repeated_center,cross_validation,pooled_delta_aji_plus,difference,R88e1b4430a6f5d.aji_plus Rcfa05bee606348.aji_plus,100,percentage_points,0.40295583303439075,+0.40,2
+S0170,5,lucchi,repeated_center,official_test_ensemble,delta_aji_plus,difference,Rb55480205aff30.aji_plus Rd6f6de75ecef44.aji_plus,100,percentage_points,0.048993515905426666,+0.05,2
+S0171,5,lucchi,repeated_center,official_test_ensemble,pq,value,Rb55480205aff30.pq,100,percent,84.5411803658813,84.54,2
+S0172,5,lucchi,repeated_center,official_test_ensemble,sq,value,Rb55480205aff30.sq,100,percent,89.81632790923678,89.82,2
+S0173,5,lucchi,repeated_center,official_test_ensemble,rq,value,Rb55480205aff30.rq,100,percent,94.12673879443587,94.13,2
+S0174,5,lucchi,repeated_center,official_test_ensemble,aji_plus,value,Rb55480205aff30.aji_plus,100,percent,88.46292397511934,88.46,2
+S0175,5,kasthuri,k0,cross_validation,pq,value,Ra7a4c4646b0c07.pq,100,percent,63.91595108807634,63.92,2
+S0176,5,kasthuri,k0,cross_validation,pooled_delta_pq,difference,Ra7a4c4646b0c07.pq Ra7a4c4646b0c07.pq,100,percentage_points,0.0,0.00,2
+S0177,5,kasthuri,k0,official_test_ensemble,delta_pq,difference,R9a0d745142d8cf.pq R9a0d745142d8cf.pq,100,percentage_points,0.0,0.00,2
+S0178,5,kasthuri,k0,cross_validation,aji_plus,value,Ra7a4c4646b0c07.aji_plus,100,percent,85.8876601102287,85.89,2
+S0179,5,kasthuri,k0,cross_validation,pooled_delta_aji_plus,difference,Ra7a4c4646b0c07.aji_plus Ra7a4c4646b0c07.aji_plus,100,percentage_points,0.0,0.00,2
+S0180,5,kasthuri,k0,official_test_ensemble,delta_aji_plus,difference,R9a0d745142d8cf.aji_plus R9a0d745142d8cf.aji_plus,100,percentage_points,0.0,0.00,2
+S0181,5,kasthuri,k0,official_test_ensemble,pq,value,R9a0d745142d8cf.pq,100,percent,64.59740004157956,64.60,2
+S0182,5,kasthuri,k0,official_test_ensemble,sq,value,R9a0d745142d8cf.sq,100,percent,87.58088161111121,87.58,2
+S0183,5,kasthuri,k0,official_test_ensemble,rq,value,R9a0d745142d8cf.rq,100,percent,73.75742154368109,73.76,2
+S0184,5,kasthuri,k0,official_test_ensemble,aji_plus,value,R9a0d745142d8cf.aji_plus,100,percent,85.27956857545654,85.28,2
+S0185,5,kasthuri,k3,cross_validation,pq,value,R9a2d74b111df37.pq,100,percent,64.00192574392949,64.00,2
+S0186,5,kasthuri,k3,cross_validation,pooled_delta_pq,difference,R9a2d74b111df37.pq Ra7a4c4646b0c07.pq,100,percentage_points,0.08597465585314934,+0.09,2
+S0187,5,kasthuri,k3,official_test_ensemble,delta_pq,difference,Ra01d1786ffc915.pq R9a0d745142d8cf.pq,100,percentage_points,0.10754347595345326,+0.11,2
+S0188,5,kasthuri,k3,cross_validation,aji_plus,value,R9a2d74b111df37.aji_plus,100,percent,86.34680203765154,86.35,2
+S0189,5,kasthuri,k3,cross_validation,pooled_delta_aji_plus,difference,R9a2d74b111df37.aji_plus Ra7a4c4646b0c07.aji_plus,100,percentage_points,0.4591419274228459,+0.46,2
+S0190,5,kasthuri,k3,official_test_ensemble,delta_aji_plus,difference,Ra01d1786ffc915.aji_plus R9a0d745142d8cf.aji_plus,100,percentage_points,-0.1037992174198532,-0.10,2
+S0191,5,kasthuri,k3,official_test_ensemble,pq,value,Ra01d1786ffc915.pq,100,percent,64.70494351753302,64.70,2
+S0192,5,kasthuri,k3,official_test_ensemble,sq,value,Ra01d1786ffc915.sq,100,percent,87.63551950456872,87.64,2
+S0193,5,kasthuri,k3,official_test_ensemble,rq,value,Ra01d1786ffc915.rq,100,percent,73.83415295913176,73.83,2
+S0194,5,kasthuri,k3,official_test_ensemble,aji_plus,value,Ra01d1786ffc915.aji_plus,100,percent,85.17576935803669,85.18,2
+S0195,5,kasthuri,repeated_center,cross_validation,pq,value,Rb0b3505f5cae13.pq,100,percent,63.92091096254594,63.92,2
+S0196,5,kasthuri,repeated_center,cross_validation,pooled_delta_pq,difference,Rb0b3505f5cae13.pq Ra7a4c4646b0c07.pq,100,percentage_points,0.004959874469601111,0.00,2
+S0197,5,kasthuri,repeated_center,official_test_ensemble,delta_pq,difference,R585b1e64783d24.pq R9a0d745142d8cf.pq,100,percentage_points,-0.11887502049294785,-0.12,2
+S0198,5,kasthuri,repeated_center,cross_validation,aji_plus,value,Rb0b3505f5cae13.aji_plus,100,percent,85.96109412471114,85.96,2
+S0199,5,kasthuri,repeated_center,cross_validation,pooled_delta_aji_plus,difference,Rb0b3505f5cae13.aji_plus Ra7a4c4646b0c07.aji_plus,100,percentage_points,0.07343401448244302,+0.07,2
+S0200,5,kasthuri,repeated_center,official_test_ensemble,delta_aji_plus,difference,R585b1e64783d24.aji_plus R9a0d745142d8cf.aji_plus,100,percentage_points,-0.23489849755313763,-0.23,2
+S0201,5,kasthuri,repeated_center,official_test_ensemble,pq,value,R585b1e64783d24.pq,100,percent,64.47852502108663,64.48,2
+S0202,5,kasthuri,repeated_center,official_test_ensemble,sq,value,R585b1e64783d24.sq,100,percent,87.63150343095725,87.63,2
+S0203,5,kasthuri,repeated_center,official_test_ensemble,rq,value,R585b1e64783d24.rq,100,percent,73.57916102841678,73.58,2
+S0204,5,kasthuri,repeated_center,official_test_ensemble,aji_plus,value,R585b1e64783d24.aji_plus,100,percent,85.0446700779034,85.04,2
+S0205,5,lucchi_pp,k0,cross_validation,pq,value,Rcec9642e4c5958.pq,100,percent,86.480055036331,86.48,2
+S0206,5,lucchi_pp,k0,cross_validation,pooled_delta_pq,difference,Rcec9642e4c5958.pq Rcec9642e4c5958.pq,100,percentage_points,0.0,0.00,2
+S0207,5,lucchi_pp,k0,official_test_ensemble,delta_pq,difference,R96a135d988763b.pq R96a135d988763b.pq,100,percentage_points,0.0,0.00,2
+S0208,5,lucchi_pp,k0,cross_validation,aji_plus,value,Rcec9642e4c5958.aji_plus,100,percent,90.83522694632953,90.84,2
+S0209,5,lucchi_pp,k0,cross_validation,pooled_delta_aji_plus,difference,Rcec9642e4c5958.aji_plus Rcec9642e4c5958.aji_plus,100,percentage_points,0.0,0.00,2
+S0210,5,lucchi_pp,k0,official_test_ensemble,delta_aji_plus,difference,R96a135d988763b.aji_plus R96a135d988763b.aji_plus,100,percentage_points,0.0,0.00,2
+S0211,5,lucchi_pp,k0,official_test_ensemble,pq,value,R96a135d988763b.pq,100,percent,85.63390266688613,85.63,2
+S0212,5,lucchi_pp,k0,official_test_ensemble,sq,value,R96a135d988763b.sq,100,percent,93.01079910144318,93.01,2
+S0213,5,lucchi_pp,k0,official_test_ensemble,rq,value,R96a135d988763b.rq,100,percent,92.06877426511369,92.07,2
+S0214,5,lucchi_pp,k0,official_test_ensemble,aji_plus,value,R96a135d988763b.aji_plus,100,percent,88.39868387842309,88.40,2
+S0215,5,lucchi_pp,k3,cross_validation,pq,value,R61acded93ea1df.pq,100,percent,87.46644705379786,87.47,2
+S0216,5,lucchi_pp,k3,cross_validation,pooled_delta_pq,difference,R61acded93ea1df.pq Rcec9642e4c5958.pq,100,percentage_points,0.986392017466875,+0.99,2
+S0217,5,lucchi_pp,k3,official_test_ensemble,delta_pq,difference,R58d4f17d403231.pq R96a135d988763b.pq,100,percentage_points,2.452879256340512,+2.45,2
+S0218,5,lucchi_pp,k3,cross_validation,aji_plus,value,R61acded93ea1df.aji_plus,100,percent,91.32104350139167,91.32,2
+S0219,5,lucchi_pp,k3,cross_validation,pooled_delta_aji_plus,difference,R61acded93ea1df.aji_plus Rcec9642e4c5958.aji_plus,100,percentage_points,0.48581655506214627,+0.49,2
+S0220,5,lucchi_pp,k3,official_test_ensemble,delta_aji_plus,difference,R58d4f17d403231.aji_plus R96a135d988763b.aji_plus,100,percentage_points,1.622814503515091,+1.62,2
+S0221,5,lucchi_pp,k3,official_test_ensemble,pq,value,R58d4f17d403231.pq,100,percent,88.08678192322664,88.09,2
+S0222,5,lucchi_pp,k3,official_test_ensemble,sq,value,R58d4f17d403231.sq,100,percent,93.13433329487194,93.13,2
+S0223,5,lucchi_pp,k3,official_test_ensemble,rq,value,R58d4f17d403231.rq,100,percent,94.58035378246143,94.58,2
+S0224,5,lucchi_pp,k3,official_test_ensemble,aji_plus,value,R58d4f17d403231.aji_plus,100,percent,90.02149838193819,90.02,2
+S0225,5,lucchi_pp,repeated_center,cross_validation,pq,value,Rc3243b8bbe7753.pq,100,percent,86.93080922197719,86.93,2
+S0226,5,lucchi_pp,repeated_center,cross_validation,pooled_delta_pq,difference,Rc3243b8bbe7753.pq Rcec9642e4c5958.pq,100,percentage_points,0.45075418564618497,+0.45,2
+S0227,5,lucchi_pp,repeated_center,official_test_ensemble,delta_pq,difference,Rc7039029f7bc44.pq R96a135d988763b.pq,100,percentage_points,0.48057283063990264,+0.48,2
+S0228,5,lucchi_pp,repeated_center,cross_validation,aji_plus,value,Rc3243b8bbe7753.aji_plus,100,percent,91.41322645013172,91.41,2
+S0229,5,lucchi_pp,repeated_center,cross_validation,pooled_delta_aji_plus,difference,Rc3243b8bbe7753.aji_plus Rcec9642e4c5958.aji_plus,100,percentage_points,0.5779995038021846,+0.58,2
+S0230,5,lucchi_pp,repeated_center,official_test_ensemble,delta_aji_plus,difference,Rc7039029f7bc44.aji_plus R96a135d988763b.aji_plus,100,percentage_points,0.8089205918099474,+0.81,2
+S0231,5,lucchi_pp,repeated_center,official_test_ensemble,pq,value,Rc7039029f7bc44.pq,100,percent,86.11447549752603,86.11,2
+S0232,5,lucchi_pp,repeated_center,official_test_ensemble,sq,value,Rc7039029f7bc44.sq,100,percent,93.19237759321311,93.19,2
+S0233,5,lucchi_pp,repeated_center,official_test_ensemble,rq,value,Rc7039029f7bc44.rq,100,percent,92.40506329113924,92.41,2
+S0234,5,lucchi_pp,repeated_center,official_test_ensemble,aji_plus,value,Rc7039029f7bc44.aji_plus,100,percent,89.20760447023304,89.21,2
+S0235,5,kasthuri_pp,k0,cross_validation,pq,value,R2d08035c224aea.pq,100,percent,84.86676609415868,84.87,2
+S0236,5,kasthuri_pp,k0,cross_validation,pooled_delta_pq,difference,R2d08035c224aea.pq R2d08035c224aea.pq,100,percentage_points,0.0,0.00,2
+S0237,5,kasthuri_pp,k0,official_test_ensemble,delta_pq,difference,Rd86b29bbc2546e.pq Rd86b29bbc2546e.pq,100,percentage_points,0.0,0.00,2
+S0238,5,kasthuri_pp,k0,cross_validation,aji_plus,value,R2d08035c224aea.aji_plus,100,percent,91.43583642255784,91.44,2
+S0239,5,kasthuri_pp,k0,cross_validation,pooled_delta_aji_plus,difference,R2d08035c224aea.aji_plus R2d08035c224aea.aji_plus,100,percentage_points,0.0,0.00,2
+S0240,5,kasthuri_pp,k0,official_test_ensemble,delta_aji_plus,difference,Rd86b29bbc2546e.aji_plus Rd86b29bbc2546e.aji_plus,100,percentage_points,0.0,0.00,2
+S0241,5,kasthuri_pp,k0,official_test_ensemble,pq,value,Rd86b29bbc2546e.pq,100,percent,85.9079761479387,85.91,2
+S0242,5,kasthuri_pp,k0,official_test_ensemble,sq,value,Rd86b29bbc2546e.sq,100,percent,94.58749776144846,94.59,2
+S0243,5,kasthuri_pp,k0,official_test_ensemble,rq,value,Rd86b29bbc2546e.rq,100,percent,90.82381729200652,90.82,2
+S0244,5,kasthuri_pp,k0,official_test_ensemble,aji_plus,value,Rd86b29bbc2546e.aji_plus,100,percent,91.14682579333453,91.15,2
+S0245,5,kasthuri_pp,k3,cross_validation,pq,value,R7b4864ca4063c3.pq,100,percent,84.69514846270197,84.70,2
+S0246,5,kasthuri_pp,k3,cross_validation,pooled_delta_pq,difference,R7b4864ca4063c3.pq R2d08035c224aea.pq,100,percentage_points,-0.17161763145671083,-0.17,2
+S0247,5,kasthuri_pp,k3,official_test_ensemble,delta_pq,difference,R6ad662906d2679.pq Rd86b29bbc2546e.pq,100,percentage_points,0.4194537886915706,+0.42,2
+S0248,5,kasthuri_pp,k3,cross_validation,aji_plus,value,R7b4864ca4063c3.aji_plus,100,percent,91.11230875510215,91.11,2
+S0249,5,kasthuri_pp,k3,cross_validation,pooled_delta_aji_plus,difference,R7b4864ca4063c3.aji_plus R2d08035c224aea.aji_plus,100,percentage_points,-0.32352766745569195,-0.32,2
+S0250,5,kasthuri_pp,k3,official_test_ensemble,delta_aji_plus,difference,R6ad662906d2679.aji_plus Rd86b29bbc2546e.aji_plus,100,percentage_points,0.18739918279694345,+0.19,2
+S0251,5,kasthuri_pp,k3,official_test_ensemble,pq,value,R6ad662906d2679.pq,100,percent,86.32742993663027,86.33,2
+S0252,5,kasthuri_pp,k3,official_test_ensemble,sq,value,R6ad662906d2679.sq,100,percent,94.47627478042429,94.48,2
+S0253,5,kasthuri_pp,k3,official_test_ensemble,rq,value,R6ad662906d2679.rq,100,percent,91.37471829543126,91.37,2
+S0254,5,kasthuri_pp,k3,official_test_ensemble,aji_plus,value,R6ad662906d2679.aji_plus,100,percent,91.33422497613147,91.33,2
+S0255,5,kasthuri_pp,repeated_center,cross_validation,pq,value,R7d2dd3545268dc.pq,100,percent,84.75126032920868,84.75,2
+S0256,5,kasthuri_pp,repeated_center,cross_validation,pooled_delta_pq,difference,R7d2dd3545268dc.pq R2d08035c224aea.pq,100,percentage_points,-0.11550576494999687,-0.12,2
+S0257,5,kasthuri_pp,repeated_center,official_test_ensemble,delta_pq,difference,R69a095503be5f2.pq Rd86b29bbc2546e.pq,100,percentage_points,-0.17290199833158715,-0.17,2
+S0258,5,kasthuri_pp,repeated_center,cross_validation,aji_plus,value,R7d2dd3545268dc.aji_plus,100,percent,91.36032064313902,91.36,2
+S0259,5,kasthuri_pp,repeated_center,cross_validation,pooled_delta_aji_plus,difference,R7d2dd3545268dc.aji_plus R2d08035c224aea.aji_plus,100,percentage_points,-0.07551577941882215,-0.08,2
+S0260,5,kasthuri_pp,repeated_center,official_test_ensemble,delta_aji_plus,difference,R69a095503be5f2.aji_plus Rd86b29bbc2546e.aji_plus,100,percentage_points,-0.12601900746651573,-0.13,2
+S0261,5,kasthuri_pp,repeated_center,official_test_ensemble,pq,value,R69a095503be5f2.pq,100,percent,85.73507414960712,85.74,2
+S0262,5,kasthuri_pp,repeated_center,official_test_ensemble,sq,value,R69a095503be5f2.sq,100,percent,94.55111904420075,94.55,2
+S0263,5,kasthuri_pp,repeated_center,official_test_ensemble,rq,value,R69a095503be5f2.rq,100,percent,90.67589576547232,90.68,2
+S0264,5,kasthuri_pp,repeated_center,official_test_ensemble,aji_plus,value,R69a095503be5f2.aji_plus,100,percent,91.02080678586802,91.02,2
+S0265,6A,lucchi,k1,cross_validation,dice,value,Rd3463315edbdc0.dice,100,percent,94.18384279084954,94.18,2
+S0266,6A,lucchi,k1,cross_validation,pooled_delta_dice,difference,Rd3463315edbdc0.dice Rcfa05bee606348.dice,100,percentage_points,0.09790072241193659,+0.10,2
+S0267,6A,lucchi,k1,cross_validation,equal_fold_delta_dice,paired_mean_difference,R739581c12d49ee.dice R9ea293d43f6c3b.dice R1a7e5bfcaba715.dice R38f8aa71267174.dice R4a847095bc3711.dice Rf2b0bb4efe5ecb.dice R852b1c57527057.dice Rbdf6a32f2d62c2.dice R97d37e09f99195.dice R83a1701d2fc420.dice,100,percentage_points,0.015497629109564315,+0.02,2
+S0268,6A,lucchi,k1,official_test_ensemble,dice,value,R49edc59e5c5878.dice,100,percent,93.40499796458552,93.40,2
+S0269,6A,lucchi,k1,official_test_ensemble,delta_dice,difference,R49edc59e5c5878.dice Rd6f6de75ecef44.dice,100,percentage_points,0.06533931153446249,+0.07,2
+S0270,6A,lucchi,k1,cross_validation,iou,value,Rd3463315edbdc0.iou,100,percent,89.00705267976313,89.01,2
+S0271,6A,lucchi,k1,cross_validation,pooled_delta_iou,difference,Rd3463315edbdc0.iou Rcfa05bee606348.iou,100,percentage_points,0.17470699697159642,+0.17,2
+S0272,6A,lucchi,k1,cross_validation,equal_fold_delta_iou,paired_mean_difference,R739581c12d49ee.iou R9ea293d43f6c3b.iou R1a7e5bfcaba715.iou R38f8aa71267174.iou R4a847095bc3711.iou Rf2b0bb4efe5ecb.iou R852b1c57527057.iou Rbdf6a32f2d62c2.iou R97d37e09f99195.iou R83a1701d2fc420.iou,100,percentage_points,0.054367557555736745,+0.05,2
+S0273,6A,lucchi,k1,official_test_ensemble,iou,value,R49edc59e5c5878.iou,100,percent,87.62605767721942,87.63,2
+S0274,6A,lucchi,k1,official_test_ensemble,delta_iou,difference,R49edc59e5c5878.iou Rd6f6de75ecef44.iou,100,percentage_points,0.11493829177497972,+0.11,2
+S0275,6A,lucchi,k1,official_test_fold_models,dice_mean,mean,Rd0519dd6fdc9cf.dice R0c84fb7896df09.dice R9e3d5a7d83584e.dice R7b700f09d7c565.dice Re8d13c07e4dd2e.dice,100,percent,93.23152973412347,93.23,2
+S0276,6A,lucchi,k1,official_test_fold_models,dice_sample_sd,sample_sd,Rd0519dd6fdc9cf.dice R0c84fb7896df09.dice R9e3d5a7d83584e.dice R7b700f09d7c565.dice Re8d13c07e4dd2e.dice,100,percentage_points,0.6084698279058052,0.61,2
+S0277,6A,lucchi,k2,cross_validation,dice,value,R7d166932df828b.dice,100,percent,94.37491376911362,94.37,2
+S0278,6A,lucchi,k2,cross_validation,pooled_delta_dice,difference,R7d166932df828b.dice Rcfa05bee606348.dice,100,percentage_points,0.28897170067602174,+0.29,2
+S0279,6A,lucchi,k2,cross_validation,equal_fold_delta_dice,paired_mean_difference,Reefd330168a2e2.dice R9ea293d43f6c3b.dice R722ff4aa7a5abb.dice R38f8aa71267174.dice Rd748a3a570e1bb.dice Rf2b0bb4efe5ecb.dice Rf7c4085705632d.dice Rbdf6a32f2d62c2.dice R5aaf124e24e8b6.dice R83a1701d2fc420.dice,100,percentage_points,0.3213465322132403,+0.32,2
+S0280,6A,lucchi,k2,official_test_ensemble,dice,value,R6227fd40f7d10a.dice,100,percent,93.40493339447643,93.40,2
+S0281,6A,lucchi,k2,official_test_ensemble,delta_dice,difference,R6227fd40f7d10a.dice Rd6f6de75ecef44.dice,100,percentage_points,0.0652747414253807,+0.07,2
+S0282,6A,lucchi,k2,cross_validation,iou,value,R7d166932df828b.iou,100,percent,89.34895784399082,89.35,2
+S0283,6A,lucchi,k2,cross_validation,pooled_delta_iou,difference,R7d166932df828b.iou Rcfa05bee606348.iou,100,percentage_points,0.5166121611992813,+0.52,2
+S0284,6A,lucchi,k2,cross_validation,equal_fold_delta_iou,paired_mean_difference,Reefd330168a2e2.iou R9ea293d43f6c3b.iou R722ff4aa7a5abb.iou R38f8aa71267174.iou Rd748a3a570e1bb.iou Rf2b0bb4efe5ecb.iou Rf7c4085705632d.iou Rbdf6a32f2d62c2.iou R5aaf124e24e8b6.iou R83a1701d2fc420.iou,100,percentage_points,0.5668438100449813,+0.57,2
+S0285,6A,lucchi,k2,official_test_ensemble,iou,value,R6227fd40f7d10a.iou,100,percent,87.62594402247538,87.63,2
+S0286,6A,lucchi,k2,official_test_ensemble,delta_iou,difference,R6227fd40f7d10a.iou Rd6f6de75ecef44.iou,100,percentage_points,0.11482463703093027,+0.11,2
+S0287,6A,lucchi,k2,official_test_fold_models,dice_mean,mean,R5049907c66278b.dice R5857b2afeb8b69.dice Rc30461e5e721e9.dice R9fef7b5b4cd218.dice Re8e1ed2859bb74.dice,100,percent,93.31126423993771,93.31,2
+S0288,6A,lucchi,k2,official_test_fold_models,dice_sample_sd,sample_sd,R5049907c66278b.dice R5857b2afeb8b69.dice Rc30461e5e721e9.dice R9fef7b5b4cd218.dice Re8e1ed2859bb74.dice,100,percentage_points,0.424929059123352,0.42,2
+S0289,6A,kasthuri,k1,cross_validation,dice,value,R4aff6f2b02c307.dice,100,percent,94.06137230630883,94.06,2
+S0290,6A,kasthuri,k1,cross_validation,pooled_delta_dice,difference,R4aff6f2b02c307.dice Ra7a4c4646b0c07.dice,100,percentage_points,0.056527303608566726,+0.06,2
+S0291,6A,kasthuri,k1,cross_validation,equal_fold_delta_dice,paired_mean_difference,R67051db71506a4.dice Ra3f7fbb84933ea.dice Rfc7aad321ec942.dice Rca830d3c9db4d4.dice R09508630951fba.dice Rdef7687d2b3849.dice R89b53cb2e72c6a.dice R42509490bab295.dice R76c96a09142106.dice Rd53e8d0b35537a.dice,100,percentage_points,0.07000810109040412,+0.07,2
+S0292,6A,kasthuri,k1,official_test_ensemble,dice,value,R772860fb0ca6a5.dice,100,percent,92.53242339589485,92.53,2
+S0293,6A,kasthuri,k1,official_test_ensemble,delta_dice,difference,R772860fb0ca6a5.dice R9a0d745142d8cf.dice,100,percentage_points,-0.08808650454353861,-0.09,2
+S0294,6A,kasthuri,k1,cross_validation,iou,value,R4aff6f2b02c307.iou,100,percent,88.788550837449,88.79,2
+S0295,6A,kasthuri,k1,cross_validation,pooled_delta_iou,difference,R4aff6f2b02c307.iou Ra7a4c4646b0c07.iou,100,percentage_points,0.10068108991663216,+0.10,2
+S0296,6A,kasthuri,k1,cross_validation,equal_fold_delta_iou,paired_mean_difference,R67051db71506a4.iou Ra3f7fbb84933ea.iou Rfc7aad321ec942.iou Rca830d3c9db4d4.iou R09508630951fba.iou Rdef7687d2b3849.iou R89b53cb2e72c6a.iou R42509490bab295.iou R76c96a09142106.iou Rd53e8d0b35537a.iou,100,percentage_points,0.1233208021623833,+0.12,2
+S0297,6A,kasthuri,k1,official_test_ensemble,iou,value,R772860fb0ca6a5.iou,100,percent,86.10264260147113,86.10,2
+S0298,6A,kasthuri,k1,official_test_ensemble,delta_iou,difference,R772860fb0ca6a5.iou R9a0d745142d8cf.iou,100,percentage_points,-0.15266538570708477,-0.15,2
+S0299,6A,kasthuri,k1,official_test_fold_models,dice_mean,mean,R1e25b14635d76b.dice Rd0cbc8b0c16aba.dice R56cddd938c4093.dice R88b7533ab32bd7.dice R0effb3f804a784.dice,100,percent,92.43664167472983,92.44,2
+S0300,6A,kasthuri,k1,official_test_fold_models,dice_sample_sd,sample_sd,R1e25b14635d76b.dice Rd0cbc8b0c16aba.dice R56cddd938c4093.dice R88b7533ab32bd7.dice R0effb3f804a784.dice,100,percentage_points,0.13519734014879234,0.14,2
+S0301,6A,kasthuri,k2,cross_validation,dice,value,R5ced06c0a1b534.dice,100,percent,94.0259164190277,94.03,2
+S0302,6A,kasthuri,k2,cross_validation,pooled_delta_dice,difference,R5ced06c0a1b534.dice Ra7a4c4646b0c07.dice,100,percentage_points,0.021071416327433923,+0.02,2
+S0303,6A,kasthuri,k2,cross_validation,equal_fold_delta_dice,paired_mean_difference,Rd88db96bfe7a89.dice Ra3f7fbb84933ea.dice Rf16707fbcfbaae.dice Rca830d3c9db4d4.dice Rd8b2d7b0c29165.dice Rdef7687d2b3849.dice R1f08f143f584dd.dice R42509490bab295.dice R04705d72103635.dice Rd53e8d0b35537a.dice,100,percentage_points,0.0403623088978855,+0.04,2
+S0304,6A,kasthuri,k2,official_test_ensemble,dice,value,Rf2bc2ba8edcded.dice,100,percent,92.44093931084394,92.44,2
+S0305,6A,kasthuri,k2,official_test_ensemble,delta_dice,difference,Rf2bc2ba8edcded.dice R9a0d745142d8cf.dice,100,percentage_points,-0.1795705895944577,-0.18,2
+S0306,6A,kasthuri,k2,cross_validation,iou,value,R5ced06c0a1b534.iou,100,percent,88.72538760590903,88.73,2
+S0307,6A,kasthuri,k2,cross_validation,pooled_delta_iou,difference,R5ced06c0a1b534.iou Ra7a4c4646b0c07.iou,100,percentage_points,0.03751785837666777,+0.04,2
+S0308,6A,kasthuri,k2,cross_validation,equal_fold_delta_iou,paired_mean_difference,Rd88db96bfe7a89.iou Ra3f7fbb84933ea.iou Rf16707fbcfbaae.iou Rca830d3c9db4d4.iou Rd8b2d7b0c29165.iou Rdef7687d2b3849.iou R1f08f143f584dd.iou R42509490bab295.iou R04705d72103635.iou Rd53e8d0b35537a.iou,100,percentage_points,0.07003088641781341,+0.07,2
+S0309,6A,kasthuri,k2,official_test_ensemble,iou,value,Rf2bc2ba8edcded.iou,100,percent,85.9443534729229,85.94,2
+S0310,6A,kasthuri,k2,official_test_ensemble,delta_iou,difference,Rf2bc2ba8edcded.iou R9a0d745142d8cf.iou,100,percentage_points,-0.31095451425532383,-0.31,2
+S0311,6A,kasthuri,k2,official_test_fold_models,dice_mean,mean,Rbb9448b782e88a.dice Ra00a2e8a315dbb.dice Rd16b3565c15474.dice R5224d50ed0a340.dice Re821433995ed22.dice,100,percent,92.36311477630636,92.36,2
+S0312,6A,kasthuri,k2,official_test_fold_models,dice_sample_sd,sample_sd,Rbb9448b782e88a.dice Ra00a2e8a315dbb.dice Rd16b3565c15474.dice R5224d50ed0a340.dice Re821433995ed22.dice,100,percentage_points,0.14169310651883532,0.14,2
+S0313,6B,lucchi,k1,cross_validation,pq,value,Rd3463315edbdc0.pq,100,percent,84.88772207553815,84.89,2
+S0314,6B,lucchi,k1,cross_validation,pooled_delta_pq,difference,Rd3463315edbdc0.pq Rcfa05bee606348.pq,100,percentage_points,0.2146161649514755,+0.21,2
+S0315,6B,lucchi,k1,official_test_ensemble,delta_pq,difference,R49edc59e5c5878.pq Rd6f6de75ecef44.pq,100,percentage_points,0.572324681086045,+0.57,2
+S0316,6B,lucchi,k1,cross_validation,aji_plus,value,Rd3463315edbdc0.aji_plus,100,percent,88.18241930998825,88.18,2
+S0317,6B,lucchi,k1,cross_validation,pooled_delta_aji_plus,difference,Rd3463315edbdc0.aji_plus Rcfa05bee606348.aji_plus,100,percentage_points,-0.009531654077010732,-0.01,2
+S0318,6B,lucchi,k1,official_test_ensemble,delta_aji_plus,difference,R49edc59e5c5878.aji_plus Rd6f6de75ecef44.aji_plus,100,percentage_points,0.3406253890584021,+0.34,2
+S0319,6B,lucchi,k1,official_test_ensemble,pq,value,R49edc59e5c5878.pq,100,percent,85.05281008665968,85.05,2
+S0320,6B,lucchi,k1,official_test_ensemble,sq,value,R49edc59e5c5878.sq,100,percent,90.03432485745664,90.03,2
+S0321,6B,lucchi,k1,official_test_ensemble,rq,value,R49edc59e5c5878.rq,100,percent,94.46709376820036,94.47,2
+S0322,6B,lucchi,k1,official_test_ensemble,aji_plus,value,R49edc59e5c5878.aji_plus,100,percent,88.7545558482723,88.75,2
+S0323,6B,lucchi,k2,cross_validation,pq,value,R7d166932df828b.pq,100,percent,85.36825953618467,85.37,2
+S0324,6B,lucchi,k2,cross_validation,pooled_delta_pq,difference,R7d166932df828b.pq Rcfa05bee606348.pq,100,percentage_points,0.6951536255979884,+0.70,2
+S0325,6B,lucchi,k2,official_test_ensemble,delta_pq,difference,R6227fd40f7d10a.pq Rd6f6de75ecef44.pq,100,percentage_points,0.6855808722314727,+0.69,2
+S0326,6B,lucchi,k2,cross_validation,aji_plus,value,R7d166932df828b.aji_plus,100,percent,89.07184028412438,89.07,2
+S0327,6B,lucchi,k2,cross_validation,pooled_delta_aji_plus,difference,R7d166932df828b.aji_plus Rcfa05bee606348.aji_plus,100,percentage_points,0.8798893200591129,+0.88,2
+S0328,6B,lucchi,k2,official_test_ensemble,delta_aji_plus,difference,R6227fd40f7d10a.aji_plus Rd6f6de75ecef44.aji_plus,100,percentage_points,0.43918586979375673,+0.44,2
+S0329,6B,lucchi,k2,official_test_ensemble,pq,value,R6227fd40f7d10a.pq,100,percent,85.16606627780511,85.17,2
+S0330,6B,lucchi,k2,official_test_ensemble,sq,value,R6227fd40f7d10a.sq,100,percent,90.0257063486651,90.03,2
+S0331,6B,lucchi,k2,official_test_ensemble,rq,value,R6227fd40f7d10a.rq,100,percent,94.60194174757281,94.60,2
+S0332,6B,lucchi,k2,official_test_ensemble,aji_plus,value,R6227fd40f7d10a.aji_plus,100,percent,88.85311632900766,88.85,2
+S0333,6B,kasthuri,k1,cross_validation,pq,value,R4aff6f2b02c307.pq,100,percent,64.22850646530743,64.23,2
+S0334,6B,kasthuri,k1,cross_validation,pooled_delta_pq,difference,R4aff6f2b02c307.pq Ra7a4c4646b0c07.pq,100,percentage_points,0.31255537723109406,+0.31,2
+S0335,6B,kasthuri,k1,official_test_ensemble,delta_pq,difference,R772860fb0ca6a5.pq R9a0d745142d8cf.pq,100,percentage_points,0.12080711688940982,+0.12,2
+S0336,6B,kasthuri,k1,cross_validation,aji_plus,value,R4aff6f2b02c307.aji_plus,100,percent,86.3489976964854,86.35,2
+S0337,6B,kasthuri,k1,cross_validation,pooled_delta_aji_plus,difference,R4aff6f2b02c307.aji_plus Ra7a4c4646b0c07.aji_plus,100,percentage_points,0.46133758625670485,+0.46,2
+S0338,6B,kasthuri,k1,official_test_ensemble,delta_aji_plus,difference,R772860fb0ca6a5.aji_plus R9a0d745142d8cf.aji_plus,100,percentage_points,0.3234302798543087,+0.32,2
+S0339,6B,kasthuri,k1,official_test_ensemble,pq,value,R772860fb0ca6a5.pq,100,percent,64.71820715846897,64.72,2
+S0340,6B,kasthuri,k1,official_test_ensemble,sq,value,R772860fb0ca6a5.sq,100,percent,87.73607779839406,87.74,2
+S0341,6B,kasthuri,k1,official_test_ensemble,rq,value,R772860fb0ca6a5.rq,100,percent,73.76464595007641,73.76,2
+S0342,6B,kasthuri,k1,official_test_ensemble,aji_plus,value,R772860fb0ca6a5.aji_plus,100,percent,85.60299885531086,85.60,2
+S0343,6B,kasthuri,k2,cross_validation,pq,value,R5ced06c0a1b534.pq,100,percent,64.06084515914085,64.06,2
+S0344,6B,kasthuri,k2,cross_validation,pooled_delta_pq,difference,R5ced06c0a1b534.pq Ra7a4c4646b0c07.pq,100,percentage_points,0.14489407106451635,+0.14,2
+S0345,6B,kasthuri,k2,official_test_ensemble,delta_pq,difference,Rf2bc2ba8edcded.pq R9a0d745142d8cf.pq,100,percentage_points,0.08906147268227249,+0.09,2
+S0346,6B,kasthuri,k2,cross_validation,aji_plus,value,R5ced06c0a1b534.aji_plus,100,percent,86.38515385470774,86.39,2
+S0347,6B,kasthuri,k2,cross_validation,pooled_delta_aji_plus,difference,R5ced06c0a1b534.aji_plus Ra7a4c4646b0c07.aji_plus,100,percentage_points,0.4974937444790495,+0.50,2
+S0348,6B,kasthuri,k2,official_test_ensemble,delta_aji_plus,difference,Rf2bc2ba8edcded.aji_plus R9a0d745142d8cf.aji_plus,100,percentage_points,-0.0368659003430194,-0.04,2
+S0349,6B,kasthuri,k2,official_test_ensemble,pq,value,Rf2bc2ba8edcded.pq,100,percent,64.68646151426184,64.69,2
+S0350,6B,kasthuri,k2,official_test_ensemble,sq,value,Rf2bc2ba8edcded.sq,100,percent,87.72710634262755,87.73,2
+S0351,6B,kasthuri,k2,official_test_ensemble,rq,value,Rf2bc2ba8edcded.rq,100,percent,73.73600271462504,73.74,2
+S0352,6B,kasthuri,k2,official_test_ensemble,aji_plus,value,Rf2bc2ba8edcded.aji_plus,100,percent,85.24270267511352,85.24,2
+S0353,7A,lucchi,k3,cross_validation,dice,value,R75683af62a4868.dice,100,percent,94.11704518599265,94.12,2
+S0354,7A,lucchi,k3,official_test_ensemble,dice,value,R3aceea4f3c13eb.dice,100,percent,93.66884135554491,93.67,2
+S0355,7A,lucchi,k3,cross_validation,iou,value,R75683af62a4868.iou,100,percent,88.88781518358404,88.89,2
+S0356,7A,lucchi,k3,official_test_ensemble,iou,value,R3aceea4f3c13eb.iou,100,percent,88.09162107294458,88.09,2
+S0357,7A,lucchi,k3,official_test_fold_models,dice_mean,mean,R1dd88018df543a.dice R63a7da9b00ff5d.dice Reb43092ac23b20.dice R640b7d88e325ac.dice R424dee9b48f5ff.dice,100,percent,93.49925946785798,93.50,2
+S0358,7A,lucchi,k3,official_test_fold_models,dice_sample_sd,sample_sd,R1dd88018df543a.dice R63a7da9b00ff5d.dice Reb43092ac23b20.dice R640b7d88e325ac.dice R424dee9b48f5ff.dice,100,percentage_points,0.34730772733666476,0.35,2
+S0359,7A,lucchi,unet,cross_validation,dice,value,R9a7fab89487cc8.dice,100,percent,94.27338418195258,94.27,2
+S0360,7A,lucchi,unet,official_test_ensemble,dice,value,R747b9c0f44396b.dice,100,percent,93.21074614919304,93.21,2
+S0361,7A,lucchi,unet,cross_validation,iou,value,R9a7fab89487cc8.iou,100,percent,89.1671254702737,89.17,2
+S0362,7A,lucchi,unet,official_test_ensemble,iou,value,R747b9c0f44396b.iou,100,percent,87.28476207860373,87.28,2
+S0363,7A,lucchi,unet,official_test_fold_models,dice_mean,mean,Re34802c17d4768.dice R464e202cec2a7c.dice R5b061c7c90ecdd.dice R3a2c7fea2c4519.dice Rff3deded98c4e0.dice,100,percent,93.10465278506098,93.10,2
+S0364,7A,lucchi,unet,official_test_fold_models,dice_sample_sd,sample_sd,Re34802c17d4768.dice R464e202cec2a7c.dice R5b061c7c90ecdd.dice R3a2c7fea2c4519.dice Rff3deded98c4e0.dice,100,percentage_points,0.3006126614179596,0.30,2
+S0365,7A,lucchi,unet_plus_plus,cross_validation,dice,value,R77aad02cb33979.dice,100,percent,94.75984116073177,94.76,2
+S0366,7A,lucchi,unet_plus_plus,official_test_ensemble,dice,value,R5b65b8d61247c9.dice,100,percent,93.01582138189522,93.02,2
+S0367,7A,lucchi,unet_plus_plus,cross_validation,iou,value,R77aad02cb33979.iou,100,percent,90.04152236738554,90.04,2
+S0368,7A,lucchi,unet_plus_plus,official_test_ensemble,iou,value,R5b65b8d61247c9.iou,100,percent,86.94352995308626,86.94,2
+S0369,7A,lucchi,unet_plus_plus,official_test_fold_models,dice_mean,mean,Redbf0cb10dca98.dice Ra0f75d362b98b8.dice Ref2766ebf4f686.dice R7afb850666981f.dice R805eb298f630d0.dice,100,percent,92.93059258485734,92.93,2
+S0370,7A,lucchi,unet_plus_plus,official_test_fold_models,dice_sample_sd,sample_sd,Redbf0cb10dca98.dice Ra0f75d362b98b8.dice Ref2766ebf4f686.dice R7afb850666981f.dice R805eb298f630d0.dice,100,percentage_points,0.3257291439253485,0.33,2
+S0371,7A,lucchi,deeplabv3,cross_validation,dice,value,R586f297563e704.dice,100,percent,94.56504049438212,94.57,2
+S0372,7A,lucchi,deeplabv3,official_test_ensemble,dice,value,R800d3d268e5643.dice,100,percent,93.51616668534851,93.52,2
+S0373,7A,lucchi,deeplabv3,cross_validation,iou,value,R586f297563e704.iou,100,percent,89.69040338972523,89.69,2
+S0374,7A,lucchi,deeplabv3,official_test_ensemble,iou,value,R800d3d268e5643.iou,100,percent,87.8219385744834,87.82,2
+S0375,7A,lucchi,deeplabv3,official_test_fold_models,dice_mean,mean,R59d9c682648fa5.dice R088c183f8ec456.dice Re1bec285b4469a.dice Rf262e8c856e579.dice Re6569bd835f001.dice,100,percent,93.01023207390895,93.01,2
+S0376,7A,lucchi,deeplabv3,official_test_fold_models,dice_sample_sd,sample_sd,R59d9c682648fa5.dice R088c183f8ec456.dice Re1bec285b4469a.dice Rf262e8c856e579.dice Re6569bd835f001.dice,100,percentage_points,0.23937521789446728,0.24,2
+S0377,7A,kasthuri,k3,cross_validation,dice,value,R9a2d74b111df37.dice,100,percent,93.99756472570395,94.00,2
+S0378,7A,kasthuri,k3,official_test_ensemble,dice,value,Ra01d1786ffc915.dice,100,percent,92.361573754355,92.36,2
+S0379,7A,kasthuri,k3,cross_validation,iou,value,R9a2d74b111df37.iou,100,percent,88.67491061169697,88.67,2
+S0380,7A,kasthuri,k3,official_test_ensemble,iou,value,Ra01d1786ffc915.iou,100,percent,85.80725023196993,85.81,2
+S0381,7A,kasthuri,k3,official_test_fold_models,dice_mean,mean,R3261cb0000e84e.dice R68c7ea05bd0356.dice R474e74d21598f3.dice Ra69efd4a7e0636.dice Ref11d324b903c9.dice,100,percent,92.2696519853009,92.27,2
+S0382,7A,kasthuri,k3,official_test_fold_models,dice_sample_sd,sample_sd,R3261cb0000e84e.dice R68c7ea05bd0356.dice R474e74d21598f3.dice Ra69efd4a7e0636.dice Ref11d324b903c9.dice,100,percentage_points,0.12953927540613863,0.13,2
+S0383,7A,kasthuri,unet,cross_validation,dice,value,R0bfe4cf6495b35.dice,100,percent,93.90607772007642,93.91,2
+S0384,7A,kasthuri,unet,official_test_ensemble,dice,value,R1f4fb1170a4317.dice,100,percent,92.39800872740187,92.40,2
+S0385,7A,kasthuri,unet,cross_validation,iou,value,R0bfe4cf6495b35.iou,100,percent,88.51221229460239,88.51,2
+S0386,7A,kasthuri,unet,official_test_ensemble,iou,value,R1f4fb1170a4317.iou,100,percent,85.87016618802285,85.87,2
+S0387,7A,kasthuri,unet,official_test_fold_models,dice_mean,mean,Rd1d6569807e818.dice Rfcaace8955a584.dice R7c4aff387c4b26.dice R4d0ad3dc8c8b9b.dice R9432a2476067ab.dice,100,percent,92.27004013374761,92.27,2
+S0388,7A,kasthuri,unet,official_test_fold_models,dice_sample_sd,sample_sd,Rd1d6569807e818.dice Rfcaace8955a584.dice R7c4aff387c4b26.dice R4d0ad3dc8c8b9b.dice R9432a2476067ab.dice,100,percentage_points,0.09443676397539362,0.09,2
+S0389,7A,kasthuri,unet_plus_plus,cross_validation,dice,value,R5a76577af0d0f7.dice,100,percent,93.9036674881195,93.90,2
+S0390,7A,kasthuri,unet_plus_plus,official_test_ensemble,dice,value,Rf5780d01fc3900.dice,100,percent,92.24832391352318,92.25,2
+S0391,7A,kasthuri,unet_plus_plus,cross_validation,iou,value,R5a76577af0d0f7.iou,100,percent,88.50792978881181,88.51,2
+S0392,7A,kasthuri,unet_plus_plus,official_test_ensemble,iou,value,Rf5780d01fc3900.iou,100,percent,85.61196193318486,85.61,2
+S0393,7A,kasthuri,unet_plus_plus,official_test_fold_models,dice_mean,mean,R37402a0e486d22.dice R2d15754d37d067.dice R3d26d479eb4483.dice R36caffe2d4fe4c.dice R546e8ea530c71f.dice,100,percent,92.17871682314409,92.18,2
+S0394,7A,kasthuri,unet_plus_plus,official_test_fold_models,dice_sample_sd,sample_sd,R37402a0e486d22.dice R2d15754d37d067.dice R3d26d479eb4483.dice R36caffe2d4fe4c.dice R546e8ea530c71f.dice,100,percentage_points,0.20187486890413117,0.20,2
+S0395,7A,kasthuri,deeplabv3,cross_validation,dice,value,R05fdb276a3923b.dice,100,percent,93.43832486018368,93.44,2
+S0396,7A,kasthuri,deeplabv3,official_test_ensemble,dice,value,R60b383b267ea5b.dice,100,percent,91.84882748903274,91.85,2
+S0397,7A,kasthuri,deeplabv3,cross_validation,iou,value,R05fdb276a3923b.iou,100,percent,87.68473725435165,87.68,2
+S0398,7A,kasthuri,deeplabv3,official_test_ensemble,iou,value,R60b383b267ea5b.iou,100,percent,84.92633538459204,84.93,2
+S0399,7A,kasthuri,deeplabv3,official_test_fold_models,dice_mean,mean,Rc8544c1e8b5291.dice R2328dceb14727f.dice R32362dd9f4755d.dice R3541951a69a653.dice R483475f0561b9d.dice,100,percent,91.6804190472026,91.68,2
+S0400,7A,kasthuri,deeplabv3,official_test_fold_models,dice_sample_sd,sample_sd,Rc8544c1e8b5291.dice R2328dceb14727f.dice R32362dd9f4755d.dice R3541951a69a653.dice R483475f0561b9d.dice,100,percentage_points,0.12965344568626966,0.13,2
+S0401,7A,lucchi_pp,k3,cross_validation,dice,value,R61acded93ea1df.dice,100,percent,96.16759111106964,96.17,2
+S0402,7A,lucchi_pp,k3,official_test_ensemble,dice,value,R58d4f17d403231.dice,100,percent,94.83829918132626,94.84,2
+S0403,7A,lucchi_pp,k3,cross_validation,iou,value,R61acded93ea1df.iou,100,percent,92.618087300604,92.62,2
+S0404,7A,lucchi_pp,k3,official_test_ensemble,iou,value,R58d4f17d403231.iou,100,percent,90.18330670103207,90.18,2
+S0405,7A,lucchi_pp,k3,official_test_fold_models,dice_mean,mean,R69f3ac26d71153.dice R75a1937d2b1395.dice R159c7fc1cd0a71.dice Re3fb7088c948e5.dice R56ef1912a16d12.dice,100,percent,94.67493984291309,94.67,2
+S0406,7A,lucchi_pp,k3,official_test_fold_models,dice_sample_sd,sample_sd,R69f3ac26d71153.dice R75a1937d2b1395.dice R159c7fc1cd0a71.dice Re3fb7088c948e5.dice R56ef1912a16d12.dice,100,percentage_points,0.17927248071259186,0.18,2
+S0407,7A,lucchi_pp,unet,cross_validation,dice,value,R1bfc75b8e4f232.dice,100,percent,95.83220333043383,95.83,2
+S0408,7A,lucchi_pp,unet,official_test_ensemble,dice,value,Re2a67fa61a6f0f.dice,100,percent,94.7355023169749,94.74,2
+S0409,7A,lucchi_pp,unet,cross_validation,iou,value,R1bfc75b8e4f232.iou,100,percent,91.99791720124989,92.00,2
+S0410,7A,lucchi_pp,unet,official_test_ensemble,iou,value,Re2a67fa61a6f0f.iou,100,percent,89.99758171291963,90.00,2
+S0411,7A,lucchi_pp,unet,official_test_fold_models,dice_mean,mean,R0054cfb660717d.dice R9c246a81b9b3c6.dice R2030244e7597ce.dice R0b327a1a60a633.dice Rd1515e8729591c.dice,100,percent,94.66044385382966,94.66,2
+S0412,7A,lucchi_pp,unet,official_test_fold_models,dice_sample_sd,sample_sd,R0054cfb660717d.dice R9c246a81b9b3c6.dice R2030244e7597ce.dice R0b327a1a60a633.dice Rd1515e8729591c.dice,100,percentage_points,0.3337027725165213,0.33,2
+S0413,7A,lucchi_pp,unet_plus_plus,cross_validation,dice,value,R90a7db4c50d551.dice,100,percent,95.83661314691551,95.84,2
+S0414,7A,lucchi_pp,unet_plus_plus,official_test_ensemble,dice,value,Re269d0911fc7fd.dice,100,percent,94.6868288225092,94.69,2
+S0415,7A,lucchi_pp,unet_plus_plus,cross_validation,iou,value,R90a7db4c50d551.iou,100,percent,92.0060455427459,92.01,2
+S0416,7A,lucchi_pp,unet_plus_plus,official_test_ensemble,iou,value,Re269d0911fc7fd.iou,100,percent,89.90976889578953,89.91,2
+S0417,7A,lucchi_pp,unet_plus_plus,official_test_fold_models,dice_mean,mean,Rc8f45c09cdd434.dice R0bb6c29843e311.dice Rf9bd27d0a83796.dice Rf45aa33cde8c1d.dice Rd32e6eef0e02ab.dice,100,percent,94.69479696793343,94.69,2
+S0418,7A,lucchi_pp,unet_plus_plus,official_test_fold_models,dice_sample_sd,sample_sd,Rc8f45c09cdd434.dice R0bb6c29843e311.dice Rf9bd27d0a83796.dice Rf45aa33cde8c1d.dice Rd32e6eef0e02ab.dice,100,percentage_points,0.5294662567127111,0.53,2
+S0419,7A,lucchi_pp,deeplabv3,cross_validation,dice,value,R29023ec94bcb4f.dice,100,percent,94.84562743137509,94.85,2
+S0420,7A,lucchi_pp,deeplabv3,official_test_ensemble,dice,value,Rc1f3a2ee2c1cd8.dice,100,percent,94.47926180530388,94.48,2
+S0421,7A,lucchi_pp,deeplabv3,cross_validation,iou,value,R29023ec94bcb4f.iou,100,percent,90.1965606513203,90.20,2
+S0422,7A,lucchi_pp,deeplabv3,official_test_ensemble,iou,value,Rc1f3a2ee2c1cd8.iou,100,percent,89.53620247707171,89.54,2
+S0423,7A,lucchi_pp,deeplabv3,official_test_fold_models,dice_mean,mean,R66baaccfd35b0b.dice R0511f0eb323f2e.dice R5605343d68d56c.dice R421668160588cd.dice R9d210917f0c195.dice,100,percent,93.98357229769829,93.98,2
+S0424,7A,lucchi_pp,deeplabv3,official_test_fold_models,dice_sample_sd,sample_sd,R66baaccfd35b0b.dice R0511f0eb323f2e.dice R5605343d68d56c.dice R421668160588cd.dice R9d210917f0c195.dice,100,percentage_points,0.7431312914401134,0.74,2
+S0425,7A,kasthuri_pp,k3,cross_validation,dice,value,R7b4864ca4063c3.dice,100,percent,96.54335427452361,96.54,2
+S0426,7A,kasthuri_pp,k3,official_test_ensemble,dice,value,R6ad662906d2679.dice,100,percent,95.56252099587428,95.56,2
+S0427,7A,kasthuri_pp,k3,cross_validation,iou,value,R7b4864ca4063c3.iou,100,percent,93.31769225410875,93.32,2
+S0428,7A,kasthuri_pp,k3,official_test_ensemble,iou,value,R6ad662906d2679.iou,100,percent,91.50213305330662,91.50,2
+S0429,7A,kasthuri_pp,k3,official_test_fold_models,dice_mean,mean,R5be74953f6557c.dice R96d4de279407f4.dice Rd38e615ab0d470.dice Rc2da329c34a079.dice R1cac0ee179c2c7.dice,100,percent,95.55215894324172,95.55,2
+S0430,7A,kasthuri_pp,k3,official_test_fold_models,dice_sample_sd,sample_sd,R5be74953f6557c.dice R96d4de279407f4.dice Rd38e615ab0d470.dice Rc2da329c34a079.dice R1cac0ee179c2c7.dice,100,percentage_points,0.10707601249325847,0.11,2
+S0431,7A,kasthuri_pp,unet,cross_validation,dice,value,Rdce2cab0a7d796.dice,100,percent,96.55328438024273,96.55,2
+S0432,7A,kasthuri_pp,unet,official_test_ensemble,dice,value,Rbdeb837bd9ee98.dice,100,percent,95.58531595320542,95.59,2
+S0433,7A,kasthuri_pp,unet,cross_validation,iou,value,Rdce2cab0a7d796.iou,100,percent,93.3362492968332,93.34,2
+S0434,7A,kasthuri_pp,unet,official_test_ensemble,iou,value,Rbdeb837bd9ee98.iou,100,percent,91.54394022814628,91.54,2
+S0435,7A,kasthuri_pp,unet,official_test_fold_models,dice_mean,mean,R948a7b17aeb5d6.dice Rc7b655096995a1.dice R19edf815dab691.dice R147b153cb28b53.dice R2b2b6e78ab5050.dice,100,percent,95.47663764183083,95.48,2
+S0436,7A,kasthuri_pp,unet,official_test_fold_models,dice_sample_sd,sample_sd,R948a7b17aeb5d6.dice Rc7b655096995a1.dice R19edf815dab691.dice R147b153cb28b53.dice R2b2b6e78ab5050.dice,100,percentage_points,0.062147913469350634,0.06,2
+S0437,7A,kasthuri_pp,unet_plus_plus,cross_validation,dice,value,R6a1776549e0eb7.dice,100,percent,96.45916263221896,96.46,2
+S0438,7A,kasthuri_pp,unet_plus_plus,official_test_ensemble,dice,value,Rd010090fbc943f.dice,100,percent,95.64432989422133,95.64,2
+S0439,7A,kasthuri_pp,unet_plus_plus,cross_validation,iou,value,R6a1776549e0eb7.iou,100,percent,93.16050080761113,93.16,2
+S0440,7A,kasthuri_pp,unet_plus_plus,official_test_ensemble,iou,value,Rd010090fbc943f.iou,100,percent,91.65225981230611,91.65,2
+S0441,7A,kasthuri_pp,unet_plus_plus,official_test_fold_models,dice_mean,mean,Raaee1bd0b95dc9.dice Ra5bae814f12017.dice R56e9e8dbea9eda.dice Rd009777765a48f.dice Rb2fb4a83f23462.dice,100,percent,95.53831687884083,95.54,2
+S0442,7A,kasthuri_pp,unet_plus_plus,official_test_fold_models,dice_sample_sd,sample_sd,Raaee1bd0b95dc9.dice Ra5bae814f12017.dice R56e9e8dbea9eda.dice Rd009777765a48f.dice Rb2fb4a83f23462.dice,100,percentage_points,0.1625240949982158,0.16,2
+S0443,7A,kasthuri_pp,deeplabv3,cross_validation,dice,value,R1cb8f7fa65e7a1.dice,100,percent,95.61895465048464,95.62,2
+S0444,7A,kasthuri_pp,deeplabv3,official_test_ensemble,dice,value,R140ab4327e7647.dice,100,percent,94.76519735941241,94.77,2
+S0445,7A,kasthuri_pp,deeplabv3,cross_validation,iou,value,R1cb8f7fa65e7a1.iou,100,percent,91.60566875940816,91.61,2
+S0446,7A,kasthuri_pp,deeplabv3,official_test_ensemble,iou,value,R140ab4327e7647.iou,100,percent,90.05119502439473,90.05,2
+S0447,7A,kasthuri_pp,deeplabv3,official_test_fold_models,dice_mean,mean,Rdba3b3e4e8a192.dice R8c1972a82af200.dice R1d099231855f5d.dice R95fca35ab7ee89.dice Rb962c907718729.dice,100,percent,94.60186308402854,94.60,2
+S0448,7A,kasthuri_pp,deeplabv3,official_test_fold_models,dice_sample_sd,sample_sd,Rdba3b3e4e8a192.dice R8c1972a82af200.dice R1d099231855f5d.dice R95fca35ab7ee89.dice Rb962c907718729.dice,100,percentage_points,0.14030026481438343,0.14,2
+S0449,7B,lucchi,nnunet,cross_validation,dice,value,R669e0b8a7948cb.dice,100,percent,94.28554135605425,94.29,2
+S0450,7B,lucchi,nnunet,official_test_ensemble,dice,value,R4f51a177e33fca.dice,100,percent,93.1703833145269,93.17,2
+S0451,7B,lucchi,nnunet,cross_validation,iou,value,R669e0b8a7948cb.iou,100,percent,89.18887971002628,89.19,2
+S0452,7B,lucchi,nnunet,official_test_ensemble,iou,value,R4f51a177e33fca.iou,100,percent,87.21400132777636,87.21,2
+S0453,7B,lucchi,nnunet,official_test_fold_models,dice_mean,mean,R016c2cbf78528f.dice Rb709e6e86c9cd3.dice Re77b22108fdb1b.dice Rc8835a8e28976f.dice Rba3af4b68986ee.dice,100,percent,92.4521584115164,92.45,2
+S0454,7B,lucchi,nnunet,official_test_fold_models,dice_sample_sd,sample_sd,R016c2cbf78528f.dice Rb709e6e86c9cd3.dice Re77b22108fdb1b.dice Rc8835a8e28976f.dice Rba3af4b68986ee.dice,100,percentage_points,0.6387620803977705,0.64,2
+S0455,7B,kasthuri,nnunet,cross_validation,dice,value,R3048d70794ca89.dice,100,percent,92.50754641156237,92.51,2
+S0456,7B,kasthuri,nnunet,official_test_ensemble,dice,value,R80670bf3541d7a.dice,100,percent,92.10876333930909,92.11,2
+S0457,7B,kasthuri,nnunet,cross_validation,iou,value,R3048d70794ca89.iou,100,percent,86.05957285685484,86.06,2
+S0458,7B,kasthuri,nnunet,official_test_ensemble,iou,value,R80670bf3541d7a.iou,100,percent,85.37186725274418,85.37,2
+S0459,7B,kasthuri,nnunet,official_test_fold_models,dice_mean,mean,R12bd408fd58b8d.dice R2830be9184c0b0.dice R7ef16d7ac08609.dice R452d3f89b97288.dice Rd84bec9186398f.dice,100,percent,90.37525062594328,90.38,2
+S0460,7B,kasthuri,nnunet,official_test_fold_models,dice_sample_sd,sample_sd,R12bd408fd58b8d.dice R2830be9184c0b0.dice R7ef16d7ac08609.dice R452d3f89b97288.dice Rd84bec9186398f.dice,100,percentage_points,3.4099238036561723,3.41,2
+S0461,7B,lucchi_pp,nnunet,cross_validation,dice,value,R31f3da5e50dec6.dice,100,percent,95.84533796997266,95.85,2
+S0462,7B,lucchi_pp,nnunet,official_test_ensemble,dice,value,Rac2c3998847809.dice,100,percent,94.23361704617086,94.23,2
+S0463,7B,lucchi_pp,nnunet,cross_validation,iou,value,R31f3da5e50dec6.iou,100,percent,92.02212949655663,92.02,2
+S0464,7B,lucchi_pp,nnunet,official_test_ensemble,iou,value,Rac2c3998847809.iou,100,percent,89.09600046293278,89.10,2
+S0465,7B,lucchi_pp,nnunet,official_test_fold_models,dice_mean,mean,Rd8a069dae1c6ed.dice Ra752d569a117ba.dice Ra503495f6484ec.dice R26aaa6a95e2ac5.dice Re0dc1d1bd91306.dice,100,percent,93.51274647812775,93.51,2
+S0466,7B,lucchi_pp,nnunet,official_test_fold_models,dice_sample_sd,sample_sd,Rd8a069dae1c6ed.dice Ra752d569a117ba.dice Ra503495f6484ec.dice R26aaa6a95e2ac5.dice Re0dc1d1bd91306.dice,100,percentage_points,0.7437303983344388,0.74,2
+S0467,7B,kasthuri_pp,nnunet,cross_validation,dice,value,Rced8973621ab0a.dice,100,percent,94.26206683264583,94.26,2
+S0468,7B,kasthuri_pp,nnunet,official_test_ensemble,dice,value,R6251cff6451f86.dice,100,percent,92.98769445694363,92.99,2
+S0469,7B,kasthuri_pp,nnunet,cross_validation,iou,value,Rced8973621ab0a.iou,100,percent,89.14687852225636,89.15,2
+S0470,7B,kasthuri_pp,nnunet,official_test_ensemble,iou,value,R6251cff6451f86.iou,100,percent,86.89439404660808,86.89,2
+S0471,7B,kasthuri_pp,nnunet,official_test_fold_models,dice_mean,mean,R77ebd7d879a0b6.dice R267eff7f712493.dice Rfe5ff7361d7bde.dice R86485aebe1aac9.dice R3c8e4fcbe9c9e4.dice,100,percent,92.87057702139481,92.87,2
+S0472,7B,kasthuri_pp,nnunet,official_test_fold_models,dice_sample_sd,sample_sd,R77ebd7d879a0b6.dice R267eff7f712493.dice Rfe5ff7361d7bde.dice R86485aebe1aac9.dice R3c8e4fcbe9c9e4.dice,100,percentage_points,5.37201764063311,5.37,2
+S0473,8A,lucchi,k3,cross_validation,pq,value,R75683af62a4868.pq,100,percent,85.5443099970047,85.54,2
+S0474,8A,lucchi,k3,cross_validation,aji_plus,value,R75683af62a4868.aji_plus,100,percent,88.39556937775028,88.40,2
+S0475,8A,lucchi,k3,official_test_ensemble,pq,value,R3aceea4f3c13eb.pq,100,percent,85.35097383095783,85.35,2
+S0476,8A,lucchi,k3,official_test_ensemble,sq,value,R3aceea4f3c13eb.sq,100,percent,90.05757074180076,90.06,2
+S0477,8A,lucchi,k3,official_test_ensemble,rq,value,R3aceea4f3c13eb.rq,100,percent,94.77379095163808,94.77,2
+S0478,8A,lucchi,k3,official_test_ensemble,aji_plus,value,R3aceea4f3c13eb.aji_plus,100,percent,89.05337557799523,89.05,2
+S0479,8A,lucchi,unet,cross_validation,pq,value,R9a7fab89487cc8.pq,100,percent,85.50050948114519,85.50,2
+S0480,8A,lucchi,unet,cross_validation,aji_plus,value,R9a7fab89487cc8.aji_plus,100,percent,88.58009424131906,88.58,2
+S0481,8A,lucchi,unet,official_test_ensemble,pq,value,R747b9c0f44396b.pq,100,percent,84.92205695312177,84.92,2
+S0482,8A,lucchi,unet,official_test_ensemble,sq,value,R747b9c0f44396b.sq,100,percent,90.01528007211567,90.02,2
+S0483,8A,lucchi,unet,official_test_ensemble,rq,value,R747b9c0f44396b.rq,100,percent,94.34182383822672,94.34,2
+S0484,8A,lucchi,unet,official_test_ensemble,aji_plus,value,R747b9c0f44396b.aji_plus,100,percent,88.2632691212027,88.26,2
+S0485,8A,lucchi,unet_plus_plus,cross_validation,pq,value,R77aad02cb33979.pq,100,percent,85.85616529123101,85.86,2
+S0486,8A,lucchi,unet_plus_plus,cross_validation,aji_plus,value,R77aad02cb33979.aji_plus,100,percent,89.65379672769569,89.65,2
+S0487,8A,lucchi,unet_plus_plus,official_test_ensemble,pq,value,R5b65b8d61247c9.pq,100,percent,84.68509588011369,84.69,2
+S0488,8A,lucchi,unet_plus_plus,official_test_ensemble,sq,value,R5b65b8d61247c9.sq,100,percent,90.1069008621119,90.11,2
+S0489,8A,lucchi,unet_plus_plus,official_test_ensemble,rq,value,R5b65b8d61247c9.rq,100,percent,93.98291925465838,93.98,2
+S0490,8A,lucchi,unet_plus_plus,official_test_ensemble,aji_plus,value,R5b65b8d61247c9.aji_plus,100,percent,87.89029682810391,87.89,2
+S0491,8A,lucchi,deeplabv3,cross_validation,pq,value,R586f297563e704.pq,100,percent,84.40526558699719,84.41,2
+S0492,8A,lucchi,deeplabv3,cross_validation,aji_plus,value,R586f297563e704.aji_plus,100,percent,88.3738740198004,88.37,2
+S0493,8A,lucchi,deeplabv3,official_test_ensemble,pq,value,R800d3d268e5643.pq,100,percent,84.08413699724142,84.08,2
+S0494,8A,lucchi,deeplabv3,official_test_ensemble,sq,value,R800d3d268e5643.sq,100,percent,88.88146846492634,88.88,2
+S0495,8A,lucchi,deeplabv3,official_test_ensemble,rq,value,R800d3d268e5643.rq,100,percent,94.60255152109912,94.60,2
+S0496,8A,lucchi,deeplabv3,official_test_ensemble,aji_plus,value,R800d3d268e5643.aji_plus,100,percent,88.35245505059109,88.35,2
+S0497,8A,kasthuri,k3,cross_validation,pq,value,R9a2d74b111df37.pq,100,percent,64.00192574392949,64.00,2
+S0498,8A,kasthuri,k3,cross_validation,aji_plus,value,R9a2d74b111df37.aji_plus,100,percent,86.34680203765154,86.35,2
+S0499,8A,kasthuri,k3,official_test_ensemble,pq,value,Ra01d1786ffc915.pq,100,percent,64.70494351753302,64.70,2
+S0500,8A,kasthuri,k3,official_test_ensemble,sq,value,Ra01d1786ffc915.sq,100,percent,87.63551950456872,87.64,2
+S0501,8A,kasthuri,k3,official_test_ensemble,rq,value,Ra01d1786ffc915.rq,100,percent,73.83415295913176,73.83,2
+S0502,8A,kasthuri,k3,official_test_ensemble,aji_plus,value,Ra01d1786ffc915.aji_plus,100,percent,85.17576935803669,85.18,2
+S0503,8A,kasthuri,unet,cross_validation,pq,value,R0bfe4cf6495b35.pq,100,percent,63.80215926033564,63.80,2
+S0504,8A,kasthuri,unet,cross_validation,aji_plus,value,R0bfe4cf6495b35.aji_plus,100,percent,86.21373078495932,86.21,2
+S0505,8A,kasthuri,unet,official_test_ensemble,pq,value,R1f4fb1170a4317.pq,100,percent,64.68205142510628,64.68,2
+S0506,8A,kasthuri,unet,official_test_ensemble,sq,value,R1f4fb1170a4317.sq,100,percent,87.69565159866642,87.70,2
+S0507,8A,kasthuri,unet,official_test_ensemble,rq,value,R1f4fb1170a4317.rq,100,percent,73.75742154368109,73.76,2
+S0508,8A,kasthuri,unet,official_test_ensemble,aji_plus,value,R1f4fb1170a4317.aji_plus,100,percent,85.15168427319692,85.15,2
+S0509,8A,kasthuri,unet_plus_plus,cross_validation,pq,value,R5a76577af0d0f7.pq,100,percent,63.820052708919704,63.82,2
+S0510,8A,kasthuri,unet_plus_plus,cross_validation,aji_plus,value,R5a76577af0d0f7.aji_plus,100,percent,86.09656896503614,86.10,2
+S0511,8A,kasthuri,unet_plus_plus,official_test_ensemble,pq,value,Rf5780d01fc3900.pq,100,percent,64.56199262730956,64.56,2
+S0512,8A,kasthuri,unet_plus_plus,official_test_ensemble,sq,value,Rf5780d01fc3900.sq,100,percent,87.70265158695989,87.70,2
+S0513,8A,kasthuri,unet_plus_plus,official_test_ensemble,rq,value,Rf5780d01fc3900.rq,100,percent,73.61464158617184,73.61,2
+S0514,8A,kasthuri,unet_plus_plus,official_test_ensemble,aji_plus,value,Rf5780d01fc3900.aji_plus,100,percent,84.93410096037033,84.93,2
+S0515,8A,kasthuri,deeplabv3,cross_validation,pq,value,R05fdb276a3923b.pq,100,percent,62.09911586446283,62.10,2
+S0516,8A,kasthuri,deeplabv3,cross_validation,aji_plus,value,R05fdb276a3923b.aji_plus,100,percent,83.95609494806054,83.96,2
+S0517,8A,kasthuri,deeplabv3,official_test_ensemble,pq,value,R60b383b267ea5b.pq,100,percent,63.737180473380306,63.74,2
+S0518,8A,kasthuri,deeplabv3,official_test_ensemble,sq,value,R60b383b267ea5b.sq,100,percent,86.64180672783185,86.64,2
+S0519,8A,kasthuri,deeplabv3,official_test_ensemble,rq,value,R60b383b267ea5b.rq,100,percent,73.56400204533833,73.56,2
+S0520,8A,kasthuri,deeplabv3,official_test_ensemble,aji_plus,value,R60b383b267ea5b.aji_plus,100,percent,84.35841561542642,84.36,2
+S0521,8A,lucchi_pp,k3,cross_validation,pq,value,R61acded93ea1df.pq,100,percent,87.46644705379786,87.47,2
+S0522,8A,lucchi_pp,k3,cross_validation,aji_plus,value,R61acded93ea1df.aji_plus,100,percent,91.32104350139167,91.32,2
+S0523,8A,lucchi_pp,k3,official_test_ensemble,pq,value,R58d4f17d403231.pq,100,percent,88.08678192322664,88.09,2
+S0524,8A,lucchi_pp,k3,official_test_ensemble,sq,value,R58d4f17d403231.sq,100,percent,93.13433329487194,93.13,2
+S0525,8A,lucchi_pp,k3,official_test_ensemble,rq,value,R58d4f17d403231.rq,100,percent,94.58035378246143,94.58,2
+S0526,8A,lucchi_pp,k3,official_test_ensemble,aji_plus,value,R58d4f17d403231.aji_plus,100,percent,90.02149838193819,90.02,2
+S0527,8A,lucchi_pp,unet,cross_validation,pq,value,R1bfc75b8e4f232.pq,100,percent,87.9179679440205,87.92,2
+S0528,8A,lucchi_pp,unet,cross_validation,aji_plus,value,R1bfc75b8e4f232.aji_plus,100,percent,90.50890615709312,90.51,2
+S0529,8A,lucchi_pp,unet,official_test_ensemble,pq,value,Re2a67fa61a6f0f.pq,100,percent,87.78384783714505,87.78,2
+S0530,8A,lucchi_pp,unet,official_test_ensemble,sq,value,Re2a67fa61a6f0f.sq,100,percent,93.06953407055046,93.07,2
+S0531,8A,lucchi_pp,unet,official_test_ensemble,rq,value,Re2a67fa61a6f0f.rq,100,percent,94.3207126948775,94.32,2
+S0532,8A,lucchi_pp,unet,official_test_ensemble,aji_plus,value,Re2a67fa61a6f0f.aji_plus,100,percent,90.04039561567816,90.04,2
+S0533,8A,lucchi_pp,unet_plus_plus,cross_validation,pq,value,R90a7db4c50d551.pq,100,percent,87.72304799091597,87.72,2
+S0534,8A,lucchi_pp,unet_plus_plus,cross_validation,aji_plus,value,R90a7db4c50d551.aji_plus,100,percent,90.60067988052458,90.60,2
+S0535,8A,lucchi_pp,unet_plus_plus,official_test_ensemble,pq,value,Re269d0911fc7fd.pq,100,percent,87.63411291599232,87.63,2
+S0536,8A,lucchi_pp,unet_plus_plus,official_test_ensemble,sq,value,Re269d0911fc7fd.sq,100,percent,93.26009180740891,93.26,2
+S0537,8A,lucchi_pp,unet_plus_plus,official_test_ensemble,rq,value,Re269d0911fc7fd.rq,100,percent,93.96743153219838,93.97,2
+S0538,8A,lucchi_pp,unet_plus_plus,official_test_ensemble,aji_plus,value,Re269d0911fc7fd.aji_plus,100,percent,90.24434593954886,90.24,2
+S0539,8A,lucchi_pp,deeplabv3,cross_validation,pq,value,R29023ec94bcb4f.pq,100,percent,85.75516382044077,85.76,2
+S0540,8A,lucchi_pp,deeplabv3,cross_validation,aji_plus,value,R29023ec94bcb4f.aji_plus,100,percent,89.11049396738045,89.11,2
+S0541,8A,lucchi_pp,deeplabv3,official_test_ensemble,pq,value,Rc1f3a2ee2c1cd8.pq,100,percent,86.89411730961167,86.89,2
+S0542,8A,lucchi_pp,deeplabv3,official_test_ensemble,sq,value,Rc1f3a2ee2c1cd8.sq,100,percent,91.7196396052713,91.72,2
+S0543,8A,lucchi_pp,deeplabv3,official_test_ensemble,rq,value,Rc1f3a2ee2c1cd8.rq,100,percent,94.73883421650265,94.74,2
+S0544,8A,lucchi_pp,deeplabv3,official_test_ensemble,aji_plus,value,Rc1f3a2ee2c1cd8.aji_plus,100,percent,89.93547992939253,89.94,2
+S0545,8A,kasthuri_pp,k3,cross_validation,pq,value,R7b4864ca4063c3.pq,100,percent,84.69514846270197,84.70,2
+S0546,8A,kasthuri_pp,k3,cross_validation,aji_plus,value,R7b4864ca4063c3.aji_plus,100,percent,91.11230875510215,91.11,2
+S0547,8A,kasthuri_pp,k3,official_test_ensemble,pq,value,R6ad662906d2679.pq,100,percent,86.32742993663027,86.33,2
+S0548,8A,kasthuri_pp,k3,official_test_ensemble,sq,value,R6ad662906d2679.sq,100,percent,94.47627478042429,94.48,2
+S0549,8A,kasthuri_pp,k3,official_test_ensemble,rq,value,R6ad662906d2679.rq,100,percent,91.37471829543126,91.37,2
+S0550,8A,kasthuri_pp,k3,official_test_ensemble,aji_plus,value,R6ad662906d2679.aji_plus,100,percent,91.33422497613147,91.33,2
+S0551,8A,kasthuri_pp,unet,cross_validation,pq,value,Rdce2cab0a7d796.pq,100,percent,84.6915484138297,84.69,2
+S0552,8A,kasthuri_pp,unet,cross_validation,aji_plus,value,Rdce2cab0a7d796.aji_plus,100,percent,91.37321597805092,91.37,2
+S0553,8A,kasthuri_pp,unet,official_test_ensemble,pq,value,Rbdeb837bd9ee98.pq,100,percent,86.27675304410151,86.28,2
+S0554,8A,kasthuri_pp,unet,official_test_ensemble,sq,value,Rbdeb837bd9ee98.sq,100,percent,94.3543026667756,94.35,2
+S0555,8A,kasthuri_pp,unet,official_test_ensemble,rq,value,Rbdeb837bd9ee98.rq,100,percent,91.43912954218845,91.44,2
+S0556,8A,kasthuri_pp,unet,official_test_ensemble,aji_plus,value,Rbdeb837bd9ee98.aji_plus,100,percent,91.25616222896808,91.26,2
+S0557,8A,kasthuri_pp,unet_plus_plus,cross_validation,pq,value,R6a1776549e0eb7.pq,100,percent,84.54424313422622,84.54,2
+S0558,8A,kasthuri_pp,unet_plus_plus,cross_validation,aji_plus,value,R6a1776549e0eb7.aji_plus,100,percent,91.0450642069123,91.05,2
+S0559,8A,kasthuri_pp,unet_plus_plus,official_test_ensemble,pq,value,Rd010090fbc943f.pq,100,percent,86.53596346983208,86.54,2
+S0560,8A,kasthuri_pp,unet_plus_plus,official_test_ensemble,sq,value,Rd010090fbc943f.sq,100,percent,94.47326660688603,94.47,2
+S0561,8A,kasthuri_pp,unet_plus_plus,official_test_ensemble,rq,value,Rd010090fbc943f.rq,100,percent,91.59836065573771,91.60,2
+S0562,8A,kasthuri_pp,unet_plus_plus,official_test_ensemble,aji_plus,value,Rd010090fbc943f.aji_plus,100,percent,91.398376288323,91.40,2
+S0563,8A,kasthuri_pp,deeplabv3,cross_validation,pq,value,R1cb8f7fa65e7a1.pq,100,percent,81.69042912928577,81.69,2
+S0564,8A,kasthuri_pp,deeplabv3,cross_validation,aji_plus,value,R1cb8f7fa65e7a1.aji_plus,100,percent,88.5259454586911,88.53,2
+S0565,8A,kasthuri_pp,deeplabv3,official_test_ensemble,pq,value,R140ab4327e7647.pq,100,percent,83.8582276825497,83.86,2
+S0566,8A,kasthuri_pp,deeplabv3,official_test_ensemble,sq,value,R140ab4327e7647.sq,100,percent,92.31291213412062,92.31,2
+S0567,8A,kasthuri_pp,deeplabv3,official_test_ensemble,rq,value,R140ab4327e7647.rq,100,percent,90.84127641939494,90.84,2
+S0568,8A,kasthuri_pp,deeplabv3,official_test_ensemble,aji_plus,value,R140ab4327e7647.aji_plus,100,percent,89.10100934716955,89.10,2
+S0569,8B,lucchi,nnunet,cross_validation,pq,value,R669e0b8a7948cb.pq,100,percent,84.53491780602282,84.53,2
+S0570,8B,lucchi,nnunet,cross_validation,aji_plus,value,R669e0b8a7948cb.aji_plus,100,percent,89.28455950400142,89.28,2
+S0571,8B,lucchi,nnunet,official_test_ensemble,pq,value,R4f51a177e33fca.pq,100,percent,83.45886693855635,83.46,2
+S0572,8B,lucchi,nnunet,official_test_ensemble,sq,value,R4f51a177e33fca.sq,100,percent,88.93357395347623,88.93,2
+S0573,8B,lucchi,nnunet,official_test_ensemble,rq,value,R4f51a177e33fca.rq,100,percent,93.84404924760602,93.84,2
+S0574,8B,lucchi,nnunet,official_test_ensemble,aji_plus,value,R4f51a177e33fca.aji_plus,100,percent,87.4804383512693,87.48,2
+S0575,8B,kasthuri,nnunet,cross_validation,pq,value,R3048d70794ca89.pq,100,percent,60.68018211381424,60.68,2
+S0576,8B,kasthuri,nnunet,cross_validation,aji_plus,value,R3048d70794ca89.aji_plus,100,percent,83.12324872785094,83.12,2
+S0577,8B,kasthuri,nnunet,official_test_ensemble,pq,value,R80670bf3541d7a.pq,100,percent,63.720684468558275,63.72,2
+S0578,8B,kasthuri,nnunet,official_test_ensemble,sq,value,R80670bf3541d7a.sq,100,percent,87.55950454371091,87.56,2
+S0579,8B,kasthuri,nnunet,official_test_ensemble,rq,value,R80670bf3541d7a.rq,100,percent,72.77414919216226,72.77,2
+S0580,8B,kasthuri,nnunet,official_test_ensemble,aji_plus,value,R80670bf3541d7a.aji_plus,100,percent,84.3133888913973,84.31,2
+S0581,8B,lucchi_pp,nnunet,cross_validation,pq,value,R31f3da5e50dec6.pq,100,percent,86.63918426826747,86.64,2
+S0582,8B,lucchi_pp,nnunet,cross_validation,aji_plus,value,R31f3da5e50dec6.aji_plus,100,percent,91.4805212039522,91.48,2
+S0583,8B,lucchi_pp,nnunet,official_test_ensemble,pq,value,Rac2c3998847809.pq,100,percent,86.40458369242894,86.40,2
+S0584,8B,lucchi_pp,nnunet,official_test_ensemble,sq,value,Rac2c3998847809.sq,100,percent,92.99235610301076,92.99,2
+S0585,8B,lucchi_pp,nnunet,official_test_ensemble,rq,value,Rac2c3998847809.rq,100,percent,92.91579148367386,92.92,2
+S0586,8B,lucchi_pp,nnunet,official_test_ensemble,aji_plus,value,Rac2c3998847809.aji_plus,100,percent,88.72840090604008,88.73,2
+S0587,8B,kasthuri_pp,nnunet,cross_validation,pq,value,Rced8973621ab0a.pq,100,percent,80.52065310936231,80.52,2
+S0588,8B,kasthuri_pp,nnunet,cross_validation,aji_plus,value,Rced8973621ab0a.aji_plus,100,percent,87.57891374773361,87.58,2
+S0589,8B,kasthuri_pp,nnunet,official_test_ensemble,pq,value,R6251cff6451f86.pq,100,percent,85.55110677293165,85.55,2
+S0590,8B,kasthuri_pp,nnunet,official_test_ensemble,sq,value,R6251cff6451f86.sq,100,percent,94.61521717015529,94.62,2
+S0591,8B,kasthuri_pp,nnunet,official_test_ensemble,rq,value,R6251cff6451f86.rq,100,percent,90.420028967515,90.42,2
+S0592,8B,kasthuri_pp,nnunet,official_test_ensemble,aji_plus,value,R6251cff6451f86.aji_plus,100,percent,90.66358986504753,90.66,2
+S0593,9,all_benchmarks,unet,architecture,total_parameters,value,R6b7d8697d9d017.total_parameters,1,parameters,7763713.0,7763713,0
+S0594,9,all_benchmarks,unet,architecture,trainable_parameters,value,R6b7d8697d9d017.trainable_parameters,1,parameters,7763713.0,7763713,0
+S0595,9,all_benchmarks,unet,architecture,fp32_weights,value,R6b7d8697d9d017.total_parameters,3.814697265625e-06,MiB,29.616214752197266,29.62,2
+S0596,9,lucchi,unet,archived_cost,epoch_seconds,mean,R6b7d8697d9d017.epoch_seconds R4629fbe9368152.epoch_seconds Rb0e521037c6f20.epoch_seconds Ra25fd1c641c39d.epoch_seconds Rda0490f5fbd9c1.epoch_seconds,0.016666666666666666,minutes_per_fold,65.01184776873333,65.01,2
+S0597,9,lucchi,unet,archived_cost,peak_rss_bytes,maximum,R6b7d8697d9d017.peak_rss_bytes R4629fbe9368152.peak_rss_bytes Rb0e521037c6f20.peak_rss_bytes Ra25fd1c641c39d.peak_rss_bytes Rda0490f5fbd9c1.peak_rss_bytes,9.313225746154785e-10,GiB,6.697528839111328,6.70,2
+S0598,9,lucchi,unet,archived_cost,peak_tensorflow_bytes,maximum,R6b7d8697d9d017.peak_tensorflow_bytes R4629fbe9368152.peak_tensorflow_bytes Rb0e521037c6f20.peak_tensorflow_bytes Ra25fd1c641c39d.peak_tensorflow_bytes Rda0490f5fbd9c1.peak_tensorflow_bytes,9.313225746154785e-10,GiB,2.647132396697998,2.65,2
+S0599,9,lucchi,unet,archived_cost,inference_seconds,sum,R6b7d8697d9d017.inference_seconds R4629fbe9368152.inference_seconds Rb0e521037c6f20.inference_seconds Ra25fd1c641c39d.inference_seconds Rda0490f5fbd9c1.inference_seconds,1.0,seconds,387.2776940970002,387.3,1
+S0600,9,kasthuri,unet,archived_cost,epoch_seconds,mean,Rbd580fd372cb87.epoch_seconds R3e4d3b9f9505f6.epoch_seconds Reed3039198706a.epoch_seconds R4ad8ecc23fc680.epoch_seconds Rde190741bef4cf.epoch_seconds,0.016666666666666666,minutes_per_fold,79.68102260796992,79.68,2
+S0601,9,kasthuri,unet,archived_cost,peak_rss_bytes,maximum,Rbd580fd372cb87.peak_rss_bytes R3e4d3b9f9505f6.peak_rss_bytes Reed3039198706a.peak_rss_bytes R4ad8ecc23fc680.peak_rss_bytes Rde190741bef4cf.peak_rss_bytes,9.313225746154785e-10,GiB,7.37200927734375,7.37,2
+S0602,9,kasthuri,unet,archived_cost,peak_tensorflow_bytes,maximum,Rbd580fd372cb87.peak_tensorflow_bytes R3e4d3b9f9505f6.peak_tensorflow_bytes Reed3039198706a.peak_tensorflow_bytes R4ad8ecc23fc680.peak_tensorflow_bytes Rde190741bef4cf.peak_tensorflow_bytes,9.313225746154785e-10,GiB,2.6058170795440674,2.61,2
+S0603,9,kasthuri,unet,archived_cost,inference_seconds,sum,Rbd580fd372cb87.inference_seconds R3e4d3b9f9505f6.inference_seconds Reed3039198706a.inference_seconds R4ad8ecc23fc680.inference_seconds Rde190741bef4cf.inference_seconds,1.0,seconds,816.9881820569981,817.0,1
+S0604,9,lucchi_pp,unet,archived_cost,epoch_seconds,mean,Rd37d8fa5790787.epoch_seconds Rb703a4f1837898.epoch_seconds R87e2f861d04cc1.epoch_seconds R99cf1d32fbcae8.epoch_seconds Rc6ad8070725170.epoch_seconds,0.016666666666666666,minutes_per_fold,66.96981217383662,66.97,2
+S0605,9,lucchi_pp,unet,archived_cost,peak_rss_bytes,maximum,Rd37d8fa5790787.peak_rss_bytes Rb703a4f1837898.peak_rss_bytes R87e2f861d04cc1.peak_rss_bytes R99cf1d32fbcae8.peak_rss_bytes Rc6ad8070725170.peak_rss_bytes,9.313225746154785e-10,GiB,6.680702209472656,6.68,2
+S0606,9,lucchi_pp,unet,archived_cost,peak_tensorflow_bytes,maximum,Rd37d8fa5790787.peak_tensorflow_bytes Rb703a4f1837898.peak_tensorflow_bytes R87e2f861d04cc1.peak_tensorflow_bytes R99cf1d32fbcae8.peak_tensorflow_bytes Rc6ad8070725170.peak_tensorflow_bytes,9.313225746154785e-10,GiB,2.657335042953491,2.66,2
+S0607,9,lucchi_pp,unet,archived_cost,inference_seconds,sum,Rd37d8fa5790787.inference_seconds Rb703a4f1837898.inference_seconds R87e2f861d04cc1.inference_seconds R99cf1d32fbcae8.inference_seconds Rc6ad8070725170.inference_seconds,1.0,seconds,400.6084973289999,400.6,1
+S0608,9,kasthuri_pp,unet,archived_cost,epoch_seconds,mean,R919d939f876826.epoch_seconds Raf2d259161eee0.epoch_seconds Rd39529033126cd.epoch_seconds R73902980e4802c.epoch_seconds R35a79b8d464a8e.epoch_seconds,0.016666666666666666,minutes_per_fold,71.76921777791,71.77,2
+S0609,9,kasthuri_pp,unet,archived_cost,peak_rss_bytes,maximum,R919d939f876826.peak_rss_bytes Raf2d259161eee0.peak_rss_bytes Rd39529033126cd.peak_rss_bytes R73902980e4802c.peak_rss_bytes R35a79b8d464a8e.peak_rss_bytes,9.313225746154785e-10,GiB,7.318927764892578,7.32,2
+S0610,9,kasthuri_pp,unet,archived_cost,peak_tensorflow_bytes,maximum,R919d939f876826.peak_tensorflow_bytes Raf2d259161eee0.peak_tensorflow_bytes Rd39529033126cd.peak_tensorflow_bytes R73902980e4802c.peak_tensorflow_bytes R35a79b8d464a8e.peak_tensorflow_bytes,9.313225746154785e-10,GiB,2.6141247749328613,2.61,2
+S0611,9,kasthuri_pp,unet,archived_cost,inference_seconds,sum,R919d939f876826.inference_seconds Raf2d259161eee0.inference_seconds Rd39529033126cd.inference_seconds R73902980e4802c.inference_seconds R35a79b8d464a8e.inference_seconds,1.0,seconds,737.4940035770005,737.5,1
+S0612,9,all_benchmarks,unet_plus_plus,architecture,total_parameters,value,R53cf31feb08c78.total_parameters,1,parameters,9046145.0,9046145,0
+S0613,9,all_benchmarks,unet_plus_plus,architecture,trainable_parameters,value,R53cf31feb08c78.trainable_parameters,1,parameters,9046145.0,9046145,0
+S0614,9,all_benchmarks,unet_plus_plus,architecture,fp32_weights,value,R53cf31feb08c78.total_parameters,3.814697265625e-06,MiB,34.508304595947266,34.51,2
+S0615,9,lucchi,unet_plus_plus,archived_cost,epoch_seconds,mean,R53cf31feb08c78.epoch_seconds R708332d70b2686.epoch_seconds R03c3b3b06d71e3.epoch_seconds R05c49d8df499dc.epoch_seconds Rc6bfd5efdc856e.epoch_seconds,0.016666666666666666,minutes_per_fold,167.83532452326665,167.84,2
+S0616,9,lucchi,unet_plus_plus,archived_cost,peak_rss_bytes,maximum,R53cf31feb08c78.peak_rss_bytes R708332d70b2686.peak_rss_bytes R03c3b3b06d71e3.peak_rss_bytes R05c49d8df499dc.peak_rss_bytes Rc6bfd5efdc856e.peak_rss_bytes,9.313225746154785e-10,GiB,7.019046783447266,7.02,2
+S0617,9,lucchi,unet_plus_plus,archived_cost,peak_tensorflow_bytes,maximum,R53cf31feb08c78.peak_tensorflow_bytes R708332d70b2686.peak_tensorflow_bytes R03c3b3b06d71e3.peak_tensorflow_bytes R05c49d8df499dc.peak_tensorflow_bytes Rc6bfd5efdc856e.peak_tensorflow_bytes,9.313225746154785e-10,GiB,5.929014205932617,5.93,2
+S0618,9,lucchi,unet_plus_plus,archived_cost,inference_seconds,sum,R53cf31feb08c78.inference_seconds R708332d70b2686.inference_seconds R03c3b3b06d71e3.inference_seconds R05c49d8df499dc.inference_seconds Rc6bfd5efdc856e.inference_seconds,1.0,seconds,1018.635706189998,1018.6,1
+S0619,9,kasthuri,unet_plus_plus,archived_cost,epoch_seconds,mean,R3eb2f54f56b059.epoch_seconds R6595943078d271.epoch_seconds R62b919db2708bb.epoch_seconds R1ab742e3a2dbca.epoch_seconds R80cae70c90c150.epoch_seconds,0.016666666666666666,minutes_per_fold,194.22437890499663,194.22,2
+S0620,9,kasthuri,unet_plus_plus,archived_cost,peak_rss_bytes,maximum,R3eb2f54f56b059.peak_rss_bytes R6595943078d271.peak_rss_bytes R62b919db2708bb.peak_rss_bytes R1ab742e3a2dbca.peak_rss_bytes R80cae70c90c150.peak_rss_bytes,9.313225746154785e-10,GiB,7.327793121337891,7.33,2
+S0621,9,kasthuri,unet_plus_plus,archived_cost,peak_tensorflow_bytes,maximum,R3eb2f54f56b059.peak_tensorflow_bytes R6595943078d271.peak_tensorflow_bytes R62b919db2708bb.peak_tensorflow_bytes R1ab742e3a2dbca.peak_tensorflow_bytes R80cae70c90c150.peak_tensorflow_bytes,9.313225746154785e-10,GiB,5.922887325286865,5.92,2
+S0622,9,kasthuri,unet_plus_plus,archived_cost,inference_seconds,sum,R3eb2f54f56b059.inference_seconds R6595943078d271.inference_seconds R62b919db2708bb.inference_seconds R1ab742e3a2dbca.inference_seconds R80cae70c90c150.inference_seconds,1.0,seconds,1996.161335556002,1996.2,1
+S0623,9,lucchi_pp,unet_plus_plus,archived_cost,epoch_seconds,mean,R7de9afd922fa35.epoch_seconds Rd46c6fd6ee3440.epoch_seconds R8900a3033b9334.epoch_seconds Rbdd3d61b7509e8.epoch_seconds R7868527320f989.epoch_seconds,0.016666666666666666,minutes_per_fold,165.47310780208667,165.47,2
+S0624,9,lucchi_pp,unet_plus_plus,archived_cost,peak_rss_bytes,maximum,R7de9afd922fa35.peak_rss_bytes Rd46c6fd6ee3440.peak_rss_bytes R8900a3033b9334.peak_rss_bytes Rbdd3d61b7509e8.peak_rss_bytes R7868527320f989.peak_rss_bytes,9.313225746154785e-10,GiB,6.828094482421875,6.83,2
+S0625,9,lucchi_pp,unet_plus_plus,archived_cost,peak_tensorflow_bytes,maximum,R7de9afd922fa35.peak_tensorflow_bytes Rd46c6fd6ee3440.peak_tensorflow_bytes R8900a3033b9334.peak_tensorflow_bytes Rbdd3d61b7509e8.peak_tensorflow_bytes R7868527320f989.peak_tensorflow_bytes,9.313225746154785e-10,GiB,6.015964984893799,6.02,2
+S0626,9,lucchi_pp,unet_plus_plus,archived_cost,inference_seconds,sum,R7de9afd922fa35.inference_seconds Rd46c6fd6ee3440.inference_seconds R8900a3033b9334.inference_seconds Rbdd3d61b7509e8.inference_seconds R7868527320f989.inference_seconds,1.0,seconds,990.5752379170026,990.6,1
+S0627,9,kasthuri_pp,unet_plus_plus,archived_cost,epoch_seconds,mean,Rc12dcb8721e257.epoch_seconds R698ac4698f0dea.epoch_seconds R84618dc4ed6ed8.epoch_seconds R5250b1c08de962.epoch_seconds Rfeea132172b7fe.epoch_seconds,0.016666666666666666,minutes_per_fold,187.96944341452996,187.97,2
+S0628,9,kasthuri_pp,unet_plus_plus,archived_cost,peak_rss_bytes,maximum,Rc12dcb8721e257.peak_rss_bytes R698ac4698f0dea.peak_rss_bytes R84618dc4ed6ed8.peak_rss_bytes R5250b1c08de962.peak_rss_bytes Rfeea132172b7fe.peak_rss_bytes,9.313225746154785e-10,GiB,7.197544097900391,7.20,2
+S0629,9,kasthuri_pp,unet_plus_plus,archived_cost,peak_tensorflow_bytes,maximum,Rc12dcb8721e257.peak_tensorflow_bytes R698ac4698f0dea.peak_tensorflow_bytes R84618dc4ed6ed8.peak_tensorflow_bytes R5250b1c08de962.peak_tensorflow_bytes Rfeea132172b7fe.peak_tensorflow_bytes,9.313225746154785e-10,GiB,5.914933919906616,5.91,2
+S0630,9,kasthuri_pp,unet_plus_plus,archived_cost,inference_seconds,sum,Rc12dcb8721e257.inference_seconds R698ac4698f0dea.inference_seconds R84618dc4ed6ed8.inference_seconds R5250b1c08de962.inference_seconds Rfeea132172b7fe.inference_seconds,1.0,seconds,1938.4363384250016,1938.4,1
+S0631,9,all_benchmarks,deeplabv3,architecture,total_parameters,value,R1699b5e9b0d5d4.total_parameters,1,parameters,13832097.0,13832097,0
+S0632,9,all_benchmarks,deeplabv3,architecture,trainable_parameters,value,R1699b5e9b0d5d4.trainable_parameters,1,parameters,13832097.0,13832097,0
+S0633,9,all_benchmarks,deeplabv3,architecture,fp32_weights,value,R1699b5e9b0d5d4.total_parameters,3.814697265625e-06,MiB,52.765262603759766,52.77,2
+S0634,9,lucchi,deeplabv3,archived_cost,epoch_seconds,mean,R1699b5e9b0d5d4.epoch_seconds Rc44bf6bddf02e3.epoch_seconds R7fdc807e81ea7e.epoch_seconds R747149fb99255c.epoch_seconds R01e459d01b54cb.epoch_seconds,0.016666666666666666,minutes_per_fold,66.10105088926001,66.10,2
+S0635,9,lucchi,deeplabv3,archived_cost,peak_rss_bytes,maximum,R1699b5e9b0d5d4.peak_rss_bytes Rc44bf6bddf02e3.peak_rss_bytes R7fdc807e81ea7e.peak_rss_bytes R747149fb99255c.peak_rss_bytes R01e459d01b54cb.peak_rss_bytes,9.313225746154785e-10,GiB,7.171089172363281,7.17,2
+S0636,9,lucchi,deeplabv3,archived_cost,peak_tensorflow_bytes,maximum,R1699b5e9b0d5d4.peak_tensorflow_bytes Rc44bf6bddf02e3.peak_tensorflow_bytes R7fdc807e81ea7e.peak_tensorflow_bytes R747149fb99255c.peak_tensorflow_bytes R01e459d01b54cb.peak_tensorflow_bytes,9.313225746154785e-10,GiB,2.3547887802124023,2.35,2
+S0637,9,lucchi,deeplabv3,archived_cost,inference_seconds,sum,R1699b5e9b0d5d4.inference_seconds Rc44bf6bddf02e3.inference_seconds R7fdc807e81ea7e.inference_seconds R747149fb99255c.inference_seconds R01e459d01b54cb.inference_seconds,1.0,seconds,370.2457698389999,370.2,1
+S0638,9,kasthuri,deeplabv3,archived_cost,epoch_seconds,mean,R707b8f09e1c069.epoch_seconds R691d5fd0c8adb5.epoch_seconds Re5514c23ccb677.epoch_seconds R76b485aa0dc7f2.epoch_seconds R551633b228247b.epoch_seconds,0.016666666666666666,minutes_per_fold,77.40277252182668,77.40,2
+S0639,9,kasthuri,deeplabv3,archived_cost,peak_rss_bytes,maximum,R707b8f09e1c069.peak_rss_bytes R691d5fd0c8adb5.peak_rss_bytes Re5514c23ccb677.peak_rss_bytes R76b485aa0dc7f2.peak_rss_bytes R551633b228247b.peak_rss_bytes,9.313225746154785e-10,GiB,7.582511901855469,7.58,2
+S0640,9,kasthuri,deeplabv3,archived_cost,peak_tensorflow_bytes,maximum,R707b8f09e1c069.peak_tensorflow_bytes R691d5fd0c8adb5.peak_tensorflow_bytes Re5514c23ccb677.peak_tensorflow_bytes R76b485aa0dc7f2.peak_tensorflow_bytes R551633b228247b.peak_tensorflow_bytes,9.313225746154785e-10,GiB,2.353682041168213,2.35,2
+S0641,9,kasthuri,deeplabv3,archived_cost,inference_seconds,sum,R707b8f09e1c069.inference_seconds R691d5fd0c8adb5.inference_seconds Re5514c23ccb677.inference_seconds R76b485aa0dc7f2.inference_seconds R551633b228247b.inference_seconds,1.0,seconds,726.7166372759993,726.7,1
+S0642,9,lucchi_pp,deeplabv3,archived_cost,epoch_seconds,mean,R555100d09759e3.epoch_seconds Rd2e4eb32ed8636.epoch_seconds Rf9e50cd92814e7.epoch_seconds R35fca97bdbd6d7.epoch_seconds Rb60349f61e8dfc.epoch_seconds,0.016666666666666666,minutes_per_fold,66.15294894714334,66.15,2
+S0643,9,lucchi_pp,deeplabv3,archived_cost,peak_rss_bytes,maximum,R555100d09759e3.peak_rss_bytes Rd2e4eb32ed8636.peak_rss_bytes Rf9e50cd92814e7.peak_rss_bytes R35fca97bdbd6d7.peak_rss_bytes Rb60349f61e8dfc.peak_rss_bytes,9.313225746154785e-10,GiB,7.154079437255859,7.15,2
+S0644,9,lucchi_pp,deeplabv3,archived_cost,peak_tensorflow_bytes,maximum,R555100d09759e3.peak_tensorflow_bytes Rd2e4eb32ed8636.peak_tensorflow_bytes Rf9e50cd92814e7.peak_tensorflow_bytes R35fca97bdbd6d7.peak_tensorflow_bytes Rb60349f61e8dfc.peak_tensorflow_bytes,9.313225746154785e-10,GiB,2.3543615341186523,2.35,2
+S0645,9,lucchi_pp,deeplabv3,archived_cost,inference_seconds,sum,R555100d09759e3.inference_seconds Rd2e4eb32ed8636.inference_seconds Rf9e50cd92814e7.inference_seconds R35fca97bdbd6d7.inference_seconds Rb60349f61e8dfc.inference_seconds,1.0,seconds,369.3342902120012,369.3,1
+S0646,9,kasthuri_pp,deeplabv3,archived_cost,epoch_seconds,mean,Ra9173b7e0ba943.epoch_seconds R7d961c8859dc19.epoch_seconds R82f7a7f5814185.epoch_seconds R360b634e3f925b.epoch_seconds Rc9665eaada5658.epoch_seconds,0.016666666666666666,minutes_per_fold,76.78381698835334,76.78,2
+S0647,9,kasthuri_pp,deeplabv3,archived_cost,peak_rss_bytes,maximum,Ra9173b7e0ba943.peak_rss_bytes R7d961c8859dc19.peak_rss_bytes R82f7a7f5814185.peak_rss_bytes R360b634e3f925b.peak_rss_bytes Rc9665eaada5658.peak_rss_bytes,9.313225746154785e-10,GiB,7.424526214599609,7.42,2
+S0648,9,kasthuri_pp,deeplabv3,archived_cost,peak_tensorflow_bytes,maximum,Ra9173b7e0ba943.peak_tensorflow_bytes R7d961c8859dc19.peak_tensorflow_bytes R82f7a7f5814185.peak_tensorflow_bytes R360b634e3f925b.peak_tensorflow_bytes Rc9665eaada5658.peak_tensorflow_bytes,9.313225746154785e-10,GiB,2.3692986965179443,2.37,2
+S0649,9,kasthuri_pp,deeplabv3,archived_cost,inference_seconds,sum,Ra9173b7e0ba943.inference_seconds R7d961c8859dc19.inference_seconds R82f7a7f5814185.inference_seconds R360b634e3f925b.inference_seconds Rc9665eaada5658.inference_seconds,1.0,seconds,720.6942337959981,720.7,1
+S0650,9,all_benchmarks,k3,architecture,total_parameters,value,R3a829a1785041f.total_parameters,1,parameters,8115041.0,8115041,0
+S0651,9,all_benchmarks,k3,architecture,trainable_parameters,value,R3a829a1785041f.trainable_parameters,1,parameters,8115041.0,8115041,0
+S0652,9,all_benchmarks,k3,architecture,fp32_weights,value,R3a829a1785041f.total_parameters,3.814697265625e-06,MiB,30.956424713134766,30.96,2
+S0653,9,lucchi,k3,archived_cost,epoch_seconds,mean,R3a829a1785041f.epoch_seconds Rb6cabe26875fbe.epoch_seconds R3c1afaa5a77838.epoch_seconds R84184989e04309.epoch_seconds R6778f1bf9e531b.epoch_seconds,0.016666666666666666,minutes_per_fold,90.18806946280324,90.19,2
+S0654,9,lucchi,k3,archived_cost,peak_rss_bytes,maximum,R3a829a1785041f.peak_rss_bytes Rb6cabe26875fbe.peak_rss_bytes R3c1afaa5a77838.peak_rss_bytes R84184989e04309.peak_rss_bytes R6778f1bf9e531b.peak_rss_bytes,9.313225746154785e-10,GiB,10.660762786865234,10.66,2
+S0655,9,lucchi,k3,archived_cost,peak_tensorflow_bytes,maximum,R3a829a1785041f.peak_tensorflow_bytes Rb6cabe26875fbe.peak_tensorflow_bytes R3c1afaa5a77838.peak_tensorflow_bytes R84184989e04309.peak_tensorflow_bytes R6778f1bf9e531b.peak_tensorflow_bytes,9.313225746154785e-10,GiB,4.124213457107544,4.12,2
+S0656,9,lucchi,k3,archived_cost,inference_seconds,sum,R3a829a1785041f.inference_seconds Rb6cabe26875fbe.inference_seconds R3c1afaa5a77838.inference_seconds R84184989e04309.inference_seconds R6778f1bf9e531b.inference_seconds,1.0,seconds,513.9557887950023,514.0,1
+S0657,9,kasthuri,k3,archived_cost,epoch_seconds,mean,R68cb028ceba165.epoch_seconds R7262340abc1119.epoch_seconds R51f2e37e0829d1.epoch_seconds R1d0eeaf64416f0.epoch_seconds R686fe0bf2c7405.epoch_seconds,0.016666666666666666,minutes_per_fold,106.32967479894997,106.33,2
+S0658,9,kasthuri,k3,archived_cost,peak_rss_bytes,maximum,R68cb028ceba165.peak_rss_bytes R7262340abc1119.peak_rss_bytes R51f2e37e0829d1.peak_rss_bytes R1d0eeaf64416f0.peak_rss_bytes R686fe0bf2c7405.peak_rss_bytes,9.313225746154785e-10,GiB,11.188186645507812,11.19,2
+S0659,9,kasthuri,k3,archived_cost,peak_tensorflow_bytes,maximum,R68cb028ceba165.peak_tensorflow_bytes R7262340abc1119.peak_tensorflow_bytes R51f2e37e0829d1.peak_tensorflow_bytes R1d0eeaf64416f0.peak_tensorflow_bytes R686fe0bf2c7405.peak_tensorflow_bytes,9.313225746154785e-10,GiB,3.8277170658111572,3.83,2
+S0660,9,kasthuri,k3,archived_cost,inference_seconds,sum,R68cb028ceba165.inference_seconds R7262340abc1119.inference_seconds R51f2e37e0829d1.inference_seconds R1d0eeaf64416f0.inference_seconds R686fe0bf2c7405.inference_seconds,1.0,seconds,1026.4992977389984,1026.5,1
+S0661,9,lucchi_pp,k3,archived_cost,epoch_seconds,mean,R32d80ff3c16d17.epoch_seconds Ref8cbbc251659e.epoch_seconds Rc824e9c5779efb.epoch_seconds R97fe62dca10754.epoch_seconds R6df88cc0be470c.epoch_seconds,0.016666666666666666,minutes_per_fold,90.83105662909333,90.83,2
+S0662,9,lucchi_pp,k3,archived_cost,peak_rss_bytes,maximum,R32d80ff3c16d17.peak_rss_bytes Ref8cbbc251659e.peak_rss_bytes Rc824e9c5779efb.peak_rss_bytes R97fe62dca10754.peak_rss_bytes R6df88cc0be470c.peak_rss_bytes,9.313225746154785e-10,GiB,6.87762451171875,6.88,2
+S0663,9,lucchi_pp,k3,archived_cost,peak_tensorflow_bytes,maximum,R32d80ff3c16d17.peak_tensorflow_bytes Ref8cbbc251659e.peak_tensorflow_bytes Rc824e9c5779efb.peak_tensorflow_bytes R97fe62dca10754.peak_tensorflow_bytes R6df88cc0be470c.peak_tensorflow_bytes,9.313225746154785e-10,GiB,3.3422608375549316,3.34,2
+S0664,9,lucchi_pp,k3,archived_cost,inference_seconds,sum,R32d80ff3c16d17.inference_seconds Ref8cbbc251659e.inference_seconds Rc824e9c5779efb.inference_seconds R97fe62dca10754.inference_seconds R6df88cc0be470c.inference_seconds,1.0,seconds,525.8274693449985,525.8,1
+S0665,9,kasthuri_pp,k3,archived_cost,epoch_seconds,mean,R915a72c8be4567.epoch_seconds R30b323df73fe04.epoch_seconds Rd18d030bfd5c7e.epoch_seconds Rc7509b57e9ff82.epoch_seconds Rbc96e5bb296498.epoch_seconds,0.016666666666666666,minutes_per_fold,115.80765244069,115.81,2
+S0666,9,kasthuri_pp,k3,archived_cost,peak_rss_bytes,maximum,R915a72c8be4567.peak_rss_bytes R30b323df73fe04.peak_rss_bytes Rd18d030bfd5c7e.peak_rss_bytes Rc7509b57e9ff82.peak_rss_bytes Rbc96e5bb296498.peak_rss_bytes,9.313225746154785e-10,GiB,7.455257415771484,7.46,2
+S0667,9,kasthuri_pp,k3,archived_cost,peak_tensorflow_bytes,maximum,R915a72c8be4567.peak_tensorflow_bytes R30b323df73fe04.peak_tensorflow_bytes Rd18d030bfd5c7e.peak_tensorflow_bytes Rc7509b57e9ff82.peak_tensorflow_bytes Rbc96e5bb296498.peak_tensorflow_bytes,9.313225746154785e-10,GiB,3.3769257068634033,3.38,2
+S0668,9,kasthuri_pp,k3,archived_cost,inference_seconds,sum,R915a72c8be4567.inference_seconds R30b323df73fe04.inference_seconds Rd18d030bfd5c7e.inference_seconds Rc7509b57e9ff82.inference_seconds Rbc96e5bb296498.inference_seconds,1.0,seconds,1153.3748962360005,1153.4,1
+S0669,10A,mitoem_h,kasthuri_to_mitoem_h_k0,transfer_ensemble,dice,value,R3ec3fb692fc088.dice,100,percent,70.3962369061839,70.40,2
+S0670,10A,mitoem_h,kasthuri_to_mitoem_h_k3,transfer_ensemble,dice,value,Raff280eddf94c1.dice,100,percent,77.13780168246777,77.14,2
+S0671,10A,mitoem_h,kasthuri_to_mitoem_h,transfer_ensemble,delta_dice,difference,Raff280eddf94c1.dice R3ec3fb692fc088.dice,100,percentage_points,6.741564776283859,+6.74,2
+S0672,10A,mitoem_h,kasthuri_to_mitoem_h_k0,transfer_ensemble,iou,value,R3ec3fb692fc088.iou,100,percent,54.31650688662973,54.32,2
+S0673,10A,mitoem_h,kasthuri_to_mitoem_h_k3,transfer_ensemble,iou,value,Raff280eddf94c1.iou,100,percent,62.78399925997444,62.78,2
+S0674,10A,mitoem_h,kasthuri_to_mitoem_h,transfer_ensemble,delta_iou,difference,Raff280eddf94c1.iou R3ec3fb692fc088.iou,100,percentage_points,8.46749237334471,+8.47,2
+S0675,10A,mitoem_h,kasthuri_to_mitoem_h,transfer_ensemble,raw_delta_dice,difference,Raff280eddf94c1.raw_dice R3ec3fb692fc088.raw_dice,100,percentage_points,6.64983533271476,+6.65,2
+S0676,10A,mitoem_h,kasthuri_to_mitoem_h_k0,source_fold_models,dice_mean,mean,R20c39123341e06.dice Rfa5cc230e9d1f0.dice Ree71157d7e6258.dice Re80303f2292bfc.dice Rc61bc1173c941e.dice,100,percent,68.56843582502273,68.57,2
+S0677,10A,mitoem_h,kasthuri_to_mitoem_h_k0,source_fold_models,dice_sample_sd,sample_sd,R20c39123341e06.dice Rfa5cc230e9d1f0.dice Ree71157d7e6258.dice Re80303f2292bfc.dice Rc61bc1173c941e.dice,100,percentage_points,3.1159466611284348,3.12,2
+S0678,10A,mitoem_h,kasthuri_to_mitoem_h_k3,source_fold_models,dice_mean,mean,R2c0ab5b04ca716.dice Rd2fc266c02caf2.dice R490f2f013e1e16.dice Re70d106e6ca284.dice R860b94b1ffc694.dice,100,percent,76.2416141010434,76.24,2
+S0679,10A,mitoem_h,kasthuri_to_mitoem_h_k3,source_fold_models,dice_sample_sd,sample_sd,R2c0ab5b04ca716.dice Rd2fc266c02caf2.dice R490f2f013e1e16.dice Re70d106e6ca284.dice R860b94b1ffc694.dice,100,percentage_points,1.22511347184907,1.23,2
+S0680,10A,mitoem_h,kasthuri_to_mitoem_h,source_fold_0,delta_dice,difference,R2c0ab5b04ca716.dice R20c39123341e06.dice,100,percentage_points,7.141179562496802,+7.14,2
+S0681,10A,mitoem_h,kasthuri_to_mitoem_h,source_fold_1,delta_dice,difference,Rd2fc266c02caf2.dice Rfa5cc230e9d1f0.dice,100,percentage_points,5.843116445432539,+5.84,2
+S0682,10A,mitoem_h,kasthuri_to_mitoem_h,source_fold_2,delta_dice,difference,R490f2f013e1e16.dice Ree71157d7e6258.dice,100,percentage_points,12.197231833986311,+12.20,2
+S0683,10A,mitoem_h,kasthuri_to_mitoem_h,source_fold_3,delta_dice,difference,Re70d106e6ca284.dice Re80303f2292bfc.dice,100,percentage_points,2.8403804272575273,+2.84,2
+S0684,10A,mitoem_h,kasthuri_to_mitoem_h,source_fold_4,delta_dice,difference,R860b94b1ffc694.dice Rc61bc1173c941e.dice,100,percentage_points,10.343983110930166,+10.34,2
+S0685,10A,mitoem_r,kasthuri_to_mitoem_r_k0,transfer_ensemble,dice,value,R2358e41ac8cc59.dice,100,percent,86.12795267742895,86.13,2
+S0686,10A,mitoem_r,kasthuri_to_mitoem_r_k3,transfer_ensemble,dice,value,Re05ffe212caed9.dice,100,percent,88.93449180327777,88.93,2
+S0687,10A,mitoem_r,kasthuri_to_mitoem_r,transfer_ensemble,delta_dice,difference,Re05ffe212caed9.dice R2358e41ac8cc59.dice,100,percentage_points,2.806539125848817,+2.81,2
+S0688,10A,mitoem_r,kasthuri_to_mitoem_r_k0,transfer_ensemble,iou,value,R2358e41ac8cc59.iou,100,percent,75.63572861164953,75.64,2
+S0689,10A,mitoem_r,kasthuri_to_mitoem_r_k3,transfer_ensemble,iou,value,Re05ffe212caed9.iou,100,percent,80.07390705470378,80.07,2
+S0690,10A,mitoem_r,kasthuri_to_mitoem_r,transfer_ensemble,delta_iou,difference,Re05ffe212caed9.iou R2358e41ac8cc59.iou,100,percentage_points,4.438178443054253,+4.44,2
+S0691,10A,mitoem_r,kasthuri_to_mitoem_r,transfer_ensemble,raw_delta_dice,difference,Re05ffe212caed9.raw_dice R2358e41ac8cc59.raw_dice,100,percentage_points,2.7585435674535086,+2.76,2
+S0692,10A,mitoem_r,kasthuri_to_mitoem_r_k0,source_fold_models,dice_mean,mean,Ra6b1339b7b7d69.dice R9a7a9bf0f05e75.dice R6170654a776218.dice Rf0ba2f1efa27aa.dice R6225a3a851923f.dice,100,percent,85.03318243390812,85.03,2
+S0693,10A,mitoem_r,kasthuri_to_mitoem_r_k0,source_fold_models,dice_sample_sd,sample_sd,Ra6b1339b7b7d69.dice R9a7a9bf0f05e75.dice R6170654a776218.dice Rf0ba2f1efa27aa.dice R6225a3a851923f.dice,100,percentage_points,2.083044075084765,2.08,2
+S0694,10A,mitoem_r,kasthuri_to_mitoem_r_k3,source_fold_models,dice_mean,mean,R3cf01e4c885aaa.dice R3fe27fff752979.dice R78a4b2d41daa53.dice R98106380e488bd.dice Rb24d1fd9c94d7c.dice,100,percent,88.26920720700831,88.27,2
+S0695,10A,mitoem_r,kasthuri_to_mitoem_r_k3,source_fold_models,dice_sample_sd,sample_sd,R3cf01e4c885aaa.dice R3fe27fff752979.dice R78a4b2d41daa53.dice R98106380e488bd.dice Rb24d1fd9c94d7c.dice,100,percentage_points,1.3810549384107575,1.38,2
+S0696,10A,mitoem_r,kasthuri_to_mitoem_r,source_fold_0,delta_dice,difference,R3cf01e4c885aaa.dice Ra6b1339b7b7d69.dice,100,percentage_points,2.522727600976027,+2.52,2
+S0697,10A,mitoem_r,kasthuri_to_mitoem_r,source_fold_1,delta_dice,difference,R3fe27fff752979.dice R9a7a9bf0f05e75.dice,100,percentage_points,3.5628058265197327,+3.56,2
+S0698,10A,mitoem_r,kasthuri_to_mitoem_r,source_fold_2,delta_dice,difference,R78a4b2d41daa53.dice R6170654a776218.dice,100,percentage_points,4.9012781767663665,+4.90,2
+S0699,10A,mitoem_r,kasthuri_to_mitoem_r,source_fold_3,delta_dice,difference,R98106380e488bd.dice Rf0ba2f1efa27aa.dice,100,percentage_points,-1.3192533708442866,-1.32,2
+S0700,10A,mitoem_r,kasthuri_to_mitoem_r,source_fold_4,delta_dice,difference,Rb24d1fd9c94d7c.dice R6225a3a851923f.dice,100,percentage_points,6.512565632083033,+6.51,2
+S0701,10A,mitoem_h,lucchi_to_mitoem_h_k0,transfer_ensemble,dice,value,Rccb5de51b5aede.dice,100,percent,65.54358284532753,65.54,2
+S0702,10A,mitoem_h,lucchi_to_mitoem_h_k3,transfer_ensemble,dice,value,Rca6163734b6e7e.dice,100,percent,59.587025451982214,59.59,2
+S0703,10A,mitoem_h,lucchi_to_mitoem_h,transfer_ensemble,delta_dice,difference,Rca6163734b6e7e.dice Rccb5de51b5aede.dice,100,percentage_points,-5.95655739334533,-5.96,2
+S0704,10A,mitoem_h,lucchi_to_mitoem_h_k0,transfer_ensemble,iou,value,Rccb5de51b5aede.iou,100,percent,48.74708417221115,48.75,2
+S0705,10A,mitoem_h,lucchi_to_mitoem_h_k3,transfer_ensemble,iou,value,Rca6163734b6e7e.iou,100,percent,42.43697966216428,42.44,2
+S0706,10A,mitoem_h,lucchi_to_mitoem_h,transfer_ensemble,delta_iou,difference,Rca6163734b6e7e.iou Rccb5de51b5aede.iou,100,percentage_points,-6.310104510046871,-6.31,2
+S0707,10A,mitoem_h,lucchi_to_mitoem_h,transfer_ensemble,raw_delta_dice,difference,Rca6163734b6e7e.raw_dice Rccb5de51b5aede.raw_dice,100,percentage_points,-5.927601571086871,-5.93,2
+S0708,10A,mitoem_h,lucchi_to_mitoem_h_k0,source_fold_models,dice_mean,mean,R2a871b4baa7e6f.dice R16dca4bccf7d14.dice Rea9a373b50e5a1.dice Raf54d01a010cd2.dice Rffc6136e7f24cb.dice,100,percent,60.14311614705409,60.14,2
+S0709,10A,mitoem_h,lucchi_to_mitoem_h_k0,source_fold_models,dice_sample_sd,sample_sd,R2a871b4baa7e6f.dice R16dca4bccf7d14.dice Rea9a373b50e5a1.dice Raf54d01a010cd2.dice Rffc6136e7f24cb.dice,100,percentage_points,7.047433568954506,7.05,2
+S0710,10A,mitoem_h,lucchi_to_mitoem_h_k3,source_fold_models,dice_mean,mean,R8702680f3a9c7e.dice R3370f700545c87.dice R76ba0fac3cb793.dice Rd82c40b9a1b8aa.dice R8d9ed19d2f7049.dice,100,percent,54.93870570760231,54.94,2
+S0711,10A,mitoem_h,lucchi_to_mitoem_h_k3,source_fold_models,dice_sample_sd,sample_sd,R8702680f3a9c7e.dice R3370f700545c87.dice R76ba0fac3cb793.dice Rd82c40b9a1b8aa.dice R8d9ed19d2f7049.dice,100,percentage_points,2.5170561508001543,2.52,2
+S0712,10A,mitoem_h,lucchi_to_mitoem_h,source_fold_0,delta_dice,difference,R8702680f3a9c7e.dice R2a871b4baa7e6f.dice,100,percentage_points,-9.253712111871748,-9.25,2
+S0713,10A,mitoem_h,lucchi_to_mitoem_h,source_fold_1,delta_dice,difference,R3370f700545c87.dice R16dca4bccf7d14.dice,100,percentage_points,-7.111957983167483,-7.11,2
+S0714,10A,mitoem_h,lucchi_to_mitoem_h,source_fold_2,delta_dice,difference,R76ba0fac3cb793.dice Rea9a373b50e5a1.dice,100,percentage_points,2.33987915518048,+2.34,2
+S0715,10A,mitoem_h,lucchi_to_mitoem_h,source_fold_3,delta_dice,difference,Rd82c40b9a1b8aa.dice Raf54d01a010cd2.dice,100,percentage_points,-9.95893804036111,-9.96,2
+S0716,10A,mitoem_h,lucchi_to_mitoem_h,source_fold_4,delta_dice,difference,R8d9ed19d2f7049.dice Rffc6136e7f24cb.dice,100,percentage_points,-2.037323217039033,-2.04,2
+S0717,10A,mitoem_r,lucchi_to_mitoem_r_k0,transfer_ensemble,dice,value,Re702ecd179f2a2.dice,100,percent,77.7403032176371,77.74,2
+S0718,10A,mitoem_r,lucchi_to_mitoem_r_k3,transfer_ensemble,dice,value,Rebecda76891366.dice,100,percent,68.87389056907153,68.87,2
+S0719,10A,mitoem_r,lucchi_to_mitoem_r,transfer_ensemble,delta_dice,difference,Rebecda76891366.dice Re702ecd179f2a2.dice,100,percentage_points,-8.86641264856558,-8.87,2
+S0720,10A,mitoem_r,lucchi_to_mitoem_r_k0,transfer_ensemble,iou,value,Re702ecd179f2a2.iou,100,percent,63.586206463463014,63.59,2
+S0721,10A,mitoem_r,lucchi_to_mitoem_r_k3,transfer_ensemble,iou,value,Rebecda76891366.iou,100,percent,52.52492495047396,52.52,2
+S0722,10A,mitoem_r,lucchi_to_mitoem_r,transfer_ensemble,delta_iou,difference,Rebecda76891366.iou Re702ecd179f2a2.iou,100,percentage_points,-11.061281512989051,-11.06,2
+S0723,10A,mitoem_r,lucchi_to_mitoem_r,transfer_ensemble,raw_delta_dice,difference,Rebecda76891366.raw_dice Re702ecd179f2a2.raw_dice,100,percentage_points,-8.807881830964504,-8.81,2
+S0724,10A,mitoem_r,lucchi_to_mitoem_r_k0,source_fold_models,dice_mean,mean,R3800d241d92f79.dice R8dc31d077df3be.dice R66f430048afbc9.dice R8af1f0c7976166.dice R1acf0f4187e282.dice,100,percent,74.34150747675181,74.34,2
+S0725,10A,mitoem_r,lucchi_to_mitoem_r_k0,source_fold_models,dice_sample_sd,sample_sd,R3800d241d92f79.dice R8dc31d077df3be.dice R66f430048afbc9.dice R8af1f0c7976166.dice R1acf0f4187e282.dice,100,percentage_points,5.019790600969179,5.02,2
+S0726,10A,mitoem_r,lucchi_to_mitoem_r_k3,source_fold_models,dice_mean,mean,Rab17b3f25e3b05.dice Ra9af5cf708e79b.dice Rf9776c927b9075.dice R5749c21c99320f.dice R0420b6cf2388b0.dice,100,percent,64.69561149536275,64.70,2
+S0727,10A,mitoem_r,lucchi_to_mitoem_r_k3,source_fold_models,dice_sample_sd,sample_sd,Rab17b3f25e3b05.dice Ra9af5cf708e79b.dice Rf9776c927b9075.dice R5749c21c99320f.dice R0420b6cf2388b0.dice,100,percentage_points,3.7350360616032474,3.74,2
+S0728,10A,mitoem_r,lucchi_to_mitoem_r,source_fold_0,delta_dice,difference,Rab17b3f25e3b05.dice R3800d241d92f79.dice,100,percentage_points,-11.477528289047466,-11.48,2
+S0729,10A,mitoem_r,lucchi_to_mitoem_r,source_fold_1,delta_dice,difference,Ra9af5cf708e79b.dice R8dc31d077df3be.dice,100,percentage_points,-9.541857542179411,-9.54,2
+S0730,10A,mitoem_r,lucchi_to_mitoem_r,source_fold_2,delta_dice,difference,Rf9776c927b9075.dice R66f430048afbc9.dice,100,percentage_points,-9.298801651390098,-9.30,2
+S0731,10A,mitoem_r,lucchi_to_mitoem_r,source_fold_3,delta_dice,difference,R5749c21c99320f.dice R8af1f0c7976166.dice,100,percentage_points,-12.67332518331764,-12.67,2
+S0732,10A,mitoem_r,lucchi_to_mitoem_r,source_fold_4,delta_dice,difference,R0420b6cf2388b0.dice R1acf0f4187e282.dice,100,percentage_points,-5.237967241010654,-5.24,2
+S0733,10B,mitoem_h,mitoem_k0_seed_1337,mitoem_validation,dice,value,R7c82f50e309d5c.dice,100,percent,91.07909835585761,91.08,2
+S0734,10B,mitoem_h,mitoem_k3_seed_1337,mitoem_validation,dice,value,R6bd4fe1d45e192.dice,100,percent,92.05457594684789,92.05,2
+S0735,10B,mitoem_h,comparison_seed_1337,mitoem_validation,delta_dice,difference,R6bd4fe1d45e192.dice R7c82f50e309d5c.dice,100,percentage_points,0.9754775909902813,+0.98,2
+S0736,10B,mitoem_h,mitoem_k0_seed_1337,mitoem_validation,iou,value,R7c82f50e309d5c.iou,100,percent,83.61948623361926,83.62,2
+S0737,10B,mitoem_h,mitoem_k3_seed_1337,mitoem_validation,iou,value,R6bd4fe1d45e192.iou,100,percent,85.27881265399486,85.28,2
+S0738,10B,mitoem_h,comparison_seed_1337,mitoem_validation,delta_iou,difference,R6bd4fe1d45e192.iou R7c82f50e309d5c.iou,100,percentage_points,1.6593264203756064,+1.66,2
+S0739,10B,mitoem_h,mitoem_k0_seed_2027,mitoem_validation,dice,value,Rd7ea4030413319.dice,100,percent,91.0309261913263,91.03,2
+S0740,10B,mitoem_h,mitoem_k3_seed_2027,mitoem_validation,dice,value,R34d065fb70994a.dice,100,percent,91.99492546917035,91.99,2
+S0741,10B,mitoem_h,comparison_seed_2027,mitoem_validation,delta_dice,difference,R34d065fb70994a.dice Rd7ea4030413319.dice,100,percentage_points,0.963999277844052,+0.96,2
+S0742,10B,mitoem_h,mitoem_k0_seed_2027,mitoem_validation,iou,value,Rd7ea4030413319.iou,100,percent,83.53831322009498,83.54,2
+S0743,10B,mitoem_h,mitoem_k3_seed_2027,mitoem_validation,iou,value,R34d065fb70994a.iou,100,percent,85.17648440945315,85.18,2
+S0744,10B,mitoem_h,comparison_seed_2027,mitoem_validation,delta_iou,difference,R34d065fb70994a.iou Rd7ea4030413319.iou,100,percentage_points,1.638171189358173,+1.64,2
+S0745,10B,mitoem_h,mitoem_k0_seed_3407,mitoem_validation,dice,value,R626398cd508414.dice,100,percent,91.12735235299108,91.13,2
+S0746,10B,mitoem_h,mitoem_k3_seed_3407,mitoem_validation,dice,value,Rc80b8ea0ce263b.dice,100,percent,91.97390605603782,91.97,2
+S0747,10B,mitoem_h,comparison_seed_3407,mitoem_validation,delta_dice,difference,Rc80b8ea0ce263b.dice R626398cd508414.dice,100,percentage_points,0.8465537030467374,+0.85,2
+S0748,10B,mitoem_h,mitoem_k0_seed_3407,mitoem_validation,iou,value,R626398cd508414.iou,100,percent,83.70086915535268,83.70,2
+S0749,10B,mitoem_h,mitoem_k3_seed_3407,mitoem_validation,iou,value,Rc80b8ea0ce263b.iou,100,percent,85.14045329061763,85.14,2
+S0750,10B,mitoem_h,comparison_seed_3407,mitoem_validation,delta_iou,difference,Rc80b8ea0ce263b.iou R626398cd508414.iou,100,percentage_points,1.4395841352649486,+1.44,2
+S0751,10B,mitoem_r,mitoem_k0_seed_1337,mitoem_validation,dice,value,R7a80d941570ab3.dice,100,percent,94.13923094146041,94.14,2
+S0752,10B,mitoem_r,mitoem_k3_seed_1337,mitoem_validation,dice,value,R5fc38ace9b6a63.dice,100,percent,94.95836595794498,94.96,2
+S0753,10B,mitoem_r,comparison_seed_1337,mitoem_validation,delta_dice,difference,R5fc38ace9b6a63.dice R7a80d941570ab3.dice,100,percentage_points,0.8191350164845623,+0.82,2
+S0754,10B,mitoem_r,mitoem_k0_seed_1337,mitoem_validation,iou,value,R7a80d941570ab3.iou,100,percent,88.92740132031602,88.93,2
+S0755,10B,mitoem_r,mitoem_k3_seed_1337,mitoem_validation,iou,value,R5fc38ace9b6a63.iou,100,percent,90.40069380482691,90.40,2
+S0756,10B,mitoem_r,comparison_seed_1337,mitoem_validation,delta_iou,difference,R5fc38ace9b6a63.iou R7a80d941570ab3.iou,100,percentage_points,1.4732924845108908,+1.47,2
+S0757,10B,mitoem_r,mitoem_k0_seed_2027,mitoem_validation,dice,value,Rf8f4968c4588ef.dice,100,percent,93.95030162203464,93.95,2
+S0758,10B,mitoem_r,mitoem_k3_seed_2027,mitoem_validation,dice,value,R422a36216f564b.dice,100,percent,94.95444582639027,94.95,2
+S0759,10B,mitoem_r,comparison_seed_2027,mitoem_validation,delta_dice,difference,R422a36216f564b.dice Rf8f4968c4588ef.dice,100,percentage_points,1.004144204355617,+1.00,2
+S0760,10B,mitoem_r,mitoem_k0_seed_2027,mitoem_validation,iou,value,Rf8f4968c4588ef.iou,100,percent,88.59082398065107,88.59,2
+S0761,10B,mitoem_r,mitoem_k3_seed_2027,mitoem_validation,iou,value,R422a36216f564b.iou,100,percent,90.3935883563984,90.39,2
+S0762,10B,mitoem_r,comparison_seed_2027,mitoem_validation,delta_iou,difference,R422a36216f564b.iou Rf8f4968c4588ef.iou,100,percentage_points,1.8027643757473344,+1.80,2
+S0763,10B,mitoem_r,mitoem_k0_seed_3407,mitoem_validation,dice,value,R4296b5ece703af.dice,100,percent,94.02001982347952,94.02,2
+S0764,10B,mitoem_r,mitoem_k3_seed_3407,mitoem_validation,dice,value,R95651008612df1.dice,100,percent,94.93368578133263,94.93,2
+S0765,10B,mitoem_r,comparison_seed_3407,mitoem_validation,delta_dice,difference,R95651008612df1.dice R4296b5ece703af.dice,100,percentage_points,0.9136659578531159,+0.91,2
+S0766,10B,mitoem_r,mitoem_k0_seed_3407,mitoem_validation,iou,value,R4296b5ece703af.iou,100,percent,88.7148871578194,88.71,2
+S0767,10B,mitoem_r,mitoem_k3_seed_3407,mitoem_validation,iou,value,R95651008612df1.iou,100,percent,90.3559685017156,90.36,2
+S0768,10B,mitoem_r,comparison_seed_3407,mitoem_validation,delta_iou,difference,R95651008612df1.iou R4296b5ece703af.iou,100,percentage_points,1.6410813438962002,+1.64,2
+S0769,11,lucchi,k3_seed_1337,development OOF,dice_mean,mean,Rd3cd5a3e7ba85f.dice Rfad921fdae4033.dice R5464394d28bc2f.dice R81e03962699a3e.dice R5ef513797bb428.dice,100,percent,93.96557690104217,93.97,2
+S0770,11,lucchi,k3_seed_1337,development OOF,dice_sample_sd,sample_sd,Rd3cd5a3e7ba85f.dice Rfad921fdae4033.dice R5464394d28bc2f.dice R81e03962699a3e.dice R5ef513797bb428.dice,100,percentage_points,2.3544319038165535,2.35,2
+S0771,11,lucchi,k3_seed_1337,development OOF,iou_mean,mean,Rd3cd5a3e7ba85f.iou Rfad921fdae4033.iou R5464394d28bc2f.iou R81e03962699a3e.iou R5ef513797bb428.iou,100,percent,88.6903608594031,88.69,2
+S0772,11,lucchi,k3_seed_1337,development OOF,iou_sample_sd,sample_sd,Rd3cd5a3e7ba85f.iou Rfad921fdae4033.iou R5464394d28bc2f.iou R81e03962699a3e.iou R5ef513797bb428.iou,100,percentage_points,4.074080131469816,4.07,2
+S0773,11,lucchi,k3_seed_1337,development OOF,pq_mean,mean,Rd3cd5a3e7ba85f.pq Rfad921fdae4033.pq R5464394d28bc2f.pq R81e03962699a3e.pq R5ef513797bb428.pq,100,percent,85.40186333461388,85.40,2
+S0774,11,lucchi,k3_seed_1337,development OOF,pq_sample_sd,sample_sd,Rd3cd5a3e7ba85f.pq Rfad921fdae4033.pq R5464394d28bc2f.pq R81e03962699a3e.pq R5ef513797bb428.pq,100,percentage_points,2.980265968894986,2.98,2
+S0775,11,lucchi,k3_seed_1337,development OOF,aji_plus_mean,mean,Rd3cd5a3e7ba85f.aji_plus Rfad921fdae4033.aji_plus R5464394d28bc2f.aji_plus R81e03962699a3e.aji_plus R5ef513797bb428.aji_plus,100,percent,88.39556937775032,88.40,2
+S0776,11,lucchi,k3_seed_1337,development OOF,aji_plus_sample_sd,sample_sd,Rd3cd5a3e7ba85f.aji_plus Rfad921fdae4033.aji_plus R5464394d28bc2f.aji_plus R81e03962699a3e.aji_plus R5ef513797bb428.aji_plus,100,percentage_points,4.531324531321988,4.53,2
+S0777,11,lucchi,k3_seed_2027,development OOF,dice_mean,mean,R77198e1e04a59f.dice Rced4d5c1f6ddc1.dice R519dc215567e24.dice R8af70fee4f5c86.dice R5f18a593264525.dice,100,percent,93.46096912676299,93.46,2
+S0778,11,lucchi,k3_seed_2027,development OOF,dice_sample_sd,sample_sd,R77198e1e04a59f.dice Rced4d5c1f6ddc1.dice R519dc215567e24.dice R8af70fee4f5c86.dice R5f18a593264525.dice,100,percentage_points,3.373067101911183,3.37,2
+S0779,11,lucchi,k3_seed_2027,development OOF,iou_mean,mean,R77198e1e04a59f.iou Rced4d5c1f6ddc1.iou R519dc215567e24.iou R8af70fee4f5c86.iou R5f18a593264525.iou,100,percent,87.8692315562019,87.87,2
+S0780,11,lucchi,k3_seed_2027,development OOF,iou_sample_sd,sample_sd,R77198e1e04a59f.iou Rced4d5c1f6ddc1.iou R519dc215567e24.iou R8af70fee4f5c86.iou R5f18a593264525.iou,100,percentage_points,5.709224588719626,5.71,2
+S0781,11,lucchi,k3_seed_2027,development OOF,pq_mean,mean,R77198e1e04a59f.pq Rced4d5c1f6ddc1.pq R519dc215567e24.pq R8af70fee4f5c86.pq R5f18a593264525.pq,100,percent,85.00723387124634,85.01,2
+S0782,11,lucchi,k3_seed_2027,development OOF,pq_sample_sd,sample_sd,R77198e1e04a59f.pq Rced4d5c1f6ddc1.pq R519dc215567e24.pq R8af70fee4f5c86.pq R5f18a593264525.pq,100,percentage_points,3.9016633131976732,3.90,2
+S0783,11,lucchi,k3_seed_2027,development OOF,aji_plus_mean,mean,R77198e1e04a59f.aji_plus Rced4d5c1f6ddc1.aji_plus R519dc215567e24.aji_plus R8af70fee4f5c86.aji_plus R5f18a593264525.aji_plus,100,percent,87.6291527301962,87.63,2
+S0784,11,lucchi,k3_seed_2027,development OOF,aji_plus_sample_sd,sample_sd,R77198e1e04a59f.aji_plus Rced4d5c1f6ddc1.aji_plus R519dc215567e24.aji_plus R8af70fee4f5c86.aji_plus R5f18a593264525.aji_plus,100,percentage_points,6.114400968530938,6.11,2
+S0785,11,lucchi,k3_seed_3407,development OOF,dice_mean,mean,R4ae8bd34d6a8d7.dice Rbf3f464fd86e15.dice Rff4ef3f6e23854.dice R47381c4cb3cab3.dice R778a282406e687.dice,100,percent,93.97929520701109,93.98,2
+S0786,11,lucchi,k3_seed_3407,development OOF,dice_sample_sd,sample_sd,R4ae8bd34d6a8d7.dice Rbf3f464fd86e15.dice Rff4ef3f6e23854.dice R47381c4cb3cab3.dice R778a282406e687.dice,100,percentage_points,2.2539585043952526,2.25,2
+S0787,11,lucchi,k3_seed_3407,development OOF,iou_mean,mean,R4ae8bd34d6a8d7.iou Rbf3f464fd86e15.iou Rff4ef3f6e23854.iou R47381c4cb3cab3.iou R778a282406e687.iou,100,percent,88.70885941238087,88.71,2
+S0788,11,lucchi,k3_seed_3407,development OOF,iou_sample_sd,sample_sd,R4ae8bd34d6a8d7.iou Rbf3f464fd86e15.iou Rff4ef3f6e23854.iou R47381c4cb3cab3.iou R778a282406e687.iou,100,percentage_points,3.9078212410330675,3.91,2
+S0789,11,lucchi,k3_seed_3407,development OOF,pq_mean,mean,R4ae8bd34d6a8d7.pq Rbf3f464fd86e15.pq Rff4ef3f6e23854.pq R47381c4cb3cab3.pq R778a282406e687.pq,100,percent,85.09938728267684,85.10,2
+S0790,11,lucchi,k3_seed_3407,development OOF,pq_sample_sd,sample_sd,R4ae8bd34d6a8d7.pq Rbf3f464fd86e15.pq Rff4ef3f6e23854.pq R47381c4cb3cab3.pq R778a282406e687.pq,100,percentage_points,2.788512841509088,2.79,2
+S0791,11,lucchi,k3_seed_3407,development OOF,aji_plus_mean,mean,R4ae8bd34d6a8d7.aji_plus Rbf3f464fd86e15.aji_plus Rff4ef3f6e23854.aji_plus R47381c4cb3cab3.aji_plus R778a282406e687.aji_plus,100,percent,88.00809295473297,88.01,2
+S0792,11,lucchi,k3_seed_3407,development OOF,aji_plus_sample_sd,sample_sd,R4ae8bd34d6a8d7.aji_plus Rbf3f464fd86e15.aji_plus Rff4ef3f6e23854.aji_plus R47381c4cb3cab3.aji_plus R778a282406e687.aji_plus,100,percentage_points,4.701862016741777,4.70,2
+S0793,11,lucchi,k3_seed_1337,official test,dice_mean,mean,R1dd88018df543a.dice R63a7da9b00ff5d.dice Reb43092ac23b20.dice R640b7d88e325ac.dice R424dee9b48f5ff.dice,100,percent,93.49925946785798,93.50,2
+S0794,11,lucchi,k3_seed_1337,official test,dice_sample_sd,sample_sd,R1dd88018df543a.dice R63a7da9b00ff5d.dice Reb43092ac23b20.dice R640b7d88e325ac.dice R424dee9b48f5ff.dice,100,percentage_points,0.34730772733666476,0.35,2
+S0795,11,lucchi,k3_seed_1337,official test,iou_mean,mean,R1dd88018df543a.iou R63a7da9b00ff5d.iou Reb43092ac23b20.iou R640b7d88e325ac.iou R424dee9b48f5ff.iou,100,percent,87.79371683466447,87.79,2
+S0796,11,lucchi,k3_seed_1337,official test,iou_sample_sd,sample_sd,R1dd88018df543a.iou R63a7da9b00ff5d.iou Reb43092ac23b20.iou R640b7d88e325ac.iou R424dee9b48f5ff.iou,100,percentage_points,0.6115265059555303,0.61,2
+S0797,11,lucchi,k3_seed_1337,official test,pq_mean,mean,R1dd88018df543a.pq R63a7da9b00ff5d.pq Reb43092ac23b20.pq R640b7d88e325ac.pq R424dee9b48f5ff.pq,100,percent,84.4047697382877,84.40,2
+S0798,11,lucchi,k3_seed_1337,official test,pq_sample_sd,sample_sd,R1dd88018df543a.pq R63a7da9b00ff5d.pq Reb43092ac23b20.pq R640b7d88e325ac.pq R424dee9b48f5ff.pq,100,percentage_points,0.48425288075868633,0.48,2
+S0799,11,lucchi,k3_seed_1337,official test,aji_plus_mean,mean,R1dd88018df543a.aji_plus R63a7da9b00ff5d.aji_plus Reb43092ac23b20.aji_plus R640b7d88e325ac.aji_plus R424dee9b48f5ff.aji_plus,100,percent,88.27282132016812,88.27,2
+S0800,11,lucchi,k3_seed_1337,official test,aji_plus_sample_sd,sample_sd,R1dd88018df543a.aji_plus R63a7da9b00ff5d.aji_plus Reb43092ac23b20.aji_plus R640b7d88e325ac.aji_plus R424dee9b48f5ff.aji_plus,100,percentage_points,0.5777098578185949,0.58,2
+S0801,11,lucchi,k3_seed_2027,official test,dice_mean,mean,R5a5af5507fe8db.dice Rc62ec6ad79fdcb.dice Refc0fafda00496.dice R05fc1abdb9985d.dice Rf64f6c72ed5f7f.dice,100,percent,93.09506829903133,93.10,2
+S0802,11,lucchi,k3_seed_2027,official test,dice_sample_sd,sample_sd,R5a5af5507fe8db.dice Rc62ec6ad79fdcb.dice Refc0fafda00496.dice R05fc1abdb9985d.dice Rf64f6c72ed5f7f.dice,100,percentage_points,0.5909684542757364,0.59,2
+S0803,11,lucchi,k3_seed_2027,official test,iou_mean,mean,R5a5af5507fe8db.iou Rc62ec6ad79fdcb.iou Refc0fafda00496.iou R05fc1abdb9985d.iou Rf64f6c72ed5f7f.iou,100,percent,87.08668446853764,87.09,2
+S0804,11,lucchi,k3_seed_2027,official test,iou_sample_sd,sample_sd,R5a5af5507fe8db.iou Rc62ec6ad79fdcb.iou Refc0fafda00496.iou R05fc1abdb9985d.iou Rf64f6c72ed5f7f.iou,100,percentage_points,1.034803270702889,1.03,2
+S0805,11,lucchi,k3_seed_2027,official test,pq_mean,mean,R5a5af5507fe8db.pq Rc62ec6ad79fdcb.pq Refc0fafda00496.pq R05fc1abdb9985d.pq Rf64f6c72ed5f7f.pq,100,percent,84.09288099999999,84.09,2
+S0806,11,lucchi,k3_seed_2027,official test,pq_sample_sd,sample_sd,R5a5af5507fe8db.pq Rc62ec6ad79fdcb.pq Refc0fafda00496.pq R05fc1abdb9985d.pq Rf64f6c72ed5f7f.pq,100,percentage_points,0.47442168997475664,0.47,2
+S0807,11,lucchi,k3_seed_2027,official test,aji_plus_mean,mean,R5a5af5507fe8db.aji_plus Rc62ec6ad79fdcb.aji_plus Refc0fafda00496.aji_plus R05fc1abdb9985d.aji_plus Rf64f6c72ed5f7f.aji_plus,100,percent,87.4919462,87.49,2
+S0808,11,lucchi,k3_seed_2027,official test,aji_plus_sample_sd,sample_sd,R5a5af5507fe8db.aji_plus Rc62ec6ad79fdcb.aji_plus Refc0fafda00496.aji_plus R05fc1abdb9985d.aji_plus Rf64f6c72ed5f7f.aji_plus,100,percentage_points,0.9434718732011546,0.94,2
+S0809,11,lucchi,k3_seed_3407,official test,dice_mean,mean,Re64a97d915265a.dice Reeb993abea478a.dice Rd79db547020136.dice R76c2759a48426b.dice Ra04ee104defa6b.dice,100,percent,93.09633578985694,93.10,2
+S0810,11,lucchi,k3_seed_3407,official test,dice_sample_sd,sample_sd,Re64a97d915265a.dice Reeb993abea478a.dice Rd79db547020136.dice R76c2759a48426b.dice Ra04ee104defa6b.dice,100,percentage_points,0.3731975440352863,0.37,2
+S0811,11,lucchi,k3_seed_3407,official test,iou_mean,mean,Re64a97d915265a.iou Reeb993abea478a.iou Rd79db547020136.iou R76c2759a48426b.iou Ra04ee104defa6b.iou,100,percent,87.08614621967511,87.09,2
+S0812,11,lucchi,k3_seed_3407,official test,iou_sample_sd,sample_sd,Re64a97d915265a.iou Reeb993abea478a.iou Rd79db547020136.iou R76c2759a48426b.iou Ra04ee104defa6b.iou,100,percentage_points,0.6516483171221885,0.65,2
+S0813,11,lucchi,k3_seed_3407,official test,pq_mean,mean,Re64a97d915265a.pq Reeb993abea478a.pq Rd79db547020136.pq R76c2759a48426b.pq Ra04ee104defa6b.pq,100,percent,84.013028,84.01,2
+S0814,11,lucchi,k3_seed_3407,official test,pq_sample_sd,sample_sd,Re64a97d915265a.pq Reeb993abea478a.pq Rd79db547020136.pq R76c2759a48426b.pq Ra04ee104defa6b.pq,100,percentage_points,0.5575821666624582,0.56,2
+S0815,11,lucchi,k3_seed_3407,official test,aji_plus_mean,mean,Re64a97d915265a.aji_plus Reeb993abea478a.aji_plus Rd79db547020136.aji_plus R76c2759a48426b.aji_plus Ra04ee104defa6b.aji_plus,100,percent,87.63591819999999,87.64,2
+S0816,11,lucchi,k3_seed_3407,official test,aji_plus_sample_sd,sample_sd,Re64a97d915265a.aji_plus Reeb993abea478a.aji_plus Rd79db547020136.aji_plus R76c2759a48426b.aji_plus Ra04ee104defa6b.aji_plus,100,percentage_points,0.6000121152149318,0.60,2
+S0817,11,kasthuri,k3_seed_1337,development OOF,dice_mean,mean,R7c9a2f30bbe99f.dice Rf48f1c0e05c57b.dice R39b969cf77038c.dice R90025e8215a1d0.dice Rcdb720a9d0ea0b.dice,100,percent,93.66422904060701,93.66,2
+S0818,11,kasthuri,k3_seed_1337,development OOF,dice_sample_sd,sample_sd,R7c9a2f30bbe99f.dice Rf48f1c0e05c57b.dice R39b969cf77038c.dice R90025e8215a1d0.dice Rcdb720a9d0ea0b.dice,100,percentage_points,1.3427853758920885,1.34,2
+S0819,11,kasthuri,k3_seed_1337,development OOF,iou_mean,mean,R7c9a2f30bbe99f.iou Rf48f1c0e05c57b.iou R39b969cf77038c.iou R90025e8215a1d0.iou Rcdb720a9d0ea0b.iou,100,percent,88.1076064637082,88.11,2
+S0820,11,kasthuri,k3_seed_1337,development OOF,iou_sample_sd,sample_sd,R7c9a2f30bbe99f.iou Rf48f1c0e05c57b.iou R39b969cf77038c.iou R90025e8215a1d0.iou Rcdb720a9d0ea0b.iou,100,percentage_points,2.390045794904695,2.39,2
+S0821,11,kasthuri,k3_seed_1337,development OOF,pq_mean,mean,R7c9a2f30bbe99f.pq Rf48f1c0e05c57b.pq R39b969cf77038c.pq R90025e8215a1d0.pq Rcdb720a9d0ea0b.pq,100,percent,64.37662554759042,64.38,2
+S0822,11,kasthuri,k3_seed_1337,development OOF,pq_sample_sd,sample_sd,R7c9a2f30bbe99f.pq Rf48f1c0e05c57b.pq R39b969cf77038c.pq R90025e8215a1d0.pq Rcdb720a9d0ea0b.pq,100,percentage_points,2.615767110263018,2.62,2
+S0823,11,kasthuri,k3_seed_1337,development OOF,aji_plus_mean,mean,R7c9a2f30bbe99f.aji_plus Rf48f1c0e05c57b.aji_plus R39b969cf77038c.aji_plus R90025e8215a1d0.aji_plus Rcdb720a9d0ea0b.aji_plus,100,percent,86.34680203765154,86.35,2
+S0824,11,kasthuri,k3_seed_1337,development OOF,aji_plus_sample_sd,sample_sd,R7c9a2f30bbe99f.aji_plus Rf48f1c0e05c57b.aji_plus R39b969cf77038c.aji_plus R90025e8215a1d0.aji_plus Rcdb720a9d0ea0b.aji_plus,100,percentage_points,3.5405903368257925,3.54,2
+S0825,11,kasthuri,k3_seed_2027,development OOF,dice_mean,mean,R56017d4025bd35.dice R7aaffcae81145a.dice Rb436779a17f5de.dice R65180021a4f70a.dice Reee48917b5ff14.dice,100,percent,93.56473822197385,93.56,2
+S0826,11,kasthuri,k3_seed_2027,development OOF,dice_sample_sd,sample_sd,R56017d4025bd35.dice R7aaffcae81145a.dice Rb436779a17f5de.dice R65180021a4f70a.dice Reee48917b5ff14.dice,100,percentage_points,1.526546360484051,1.53,2
+S0827,11,kasthuri,k3_seed_2027,development OOF,iou_mean,mean,R56017d4025bd35.iou R7aaffcae81145a.iou Rb436779a17f5de.iou R65180021a4f70a.iou Reee48917b5ff14.iou,100,percent,87.93866293223446,87.94,2
+S0828,11,kasthuri,k3_seed_2027,development OOF,iou_sample_sd,sample_sd,R56017d4025bd35.iou R7aaffcae81145a.iou Rb436779a17f5de.iou R65180021a4f70a.iou Reee48917b5ff14.iou,100,percentage_points,2.7029514515950543,2.70,2
+S0829,11,kasthuri,k3_seed_2027,development OOF,pq_mean,mean,R56017d4025bd35.pq R7aaffcae81145a.pq Rb436779a17f5de.pq R65180021a4f70a.pq Reee48917b5ff14.pq,100,percent,64.06867387866194,64.07,2
+S0830,11,kasthuri,k3_seed_2027,development OOF,pq_sample_sd,sample_sd,R56017d4025bd35.pq R7aaffcae81145a.pq Rb436779a17f5de.pq R65180021a4f70a.pq Reee48917b5ff14.pq,100,percentage_points,2.0690823892331975,2.07,2
+S0831,11,kasthuri,k3_seed_2027,development OOF,aji_plus_mean,mean,R56017d4025bd35.aji_plus R7aaffcae81145a.aji_plus Rb436779a17f5de.aji_plus R65180021a4f70a.aji_plus Reee48917b5ff14.aji_plus,100,percent,86.12776983243582,86.13,2
+S0832,11,kasthuri,k3_seed_2027,development OOF,aji_plus_sample_sd,sample_sd,R56017d4025bd35.aji_plus R7aaffcae81145a.aji_plus Rb436779a17f5de.aji_plus R65180021a4f70a.aji_plus Reee48917b5ff14.aji_plus,100,percentage_points,3.9711048053222906,3.97,2
+S0833,11,kasthuri,k3_seed_3407,development OOF,dice_mean,mean,Refcb2d0b7613ee.dice Rd0c1deb2a7febd.dice R8e989cee850d49.dice Rce1484697caacb.dice R960ccec4270e9b.dice,100,percent,93.48188460969014,93.48,2
+S0834,11,kasthuri,k3_seed_3407,development OOF,dice_sample_sd,sample_sd,Refcb2d0b7613ee.dice Rd0c1deb2a7febd.dice R8e989cee850d49.dice Rce1484697caacb.dice R960ccec4270e9b.dice,100,percentage_points,1.6277206834959104,1.63,2
+S0835,11,kasthuri,k3_seed_3407,development OOF,iou_mean,mean,Refcb2d0b7613ee.iou Rd0c1deb2a7febd.iou R8e989cee850d49.iou Rce1484697caacb.iou R960ccec4270e9b.iou,100,percent,87.79670730760616,87.80,2
+S0836,11,kasthuri,k3_seed_3407,development OOF,iou_sample_sd,sample_sd,Refcb2d0b7613ee.iou Rd0c1deb2a7febd.iou R8e989cee850d49.iou Rce1484697caacb.iou R960ccec4270e9b.iou,100,percentage_points,2.881005783505798,2.88,2
+S0837,11,kasthuri,k3_seed_3407,development OOF,pq_mean,mean,Refcb2d0b7613ee.pq Rd0c1deb2a7febd.pq R8e989cee850d49.pq Rce1484697caacb.pq R960ccec4270e9b.pq,100,percent,64.1083541458471,64.11,2
+S0838,11,kasthuri,k3_seed_3407,development OOF,pq_sample_sd,sample_sd,Refcb2d0b7613ee.pq Rd0c1deb2a7febd.pq R8e989cee850d49.pq Rce1484697caacb.pq R960ccec4270e9b.pq,100,percentage_points,2.160099713779456,2.16,2
+S0839,11,kasthuri,k3_seed_3407,development OOF,aji_plus_mean,mean,Refcb2d0b7613ee.aji_plus Rd0c1deb2a7febd.aji_plus R8e989cee850d49.aji_plus Rce1484697caacb.aji_plus R960ccec4270e9b.aji_plus,100,percent,85.96584265879821,85.97,2
+S0840,11,kasthuri,k3_seed_3407,development OOF,aji_plus_sample_sd,sample_sd,Refcb2d0b7613ee.aji_plus Rd0c1deb2a7febd.aji_plus R8e989cee850d49.aji_plus Rce1484697caacb.aji_plus R960ccec4270e9b.aji_plus,100,percentage_points,4.124727110263505,4.12,2
+S0841,11,kasthuri,k3_seed_1337,official test,dice_mean,mean,R3261cb0000e84e.dice R68c7ea05bd0356.dice R474e74d21598f3.dice Ra69efd4a7e0636.dice Ref11d324b903c9.dice,100,percent,92.2696519853009,92.27,2
+S0842,11,kasthuri,k3_seed_1337,official test,dice_sample_sd,sample_sd,R3261cb0000e84e.dice R68c7ea05bd0356.dice R474e74d21598f3.dice Ra69efd4a7e0636.dice Ref11d324b903c9.dice,100,percentage_points,0.12953927540613863,0.13,2
+S0843,11,kasthuri,k3_seed_1337,official test,iou_mean,mean,R3261cb0000e84e.iou R68c7ea05bd0356.iou R474e74d21598f3.iou Ra69efd4a7e0636.iou Ref11d324b903c9.iou,100,percent,85.64892366338623,85.65,2
+S0844,11,kasthuri,k3_seed_1337,official test,iou_sample_sd,sample_sd,R3261cb0000e84e.iou R68c7ea05bd0356.iou R474e74d21598f3.iou Ra69efd4a7e0636.iou Ref11d324b903c9.iou,100,percentage_points,0.2234343763181176,0.22,2
+S0845,11,kasthuri,k3_seed_1337,official test,pq_mean,mean,R3261cb0000e84e.pq R68c7ea05bd0356.pq R474e74d21598f3.pq Ra69efd4a7e0636.pq Ref11d324b903c9.pq,100,percent,64.46670816639671,64.47,2
+S0846,11,kasthuri,k3_seed_1337,official test,pq_sample_sd,sample_sd,R3261cb0000e84e.pq R68c7ea05bd0356.pq R474e74d21598f3.pq Ra69efd4a7e0636.pq Ref11d324b903c9.pq,100,percentage_points,0.13009394315629458,0.13,2
+S0847,11,kasthuri,k3_seed_1337,official test,aji_plus_mean,mean,R3261cb0000e84e.aji_plus R68c7ea05bd0356.aji_plus R474e74d21598f3.aji_plus Ra69efd4a7e0636.aji_plus Ref11d324b903c9.aji_plus,100,percent,84.96855242352768,84.97,2
+S0848,11,kasthuri,k3_seed_1337,official test,aji_plus_sample_sd,sample_sd,R3261cb0000e84e.aji_plus R68c7ea05bd0356.aji_plus R474e74d21598f3.aji_plus Ra69efd4a7e0636.aji_plus Ref11d324b903c9.aji_plus,100,percentage_points,0.24351044397064292,0.24,2
+S0849,11,kasthuri,k3_seed_2027,official test,dice_mean,mean,R27dcf060ceeb57.dice Ra373ed65a6b32b.dice R4237b7e6ffee36.dice R22fe897079c2c7.dice R2fb1b2c256b8b3.dice,100,percent,92.26035524750623,92.26,2
+S0850,11,kasthuri,k3_seed_2027,official test,dice_sample_sd,sample_sd,R27dcf060ceeb57.dice Ra373ed65a6b32b.dice R4237b7e6ffee36.dice R22fe897079c2c7.dice R2fb1b2c256b8b3.dice,100,percentage_points,0.1501390696065258,0.15,2
+S0851,11,kasthuri,k3_seed_2027,official test,iou_mean,mean,R27dcf060ceeb57.iou Ra373ed65a6b32b.iou R4237b7e6ffee36.iou R22fe897079c2c7.iou R2fb1b2c256b8b3.iou,100,percent,85.63297763879912,85.63,2
+S0852,11,kasthuri,k3_seed_2027,official test,iou_sample_sd,sample_sd,R27dcf060ceeb57.iou Ra373ed65a6b32b.iou R4237b7e6ffee36.iou R22fe897079c2c7.iou R2fb1b2c256b8b3.iou,100,percentage_points,0.25863653039469076,0.26,2
+S0853,11,kasthuri,k3_seed_2027,official test,pq_mean,mean,R27dcf060ceeb57.pq Ra373ed65a6b32b.pq R4237b7e6ffee36.pq R22fe897079c2c7.pq R2fb1b2c256b8b3.pq,100,percent,64.37457260000001,64.37,2
+S0854,11,kasthuri,k3_seed_2027,official test,pq_sample_sd,sample_sd,R27dcf060ceeb57.pq Ra373ed65a6b32b.pq R4237b7e6ffee36.pq R22fe897079c2c7.pq R2fb1b2c256b8b3.pq,100,percentage_points,0.14900343888749606,0.15,2
+S0855,11,kasthuri,k3_seed_2027,official test,aji_plus_mean,mean,R27dcf060ceeb57.aji_plus Ra373ed65a6b32b.aji_plus R4237b7e6ffee36.aji_plus R22fe897079c2c7.aji_plus R2fb1b2c256b8b3.aji_plus,100,percent,84.9393804,84.94,2
+S0856,11,kasthuri,k3_seed_2027,official test,aji_plus_sample_sd,sample_sd,R27dcf060ceeb57.aji_plus Ra373ed65a6b32b.aji_plus R4237b7e6ffee36.aji_plus R22fe897079c2c7.aji_plus R2fb1b2c256b8b3.aji_plus,100,percentage_points,0.246534666705924,0.25,2
+S0857,11,kasthuri,k3_seed_3407,official test,dice_mean,mean,Rddc0f38d5c21db.dice Re5cd2eb1485a95.dice Rfc6cb6da93ff70.dice R4c460607697ade.dice Raf27fc96293165.dice,100,percent,92.23497805318466,92.23,2
+S0858,11,kasthuri,k3_seed_3407,official test,dice_sample_sd,sample_sd,Rddc0f38d5c21db.dice Re5cd2eb1485a95.dice Rfc6cb6da93ff70.dice R4c460607697ade.dice Raf27fc96293165.dice,100,percentage_points,0.22820049386164357,0.23,2
+S0859,11,kasthuri,k3_seed_3407,official test,iou_mean,mean,Rddc0f38d5c21db.iou Re5cd2eb1485a95.iou Rfc6cb6da93ff70.iou R4c460607697ade.iou Raf27fc96293165.iou,100,percent,85.58964178566309,85.59,2
+S0860,11,kasthuri,k3_seed_3407,official test,iou_sample_sd,sample_sd,Rddc0f38d5c21db.iou Re5cd2eb1485a95.iou Rfc6cb6da93ff70.iou R4c460607697ade.iou Raf27fc96293165.iou,100,percentage_points,0.3934051642813431,0.39,2
+S0861,11,kasthuri,k3_seed_3407,official test,pq_mean,mean,Rddc0f38d5c21db.pq Re5cd2eb1485a95.pq Rfc6cb6da93ff70.pq R4c460607697ade.pq Raf27fc96293165.pq,100,percent,64.3966074,64.40,2
+S0862,11,kasthuri,k3_seed_3407,official test,pq_sample_sd,sample_sd,Rddc0f38d5c21db.pq Re5cd2eb1485a95.pq Rfc6cb6da93ff70.pq R4c460607697ade.pq Raf27fc96293165.pq,100,percentage_points,0.33994720958304564,0.34,2
+S0863,11,kasthuri,k3_seed_3407,official test,aji_plus_mean,mean,Rddc0f38d5c21db.aji_plus Re5cd2eb1485a95.aji_plus Rfc6cb6da93ff70.aji_plus R4c460607697ade.aji_plus Raf27fc96293165.aji_plus,100,percent,84.8949204,84.89,2
+S0864,11,kasthuri,k3_seed_3407,official test,aji_plus_sample_sd,sample_sd,Rddc0f38d5c21db.aji_plus Re5cd2eb1485a95.aji_plus Rfc6cb6da93ff70.aji_plus R4c460607697ade.aji_plus Raf27fc96293165.aji_plus,100,percentage_points,0.4827993934692766,0.48,2
+S0865,12,lucchi,k3_seed_1337,development OOF_fold_0,dice,value,Rd3cd5a3e7ba85f.dice,100,percent,94.49830378031974,94.50,2
+S0866,12,lucchi,k3_seed_2027,development OOF_fold_0,dice,value,R77198e1e04a59f.dice,100,percent,94.5550227889454,94.56,2
+S0867,12,lucchi,k3_seed_3407,development OOF_fold_0,dice,value,R4ae8bd34d6a8d7.dice,100,percent,94.36553242553674,94.37,2
+S0868,12,lucchi,k3,development OOF_fold_0,dice_sample_sd,sample_sd,Rd3cd5a3e7ba85f.dice R77198e1e04a59f.dice R4ae8bd34d6a8d7.dice,100,percentage_points,0.09725557089024704,0.097,3
+S0869,12,lucchi,k3,development OOF_fold_0,dice_range,range,Rd3cd5a3e7ba85f.dice R77198e1e04a59f.dice R4ae8bd34d6a8d7.dice,100,percentage_points,0.18949036340863978,0.189,3
+S0870,12,lucchi,k3_seed_1337,development OOF_fold_0,iou,value,Rd3cd5a3e7ba85f.iou,100,percent,89.57041181930502,89.57,2
+S0871,12,lucchi,k3_seed_2027,development OOF_fold_0,iou,value,R77198e1e04a59f.iou,100,percent,89.67238202317374,89.67,2
+S0872,12,lucchi,k3_seed_3407,development OOF_fold_0,iou,value,R4ae8bd34d6a8d7.iou,100,percent,89.33214185892227,89.33,2
+S0873,12,lucchi,k3,development OOF_fold_0,iou_sample_sd,sample_sd,Rd3cd5a3e7ba85f.iou R77198e1e04a59f.iou R4ae8bd34d6a8d7.iou,100,percentage_points,0.17461093220247045,0.175,3
+S0874,12,lucchi,k3,development OOF_fold_0,iou_range,range,Rd3cd5a3e7ba85f.iou R77198e1e04a59f.iou R4ae8bd34d6a8d7.iou,100,percentage_points,0.34024016425147074,0.340,3
+S0875,12,lucchi,k3_seed_1337,development OOF_fold_0,pq,value,Rd3cd5a3e7ba85f.pq,100,percent,85.55401596516461,85.55,2
+S0876,12,lucchi,k3_seed_2027,development OOF_fold_0,pq,value,R77198e1e04a59f.pq,100,percent,85.45274978155508,85.45,2
+S0877,12,lucchi,k3_seed_3407,development OOF_fold_0,pq,value,R4ae8bd34d6a8d7.pq,100,percent,83.81168015028105,83.81,2
+S0878,12,lucchi,k3,development OOF_fold_0,pq_sample_sd,sample_sd,Rd3cd5a3e7ba85f.pq R77198e1e04a59f.pq R4ae8bd34d6a8d7.pq,100,percentage_points,0.9780165699396114,0.978,3
+S0879,12,lucchi,k3,development OOF_fold_0,pq_range,range,Rd3cd5a3e7ba85f.pq R77198e1e04a59f.pq R4ae8bd34d6a8d7.pq,100,percentage_points,1.7423358148835555,1.742,3
+S0880,12,lucchi,k3_seed_1337,development OOF_fold_0,aji_plus,value,Rd3cd5a3e7ba85f.aji_plus,100,percent,88.85979776670955,88.86,2
+S0881,12,lucchi,k3_seed_2027,development OOF_fold_0,aji_plus,value,R77198e1e04a59f.aji_plus,100,percent,88.86803864199233,88.87,2
+S0882,12,lucchi,k3_seed_3407,development OOF_fold_0,aji_plus,value,R4ae8bd34d6a8d7.aji_plus,100,percent,87.66848546624047,87.67,2
+S0883,12,lucchi,k3,development OOF_fold_0,aji_plus_sample_sd,sample_sd,Rd3cd5a3e7ba85f.aji_plus R77198e1e04a59f.aji_plus R4ae8bd34d6a8d7.aji_plus,100,percentage_points,0.6901957126702902,0.690,3
+S0884,12,lucchi,k3,development OOF_fold_0,aji_plus_range,range,Rd3cd5a3e7ba85f.aji_plus R77198e1e04a59f.aji_plus R4ae8bd34d6a8d7.aji_plus,100,percentage_points,1.1995531757518552,1.200,3
+S0885,12,lucchi,k3_seed_1337,official test_fold_0,dice,value,R1dd88018df543a.dice,100,percent,93.70838422617341,93.71,2
+S0886,12,lucchi,k3_seed_2027,official test_fold_0,dice,value,R5a5af5507fe8db.dice,100,percent,93.28803002617886,93.29,2
+S0887,12,lucchi,k3_seed_3407,official test_fold_0,dice,value,Re64a97d915265a.dice,100,percent,93.16729593457632,93.17,2
+S0888,12,lucchi,k3,official test_fold_0,dice_sample_sd,sample_sd,R1dd88018df543a.dice R5a5af5507fe8db.dice Re64a97d915265a.dice,100,percentage_points,0.28403371678717587,0.284,3
+S0889,12,lucchi,k3,official test_fold_0,dice_range,range,R1dd88018df543a.dice R5a5af5507fe8db.dice Re64a97d915265a.dice,100,percentage_points,0.5410882915971027,0.541,3
+S0890,12,lucchi,k3_seed_1337,official test_fold_0,iou,value,R1dd88018df543a.iou,100,percent,88.16159538450475,88.16,2
+S0891,12,lucchi,k3_seed_2027,official test_fold_0,iou,value,R5a5af5507fe8db.iou,100,percent,87.42039908837268,87.42,2
+S0892,12,lucchi,k3_seed_3407,official test_fold_0,iou,value,Re64a97d915265a.iou,100,percent,87.20859099243732,87.21,2
+S0893,12,lucchi,k3,official test_fold_0,iou_sample_sd,sample_sd,R1dd88018df543a.iou R5a5af5507fe8db.iou Re64a97d915265a.iou,100,percentage_points,0.5004084981631554,0.500,3
+S0894,12,lucchi,k3,official test_fold_0,iou_range,range,R1dd88018df543a.iou R5a5af5507fe8db.iou Re64a97d915265a.iou,100,percentage_points,0.9530043920674136,0.953,3
+S0895,12,lucchi,k3_seed_1337,official test_fold_0,pq,value,R1dd88018df543a.pq,100,percent,83.95137991966344,83.95,2
+S0896,12,lucchi,k3_seed_2027,official test_fold_0,pq,value,R5a5af5507fe8db.pq,100,percent,84.194063,84.19,2
+S0897,12,lucchi,k3_seed_3407,official test_fold_0,pq,value,Re64a97d915265a.pq,100,percent,84.262958,84.26,2
+S0898,12,lucchi,k3,official test_fold_0,pq_sample_sd,sample_sd,R1dd88018df543a.pq R5a5af5507fe8db.pq Re64a97d915265a.pq,100,percentage_points,0.16366759944720136,0.164,3
+S0899,12,lucchi,k3,official test_fold_0,pq_range,range,R1dd88018df543a.pq R5a5af5507fe8db.pq Re64a97d915265a.pq,100,percentage_points,0.31157808033656087,0.312,3
+S0900,12,lucchi,k3_seed_1337,official test_fold_0,aji_plus,value,R1dd88018df543a.aji_plus,100,percent,88.56863027243142,88.57,2
+S0901,12,lucchi,k3_seed_2027,official test_fold_0,aji_plus,value,R5a5af5507fe8db.aji_plus,100,percent,87.966299,87.97,2
+S0902,12,lucchi,k3_seed_3407,official test_fold_0,aji_plus,value,Re64a97d915265a.aji_plus,100,percent,87.972321,87.97,2
+S0903,12,lucchi,k3,official test_fold_0,aji_plus_sample_sd,sample_sd,R1dd88018df543a.aji_plus R5a5af5507fe8db.aji_plus Re64a97d915265a.aji_plus,100,percentage_points,0.3460308210310483,0.346,3
+S0904,12,lucchi,k3,official test_fold_0,aji_plus_range,range,R1dd88018df543a.aji_plus R5a5af5507fe8db.aji_plus Re64a97d915265a.aji_plus,100,percentage_points,0.6023312724314112,0.602,3
+S0905,12,kasthuri,k3_seed_1337,development OOF_fold_0,dice,value,R7c9a2f30bbe99f.dice,100,percent,92.52667053040547,92.53,2
+S0906,12,kasthuri,k3_seed_2027,development OOF_fold_0,dice,value,R56017d4025bd35.dice,100,percent,92.09844512779004,92.10,2
+S0907,12,kasthuri,k3_seed_3407,development OOF_fold_0,dice,value,Refcb2d0b7613ee.dice,100,percent,91.6689641162558,91.67,2
+S0908,12,kasthuri,k3,development OOF_fold_0,dice_sample_sd,sample_sd,R7c9a2f30bbe99f.dice R56017d4025bd35.dice Refcb2d0b7613ee.dice,100,percentage_points,0.428853360250164,0.429,3
+S0909,12,kasthuri,k3,development OOF_fold_0,dice_range,range,R7c9a2f30bbe99f.dice R56017d4025bd35.dice Refcb2d0b7613ee.dice,100,percentage_points,0.8577064141496837,0.858,3
+S0910,12,kasthuri,k3_seed_1337,development OOF_fold_0,iou,value,R7c9a2f30bbe99f.iou,100,percent,86.09268084188494,86.09,2
+S0911,12,kasthuri,k3_seed_2027,development OOF_fold_0,iou,value,R56017d4025bd35.iou,100,percent,85.35414085261712,85.35,2
+S0912,12,kasthuri,k3_seed_3407,development OOF_fold_0,iou,value,Refcb2d0b7613ee.iou,100,percent,84.61929987878139,84.62,2
+S0913,12,kasthuri,k3,development OOF_fold_0,iou_sample_sd,sample_sd,R7c9a2f30bbe99f.iou R56017d4025bd35.iou Refcb2d0b7613ee.iou,100,percentage_points,0.7366912554355816,0.737,3
+S0914,12,kasthuri,k3,development OOF_fold_0,iou_range,range,R7c9a2f30bbe99f.iou R56017d4025bd35.iou Refcb2d0b7613ee.iou,100,percentage_points,1.4733809631035544,1.473,3
+S0915,12,kasthuri,k3_seed_1337,development OOF_fold_0,pq,value,R7c9a2f30bbe99f.pq,100,percent,66.152355077069,66.15,2
+S0916,12,kasthuri,k3_seed_2027,development OOF_fold_0,pq,value,R56017d4025bd35.pq,100,percent,64.47364410259132,64.47,2
+S0917,12,kasthuri,k3_seed_3407,development OOF_fold_0,pq,value,Refcb2d0b7613ee.pq,100,percent,64.40443048129161,64.40,2
+S0918,12,kasthuri,k3,development OOF_fold_0,pq_sample_sd,sample_sd,R7c9a2f30bbe99f.pq R56017d4025bd35.pq Refcb2d0b7613ee.pq,100,percentage_points,0.9897896623128908,0.990,3
+S0919,12,kasthuri,k3,development OOF_fold_0,pq_range,range,R7c9a2f30bbe99f.pq R56017d4025bd35.pq Refcb2d0b7613ee.pq,100,percentage_points,1.7479245957773948,1.748,3
+S0920,12,kasthuri,k3_seed_1337,development OOF_fold_0,aji_plus,value,R7c9a2f30bbe99f.aji_plus,100,percent,83.34475991555284,83.34,2
+S0921,12,kasthuri,k3_seed_2027,development OOF_fold_0,aji_plus,value,R56017d4025bd35.aji_plus,100,percent,82.19761592942713,82.20,2
+S0922,12,kasthuri,k3_seed_3407,development OOF_fold_0,aji_plus,value,Refcb2d0b7613ee.aji_plus,100,percent,81.35153293365669,81.35,2
+S0923,12,kasthuri,k3,development OOF_fold_0,aji_plus_sample_sd,sample_sd,R7c9a2f30bbe99f.aji_plus R56017d4025bd35.aji_plus Refcb2d0b7613ee.aji_plus,100,percentage_points,1.0003957185363488,1.000,3
+S0924,12,kasthuri,k3,development OOF_fold_0,aji_plus_range,range,R7c9a2f30bbe99f.aji_plus R56017d4025bd35.aji_plus Refcb2d0b7613ee.aji_plus,100,percentage_points,1.9932269818961568,1.993,3
+S0925,12,kasthuri,k3_seed_1337,official test_fold_0,dice,value,R3261cb0000e84e.dice,100,percent,92.28855145043414,92.29,2
+S0926,12,kasthuri,k3_seed_2027,official test_fold_0,dice,value,R27dcf060ceeb57.dice,100,percent,92.30003837181067,92.30,2
+S0927,12,kasthuri,k3_seed_3407,official test_fold_0,dice,value,Rddc0f38d5c21db.dice,100,percent,92.1303465471853,92.13,2
+S0928,12,kasthuri,k3,official test_fold_0,dice_sample_sd,sample_sd,R3261cb0000e84e.dice R27dcf060ceeb57.dice Rddc0f38d5c21db.dice,100,percentage_points,0.09482972118432104,0.095,3
+S0929,12,kasthuri,k3,official test_fold_0,dice_range,range,R3261cb0000e84e.dice R27dcf060ceeb57.dice Rddc0f38d5c21db.dice,100,percentage_points,0.16969182462537313,0.170,3
+S0930,12,kasthuri,k3_seed_1337,official test_fold_0,iou,value,R3261cb0000e84e.iou,100,percent,85.68128336698163,85.68,2
+S0931,12,kasthuri,k3_seed_2027,official test_fold_0,iou,value,R27dcf060ceeb57.iou,100,percent,85.70108751798487,85.70,2
+S0932,12,kasthuri,k3_seed_3407,official test_fold_0,iou,value,Rddc0f38d5c21db.iou,100,percent,85.40895756885485,85.41,2
+S0933,12,kasthuri,k3,official test_fold_0,iou_sample_sd,sample_sd,R3261cb0000e84e.iou R27dcf060ceeb57.iou Rddc0f38d5c21db.iou,100,percentage_points,0.1632449345314479,0.163,3
+S0934,12,kasthuri,k3,official test_fold_0,iou_range,range,R3261cb0000e84e.iou R27dcf060ceeb57.iou Rddc0f38d5c21db.iou,100,percentage_points,0.29212994913002666,0.292,3
+S0935,12,kasthuri,k3_seed_1337,official test_fold_0,pq,value,R3261cb0000e84e.pq,100,percent,64.4386188344022,64.44,2
+S0936,12,kasthuri,k3_seed_2027,official test_fold_0,pq,value,R27dcf060ceeb57.pq,100,percent,64.470623,64.47,2
+S0937,12,kasthuri,k3_seed_3407,official test_fold_0,pq,value,Rddc0f38d5c21db.pq,100,percent,64.315562,64.32,2
+S0938,12,kasthuri,k3,official test_fold_0,pq_sample_sd,sample_sd,R3261cb0000e84e.pq R27dcf060ceeb57.pq Rddc0f38d5c21db.pq,100,percentage_points,0.08186489360495391,0.082,3
+S0939,12,kasthuri,k3,official test_fold_0,pq_range,range,R3261cb0000e84e.pq R27dcf060ceeb57.pq Rddc0f38d5c21db.pq,100,percentage_points,0.15506100000000078,0.155,3
+S0940,12,kasthuri,k3_seed_1337,official test_fold_0,aji_plus,value,R3261cb0000e84e.aji_plus,100,percent,85.02427578083433,85.02,2
+S0941,12,kasthuri,k3_seed_2027,official test_fold_0,aji_plus,value,R27dcf060ceeb57.aji_plus,100,percent,85.160127,85.16,2
+S0942,12,kasthuri,k3_seed_3407,official test_fold_0,aji_plus,value,Rddc0f38d5c21db.aji_plus,100,percent,84.791554,84.79,2
+S0943,12,kasthuri,k3,official test_fold_0,aji_plus_sample_sd,sample_sd,R3261cb0000e84e.aji_plus R27dcf060ceeb57.aji_plus Rddc0f38d5c21db.aji_plus,100,percentage_points,0.18639610034927714,0.186,3
+S0944,12,kasthuri,k3,official test_fold_0,aji_plus_range,range,R3261cb0000e84e.aji_plus R27dcf060ceeb57.aji_plus Rddc0f38d5c21db.aji_plus,100,percentage_points,0.36857300000000537,0.369,3
+S0945,13,lucchi,k3,ablation_fold_0,dice,value,Rd3cd5a3e7ba85f.dice,100,percent,94.49830378031974,94.50,2
+S0946,13,lucchi,k3,ablation_fold_0,delta_dice,difference,Rd3cd5a3e7ba85f.dice Rd3cd5a3e7ba85f.dice,100,percentage_points,0.0,0.00,2
+S0947,13,lucchi,k3,ablation_fold_0,iou,value,Rd3cd5a3e7ba85f.iou,100,percent,89.57041181930502,89.57,2
+S0948,13,lucchi,k3,ablation_fold_0,delta_iou,difference,Rd3cd5a3e7ba85f.iou Rd3cd5a3e7ba85f.iou,100,percentage_points,0.0,0.00,2
+S0949,13,lucchi,flips_rotations,ablation_fold_0,dice,value,Ra91264bf75b43e.dice,100,percent,94.2569412944825,94.26,2
+S0950,13,lucchi,flips_rotations,ablation_fold_0,delta_dice,difference,Ra91264bf75b43e.dice Rd3cd5a3e7ba85f.dice,100,percentage_points,-0.24136248583724873,-0.24,2
+S0951,13,lucchi,flips_rotations,ablation_fold_0,iou,value,Ra91264bf75b43e.iou,100,percent,89.13771026519808,89.14,2
+S0952,13,lucchi,flips_rotations,ablation_fold_0,delta_iou,difference,Ra91264bf75b43e.iou Rd3cd5a3e7ba85f.iou,100,percentage_points,-0.4327015541069401,-0.43,2
+S0953,13,lucchi,no_affine,ablation_fold_0,dice,value,R1c5f61420016a1.dice,100,percent,94.17044824203205,94.17,2
+S0954,13,lucchi,no_affine,ablation_fold_0,delta_dice,difference,R1c5f61420016a1.dice Rd3cd5a3e7ba85f.dice,100,percentage_points,-0.3278555382877024,-0.33,2
+S0955,13,lucchi,no_affine,ablation_fold_0,iou,value,R1c5f61420016a1.iou,100,percent,88.98313058851438,88.98,2
+S0956,13,lucchi,no_affine,ablation_fold_0,delta_iou,difference,R1c5f61420016a1.iou Rd3cd5a3e7ba85f.iou,100,percentage_points,-0.5872812307906372,-0.59,2
+S0957,13,lucchi,no_clahe,ablation_fold_0,dice,value,R138ff8d2f0a8ec.dice,100,percent,94.35040576134773,94.35,2
+S0958,13,lucchi,no_clahe,ablation_fold_0,delta_dice,difference,R138ff8d2f0a8ec.dice Rd3cd5a3e7ba85f.dice,100,percentage_points,-0.1478980189720147,-0.15,2
+S0959,13,lucchi,no_clahe,ablation_fold_0,iou,value,R138ff8d2f0a8ec.iou,100,percent,89.30503372139721,89.31,2
+S0960,13,lucchi,no_clahe,ablation_fold_0,delta_iou,difference,R138ff8d2f0a8ec.iou Rd3cd5a3e7ba85f.iou,100,percentage_points,-0.2653780979078091,-0.27,2
+S0961,13,lucchi,no_intensity,ablation_fold_0,dice,value,Re2ed7d6c869573.dice,100,percent,94.17695825288031,94.18,2
+S0962,13,lucchi,no_intensity,ablation_fold_0,delta_dice,difference,Re2ed7d6c869573.dice Rd3cd5a3e7ba85f.dice,100,percentage_points,-0.3213455274394428,-0.32,2
+S0963,13,lucchi,no_intensity,ablation_fold_0,iou,value,Re2ed7d6c869573.iou,100,percent,88.99475643303707,88.99,2
+S0964,13,lucchi,no_intensity,ablation_fold_0,delta_iou,difference,Re2ed7d6c869573.iou Rd3cd5a3e7ba85f.iou,100,percentage_points,-0.5756553862679481,-0.58,2
+S0965,13,lucchi,no_augmentation,ablation_fold_0,dice,value,R74e98508413ec9.dice,100,percent,92.79697426317472,92.80,2
+S0966,13,lucchi,no_augmentation,ablation_fold_0,delta_dice,difference,R74e98508413ec9.dice Rd3cd5a3e7ba85f.dice,100,percentage_points,-1.7013295171450227,-1.70,2
+S0967,13,lucchi,no_augmentation,ablation_fold_0,iou,value,R74e98508413ec9.iou,100,percent,86.5618984402397,86.56,2
+S0968,13,lucchi,no_augmentation,ablation_fold_0,delta_iou,difference,R74e98508413ec9.iou Rd3cd5a3e7ba85f.iou,100,percentage_points,-3.008513379065314,-3.01,2
+S0969,13,lucchi,bce,ablation_fold_0,dice,value,Re6f3228655e42c.dice,100,percent,94.40061827836888,94.40,2
+S0970,13,lucchi,bce,ablation_fold_0,delta_dice,difference,Re6f3228655e42c.dice Rd3cd5a3e7ba85f.dice,100,percentage_points,-0.09768550195086156,-0.10,2
+S0971,13,lucchi,bce,ablation_fold_0,iou,value,Re6f3228655e42c.iou,100,percent,89.39504828467358,89.40,2
+S0972,13,lucchi,bce,ablation_fold_0,delta_iou,difference,Re6f3228655e42c.iou Rd3cd5a3e7ba85f.iou,100,percentage_points,-0.17536353463144527,-0.18,2
+S0973,13,lucchi,dice,ablation_fold_0,dice,value,R744a63774f4b9f.dice,100,percent,94.17688570681096,94.18,2
+S0974,13,lucchi,dice,ablation_fold_0,delta_dice,difference,R744a63774f4b9f.dice Rd3cd5a3e7ba85f.dice,100,percentage_points,-0.3214180735087835,-0.32,2
+S0975,13,lucchi,dice,ablation_fold_0,iou,value,R744a63774f4b9f.iou,100,percent,88.9946268694082,88.99,2
+S0976,13,lucchi,dice,ablation_fold_0,delta_iou,difference,R744a63774f4b9f.iou Rd3cd5a3e7ba85f.iou,100,percentage_points,-0.5757849498968182,-0.58,2
+S0977,13,lucchi,tversky,ablation_fold_0,dice,value,R65c13c0e46e04e.dice,100,percent,93.81759510624535,93.82,2
+S0978,13,lucchi,tversky,ablation_fold_0,delta_dice,difference,R65c13c0e46e04e.dice Rd3cd5a3e7ba85f.dice,100,percentage_points,-0.6807086740743928,-0.68,2
+S0979,13,lucchi,tversky,ablation_fold_0,iou,value,R65c13c0e46e04e.iou,100,percent,88.35512361969818,88.36,2
+S0980,13,lucchi,tversky,ablation_fold_0,delta_iou,difference,R65c13c0e46e04e.iou Rd3cd5a3e7ba85f.iou,100,percentage_points,-1.2152881996068454,-1.22,2
+S0981,13,lucchi,bce_dice,ablation_fold_0,dice,value,R3186ffe8d82068.dice,100,percent,94.49834150607927,94.50,2
+S0982,13,lucchi,bce_dice,ablation_fold_0,delta_dice,difference,R3186ffe8d82068.dice Rd3cd5a3e7ba85f.dice,100,percentage_points,3.77257595274294e-05,0.00,2
+S0983,13,lucchi,bce_dice,ablation_fold_0,iou,value,R3186ffe8d82068.iou,100,percent,89.57047960674903,89.57,2
+S0984,13,lucchi,bce_dice,ablation_fold_0,delta_iou,difference,R3186ffe8d82068.iou Rd3cd5a3e7ba85f.iou,100,percentage_points,6.778744401358949e-05,0.00,2
+S0985,13,lucchi,bce_tversky,ablation_fold_0,dice,value,Rfd5194484e2f8c.dice,100,percent,94.36207068220922,94.36,2
+S0986,13,lucchi,bce_tversky,ablation_fold_0,delta_dice,difference,Rfd5194484e2f8c.dice Rd3cd5a3e7ba85f.dice,100,percentage_points,-0.13623309811052753,-0.14,2
+S0987,13,lucchi,bce_tversky,ablation_fold_0,iou,value,Rfd5194484e2f8c.iou,100,percent,89.32593746545298,89.33,2
+S0988,13,lucchi,bce_tversky,ablation_fold_0,delta_iou,difference,Rfd5194484e2f8c.iou Rd3cd5a3e7ba85f.iou,100,percentage_points,-0.2444743538520311,-0.24,2
+S0989,13,lucchi,dice_tversky,ablation_fold_0,dice,value,R3b9f1ec97ea6d3.dice,100,percent,93.99366046919415,93.99,2
+S0990,13,lucchi,dice_tversky,ablation_fold_0,delta_dice,difference,R3b9f1ec97ea6d3.dice Rd3cd5a3e7ba85f.dice,100,percentage_points,-0.5046433111255966,-0.50,2
+S0991,13,lucchi,dice_tversky,ablation_fold_0,iou,value,R3b9f1ec97ea6d3.iou,100,percent,88.6679616381615,88.67,2
+S0992,13,lucchi,dice_tversky,ablation_fold_0,delta_iou,difference,R3b9f1ec97ea6d3.iou Rd3cd5a3e7ba85f.iou,100,percentage_points,-0.9024501811435215,-0.90,2
+S0993,13,lucchi,aspp,ablation_fold_0,dice,value,Rf56870045deaff.dice,100,percent,94.28146726466248,94.28,2
+S0994,13,lucchi,aspp,ablation_fold_0,delta_dice,difference,Rf56870045deaff.dice Rd3cd5a3e7ba85f.dice,100,percentage_points,-0.21683651565727047,-0.22,2
+S0995,13,lucchi,aspp,ablation_fold_0,iou,value,Rf56870045deaff.iou,100,percent,89.18158890900679,89.18,2
+S0996,13,lucchi,aspp,ablation_fold_0,delta_iou,difference,Rf56870045deaff.iou Rd3cd5a3e7ba85f.iou,100,percentage_points,-0.38882291029822547,-0.39,2
+S0997,13,lucchi,ag,ablation_fold_0,dice,value,Rc68b60888d3309.dice,100,percent,94.38745312120354,94.39,2
+S0998,13,lucchi,ag,ablation_fold_0,delta_dice,difference,Rc68b60888d3309.dice Rd3cd5a3e7ba85f.dice,100,percentage_points,-0.11085065911621284,-0.11,2
+S0999,13,lucchi,ag,ablation_fold_0,iou,value,Rc68b60888d3309.iou,100,percent,89.37143919985651,89.37,2
+S1000,13,lucchi,ag,ablation_fold_0,delta_iou,difference,Rc68b60888d3309.iou Rd3cd5a3e7ba85f.iou,100,percentage_points,-0.19897261944850086,-0.20,2
+S1001,13,lucchi,sk,ablation_fold_0,dice,value,Re092ee3953f70d.dice,100,percent,94.36694752745657,94.37,2
+S1002,13,lucchi,sk,ablation_fold_0,delta_dice,difference,Re092ee3953f70d.dice Rd3cd5a3e7ba85f.dice,100,percentage_points,-0.13135625286317953,-0.13,2
+S1003,13,lucchi,sk,ablation_fold_0,iou,value,Re092ee3953f70d.iou,100,percent,89.33467822676505,89.33,2
+S1004,13,lucchi,sk,ablation_fold_0,delta_iou,difference,Re092ee3953f70d.iou Rd3cd5a3e7ba85f.iou,100,percentage_points,-0.23573359253996617,-0.24,2
+S1005,13,lucchi,aspp_ag,ablation_fold_0,dice,value,Rf34754e89d44f4.dice,100,percent,94.40470964065871,94.40,2
+S1006,13,lucchi,aspp_ag,ablation_fold_0,delta_dice,difference,Rf34754e89d44f4.dice Rd3cd5a3e7ba85f.dice,100,percentage_points,-0.09359413966103514,-0.09,2
+S1007,13,lucchi,aspp_ag,ablation_fold_0,iou,value,Rf34754e89d44f4.iou,100,percent,89.40238652632995,89.40,2
+S1008,13,lucchi,aspp_ag,ablation_fold_0,delta_iou,difference,Rf34754e89d44f4.iou Rd3cd5a3e7ba85f.iou,100,percentage_points,-0.1680252929750714,-0.17,2
+S1009,13,lucchi,sk_aspp,ablation_fold_0,dice,value,Re2791add99bb7d.dice,100,percent,94.29001589919218,94.29,2
+S1010,13,lucchi,sk_aspp,ablation_fold_0,delta_dice,difference,Re2791add99bb7d.dice Rd3cd5a3e7ba85f.dice,100,percentage_points,-0.2082878811275668,-0.21,2
+S1011,13,lucchi,sk_aspp,ablation_fold_0,iou,value,Re2791add99bb7d.iou,100,percent,89.19688778807755,89.20,2
+S1012,13,lucchi,sk_aspp,ablation_fold_0,delta_iou,difference,Re2791add99bb7d.iou Rd3cd5a3e7ba85f.iou,100,percentage_points,-0.3735240312274679,-0.37,2
+S1013,13,lucchi,sk_ag,ablation_fold_0,dice,value,Raa03452639b80c.dice,100,percent,94.68110878827419,94.68,2
+S1014,13,lucchi,sk_ag,ablation_fold_0,delta_dice,difference,Raa03452639b80c.dice Rd3cd5a3e7ba85f.dice,100,percentage_points,0.1828050079544452,+0.18,2
+S1015,13,lucchi,sk_ag,ablation_fold_0,iou,value,Raa03452639b80c.iou,100,percent,89.89945459825802,89.90,2
+S1016,13,lucchi,sk_ag,ablation_fold_0,delta_iou,difference,Raa03452639b80c.iou Rd3cd5a3e7ba85f.iou,100,percentage_points,0.3290427789530037,+0.33,2
+S1017,13,lucchi,sk_aspp_ag,ablation_fold_0,dice,value,R09b9562e4e736d.dice,100,percent,94.46789383143337,94.47,2
+S1018,13,lucchi,sk_aspp_ag,ablation_fold_0,delta_dice,difference,R09b9562e4e736d.dice Rd3cd5a3e7ba85f.dice,100,percentage_points,-0.03040994888637849,-0.03,2
+S1019,13,lucchi,sk_aspp_ag,ablation_fold_0,iou,value,R09b9562e4e736d.iou,100,percent,89.51578553785293,89.52,2
+S1020,13,lucchi,sk_aspp_ag,ablation_fold_0,delta_iou,difference,R09b9562e4e736d.iou Rd3cd5a3e7ba85f.iou,100,percentage_points,-0.05462628145208592,-0.05,2
+S1021,13,kasthuri,k3,ablation_fold_0,dice,value,R7c9a2f30bbe99f.dice,100,percent,92.52667053040547,92.53,2
+S1022,13,kasthuri,k3,ablation_fold_0,delta_dice,difference,R7c9a2f30bbe99f.dice R7c9a2f30bbe99f.dice,100,percentage_points,0.0,0.00,2
+S1023,13,kasthuri,k3,ablation_fold_0,iou,value,R7c9a2f30bbe99f.iou,100,percent,86.09268084188494,86.09,2
+S1024,13,kasthuri,k3,ablation_fold_0,delta_iou,difference,R7c9a2f30bbe99f.iou R7c9a2f30bbe99f.iou,100,percentage_points,0.0,0.00,2
+S1025,13,kasthuri,flips_rotations,ablation_fold_0,dice,value,R85afc653546bd5.dice,100,percent,91.62068201173629,91.62,2
+S1026,13,kasthuri,flips_rotations,ablation_fold_0,delta_dice,difference,R85afc653546bd5.dice R7c9a2f30bbe99f.dice,100,percentage_points,-0.9059885186691763,-0.91,2
+S1027,13,kasthuri,flips_rotations,ablation_fold_0,iou,value,R85afc653546bd5.iou,100,percent,84.53705348252682,84.54,2
+S1028,13,kasthuri,flips_rotations,ablation_fold_0,delta_iou,difference,R85afc653546bd5.iou R7c9a2f30bbe99f.iou,100,percentage_points,-1.555627359358125,-1.56,2
+S1029,13,kasthuri,no_affine,ablation_fold_0,dice,value,R97d7b01716f022.dice,100,percent,91.41332578279105,91.41,2
+S1030,13,kasthuri,no_affine,ablation_fold_0,delta_dice,difference,R97d7b01716f022.dice R7c9a2f30bbe99f.dice,100,percentage_points,-1.113344747614431,-1.11,2
+S1031,13,kasthuri,no_affine,ablation_fold_0,iou,value,R97d7b01716f022.iou,100,percent,84.18466302774354,84.18,2
+S1032,13,kasthuri,no_affine,ablation_fold_0,delta_iou,difference,R97d7b01716f022.iou R7c9a2f30bbe99f.iou,100,percentage_points,-1.908017814141394,-1.91,2
+S1033,13,kasthuri,no_clahe,ablation_fold_0,dice,value,R517927c8204e5d.dice,100,percent,92.07762699068135,92.08,2
+S1034,13,kasthuri,no_clahe,ablation_fold_0,delta_dice,difference,R517927c8204e5d.dice R7c9a2f30bbe99f.dice,100,percentage_points,-0.4490435397241255,-0.45,2
+S1035,13,kasthuri,no_clahe,ablation_fold_0,iou,value,R517927c8204e5d.iou,100,percent,85.31838619109202,85.32,2
+S1036,13,kasthuri,no_clahe,ablation_fold_0,delta_iou,difference,R517927c8204e5d.iou R7c9a2f30bbe99f.iou,100,percentage_points,-0.7742946507929171,-0.77,2
+S1037,13,kasthuri,no_intensity,ablation_fold_0,dice,value,R746531857e41a6.dice,100,percent,92.0537622029673,92.05,2
+S1038,13,kasthuri,no_intensity,ablation_fold_0,delta_dice,difference,R746531857e41a6.dice R7c9a2f30bbe99f.dice,100,percentage_points,-0.4729083274381707,-0.47,2
+S1039,13,kasthuri,no_intensity,ablation_fold_0,iou,value,R746531857e41a6.iou,100,percent,85.2774159448267,85.28,2
+S1040,13,kasthuri,no_intensity,ablation_fold_0,delta_iou,difference,R746531857e41a6.iou R7c9a2f30bbe99f.iou,100,percentage_points,-0.8152648970582432,-0.82,2
+S1041,13,kasthuri,no_augmentation,ablation_fold_0,dice,value,R3535c2da1b3a9d.dice,100,percent,91.22787251289826,91.23,2
+S1042,13,kasthuri,no_augmentation,ablation_fold_0,delta_dice,difference,R3535c2da1b3a9d.dice R7c9a2f30bbe99f.dice,100,percentage_points,-1.298798017507219,-1.30,2
+S1043,13,kasthuri,no_augmentation,ablation_fold_0,iou,value,R3535c2da1b3a9d.iou,100,percent,83.87063360851896,83.87,2
+S1044,13,kasthuri,no_augmentation,ablation_fold_0,delta_iou,difference,R3535c2da1b3a9d.iou R7c9a2f30bbe99f.iou,100,percentage_points,-2.2220472333659758,-2.22,2
+S1045,13,kasthuri,bce,ablation_fold_0,dice,value,R8ec1dfcaa3670f.dice,100,percent,92.49842085680416,92.50,2
+S1046,13,kasthuri,bce,ablation_fold_0,delta_dice,difference,R8ec1dfcaa3670f.dice R7c9a2f30bbe99f.dice,100,percentage_points,-0.028249673601310477,-0.03,2
+S1047,13,kasthuri,bce,ablation_fold_0,iou,value,R8ec1dfcaa3670f.iou,100,percent,86.04377869983942,86.04,2
+S1048,13,kasthuri,bce,ablation_fold_0,delta_iou,difference,R8ec1dfcaa3670f.iou R7c9a2f30bbe99f.iou,100,percentage_points,-0.04890214204551491,-0.05,2
+S1049,13,kasthuri,dice,ablation_fold_0,dice,value,Re92662028bf944.dice,100,percent,91.85406257287016,91.85,2
+S1050,13,kasthuri,dice,ablation_fold_0,delta_dice,difference,Re92662028bf944.dice R7c9a2f30bbe99f.dice,100,percentage_points,-0.6726079575353094,-0.67,2
+S1051,13,kasthuri,dice,ablation_fold_0,iou,value,Re92662028bf944.iou,100,percent,84.935287222197,84.94,2
+S1052,13,kasthuri,dice,ablation_fold_0,delta_iou,difference,Re92662028bf944.iou R7c9a2f30bbe99f.iou,100,percentage_points,-1.1573936196879298,-1.16,2
+S1053,13,kasthuri,tversky,ablation_fold_0,dice,value,R3ebfaddf945b9e.dice,100,percent,92.1941289830392,92.19,2
+S1054,13,kasthuri,tversky,ablation_fold_0,delta_dice,difference,R3ebfaddf945b9e.dice R7c9a2f30bbe99f.dice,100,percentage_points,-0.33254154736627184,-0.33,2
+S1055,13,kasthuri,tversky,ablation_fold_0,iou,value,R3ebfaddf945b9e.iou,100,percent,85.51865321744356,85.52,2
+S1056,13,kasthuri,tversky,ablation_fold_0,delta_iou,difference,R3ebfaddf945b9e.iou R7c9a2f30bbe99f.iou,100,percentage_points,-0.5740276244413756,-0.57,2
+S1057,13,kasthuri,bce_dice,ablation_fold_0,dice,value,R4c7f02b1d7456c.dice,100,percent,92.28704832062219,92.29,2
+S1058,13,kasthuri,bce_dice,ablation_fold_0,delta_dice,difference,R4c7f02b1d7456c.dice R7c9a2f30bbe99f.dice,100,percentage_points,-0.23962220978328563,-0.24,2
+S1059,13,kasthuri,bce_dice,ablation_fold_0,iou,value,R4c7f02b1d7456c.iou,100,percent,85.67869219230671,85.68,2
+S1060,13,kasthuri,bce_dice,ablation_fold_0,delta_iou,difference,R4c7f02b1d7456c.iou R7c9a2f30bbe99f.iou,100,percentage_points,-0.413988649578223,-0.41,2
+S1061,13,kasthuri,bce_tversky,ablation_fold_0,dice,value,R2cb63ad8698fae.dice,100,percent,92.04586232043431,92.05,2
+S1062,13,kasthuri,bce_tversky,ablation_fold_0,delta_dice,difference,R2cb63ad8698fae.dice R7c9a2f30bbe99f.dice,100,percentage_points,-0.4808082099711619,-0.48,2
+S1063,13,kasthuri,bce_tversky,ablation_fold_0,iou,value,R2cb63ad8698fae.iou,100,percent,85.26385768894656,85.26,2
+S1064,13,kasthuri,bce_tversky,ablation_fold_0,delta_iou,difference,R2cb63ad8698fae.iou R7c9a2f30bbe99f.iou,100,percentage_points,-0.8288231529383849,-0.83,2
+S1065,13,kasthuri,dice_tversky,ablation_fold_0,dice,value,Rc64351b1aa38fa.dice,100,percent,92.37244095170179,92.37,2
+S1066,13,kasthuri,dice_tversky,ablation_fold_0,delta_dice,difference,Rc64351b1aa38fa.dice R7c9a2f30bbe99f.dice,100,percentage_points,-0.1542295787036796,-0.15,2
+S1067,13,kasthuri,dice_tversky,ablation_fold_0,iou,value,Rc64351b1aa38fa.iou,100,percent,85.82601126375948,85.83,2
+S1068,13,kasthuri,dice_tversky,ablation_fold_0,delta_iou,difference,Rc64351b1aa38fa.iou R7c9a2f30bbe99f.iou,100,percentage_points,-0.2666695781254558,-0.27,2
+S1069,13,kasthuri,aspp,ablation_fold_0,dice,value,Rb9d13da51620b3.dice,100,percent,91.71786491191874,91.72,2
+S1070,13,kasthuri,aspp,ablation_fold_0,delta_dice,difference,Rb9d13da51620b3.dice R7c9a2f30bbe99f.dice,100,percentage_points,-0.8088056184867298,-0.81,2
+S1071,13,kasthuri,aspp,ablation_fold_0,iou,value,Rb9d13da51620b3.iou,100,percent,84.70267494939176,84.70,2
+S1072,13,kasthuri,aspp,ablation_fold_0,delta_iou,difference,Rb9d13da51620b3.iou R7c9a2f30bbe99f.iou,100,percentage_points,-1.3900058924931735,-1.39,2
+S1073,13,kasthuri,ag,ablation_fold_0,dice,value,R2edfed69daa647.dice,100,percent,92.29725734860969,92.30,2
+S1074,13,kasthuri,ag,ablation_fold_0,delta_dice,difference,R2edfed69daa647.dice R7c9a2f30bbe99f.dice,100,percentage_points,-0.22941318179579007,-0.23,2
+S1075,13,kasthuri,ag,ablation_fold_0,iou,value,R2edfed69daa647.iou,100,percent,85.69629247730047,85.70,2
+S1076,13,kasthuri,ag,ablation_fold_0,delta_iou,difference,R2edfed69daa647.iou R7c9a2f30bbe99f.iou,100,percentage_points,-0.3963883645844657,-0.40,2
+S1077,13,kasthuri,sk,ablation_fold_0,dice,value,R6a481d3e40f592.dice,100,percent,92.23415859201629,92.23,2
+S1078,13,kasthuri,sk,ablation_fold_0,delta_dice,difference,R6a481d3e40f592.dice R7c9a2f30bbe99f.dice,100,percentage_points,-0.2925119383891839,-0.29,2
+S1079,13,kasthuri,sk,ablation_fold_0,iou,value,R6a481d3e40f592.iou,100,percent,85.58756409912208,85.59,2
+S1080,13,kasthuri,sk,ablation_fold_0,delta_iou,difference,R6a481d3e40f592.iou R7c9a2f30bbe99f.iou,100,percentage_points,-0.5051167427628567,-0.51,2
+S1081,13,kasthuri,aspp_ag,ablation_fold_0,dice,value,Rf066669366a6de.dice,100,percent,92.30995765024967,92.31,2
+S1082,13,kasthuri,aspp_ag,ablation_fold_0,delta_dice,difference,Rf066669366a6de.dice R7c9a2f30bbe99f.dice,100,percentage_points,-0.21671288015580048,-0.22,2
+S1083,13,kasthuri,aspp_ag,ablation_fold_0,iou,value,Rf066669366a6de.iou,100,percent,85.71819235658764,85.72,2
+S1084,13,kasthuri,aspp_ag,ablation_fold_0,delta_iou,difference,Rf066669366a6de.iou R7c9a2f30bbe99f.iou,100,percentage_points,-0.3744884852972974,-0.37,2
+S1085,13,kasthuri,sk_aspp,ablation_fold_0,dice,value,Rdd4964862be9cb.dice,100,percent,92.22715466691609,92.23,2
+S1086,13,kasthuri,sk_aspp,ablation_fold_0,delta_dice,difference,Rdd4964862be9cb.dice R7c9a2f30bbe99f.dice,100,percentage_points,-0.29951586348938575,-0.30,2
+S1087,13,kasthuri,sk_aspp,ablation_fold_0,iou,value,Rdd4964862be9cb.iou,100,percent,85.57550316304432,85.58,2
+S1088,13,kasthuri,sk_aspp,ablation_fold_0,delta_iou,difference,Rdd4964862be9cb.iou R7c9a2f30bbe99f.iou,100,percentage_points,-0.517177678840619,-0.52,2
+S1089,13,kasthuri,sk_ag,ablation_fold_0,dice,value,R2eb694817f96a0.dice,100,percent,92.3863284094268,92.39,2
+S1090,13,kasthuri,sk_ag,ablation_fold_0,delta_dice,difference,R2eb694817f96a0.dice R7c9a2f30bbe99f.dice,100,percentage_points,-0.14034212097867593,-0.14,2
+S1091,13,kasthuri,sk_ag,ablation_fold_0,iou,value,R2eb694817f96a0.iou,100,percent,85.84999196098397,85.85,2
+S1092,13,kasthuri,sk_ag,ablation_fold_0,delta_iou,difference,R2eb694817f96a0.iou R7c9a2f30bbe99f.iou,100,percentage_points,-0.2426888809009653,-0.24,2
+S1093,13,kasthuri,sk_aspp_ag,ablation_fold_0,dice,value,R1b5cdb3ea30df3.dice,100,percent,92.34903880493638,92.35,2
+S1094,13,kasthuri,sk_aspp_ag,ablation_fold_0,delta_dice,difference,R1b5cdb3ea30df3.dice R7c9a2f30bbe99f.dice,100,percentage_points,-0.17763172546909622,-0.18,2
+S1095,13,kasthuri,sk_aspp_ag,ablation_fold_0,iou,value,R1b5cdb3ea30df3.iou,100,percent,85.78561471234786,85.79,2
+S1096,13,kasthuri,sk_aspp_ag,ablation_fold_0,delta_iou,difference,R1b5cdb3ea30df3.iou R7c9a2f30bbe99f.iou,100,percentage_points,-0.30706612953707024,-0.31,2

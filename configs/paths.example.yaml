@@ -1,0 +1,10 @@
+# Sections 3.1 and 4.1. Copy to paths.yaml. Relative paths start at the repository root.
+lucchi: data/lucchi
+lucchi_pp: data/lucchi_pp
+kasthuri: data/kasthuri
+kasthuri_pp: data/kasthuri_pp
+mitoem_r: data/mitoem_r
+mitoem_h: data/mitoem_h
+mitoem_h_padded: data/mitoem_h/im_pad
+outputs: outputs
+nnunet_python: .venv-nnunet/bin/python

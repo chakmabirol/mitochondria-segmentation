@@ -1,0 +1,34 @@
+manuscript_row,scope,setting,study,model,dice_or_f1_percent,iou_percent,pq_percent,title,year,doi_or_url,notes
+3,benchmark_test,Lucchi,Casser et al. [5],2D U-Net,,87.8,,Fast Mitochondria Detection for Connectomics,2020,https://proceedings.mlr.press/v121/casser20a.html,
+4,benchmark_test,Lucchi,Casser et al. [5],2D U-Net with Z-filtering,,89.0,,Fast Mitochondria Detection for Connectomics,2020,https://proceedings.mlr.press/v121/casser20a.html,
+5,benchmark_test,Lucchi,Franco-Barranco et al. [9],2D Residual U-Net,,88.0 (88.5),,Stable Deep Neural Network Architectures for Mitochondria Segmentation on Electron Microscopy Volumes,2022,https://doi.org/10.1007/s12021-021-09556-1,IoU in parentheses uses the paper’s post-processing.
+6,benchmark_test,Lucchi,Franco-Barranco et al. [9],3D Residual U-Net,,88.3 (88.8),,Stable Deep Neural Network Architectures for Mitochondria Segmentation on Electron Microscopy Volumes,2022,https://doi.org/10.1007/s12021-021-09556-1,IoU in parentheses uses the paper’s post-processing.
+7,benchmark_test,Lucchi,Xiao et al. [11],Residual 3D network,94.2,89.1,,Automatic Mitochondria Segmentation for EM Data Using a 3D Supervised Convolutional Network,2018,https://doi.org/10.3389/fnana.2018.00092,
+8,benchmark_test,Lucchi,Luo et al. [3],"HED-Net, 1 section",94.2,89.1,84.0,Hierarchical Encoder-Decoder With Soft Label-Decomposition for Mitochondria Segmentation in EM Images,2021,https://doi.org/10.3389/fnins.2021.687832,The input-section sweep was validated on EPFL.
+9,benchmark_test,Lucchi,Luo et al. [3],"HED-Net, 3 sections",94.5,89.6,84.9,Hierarchical Encoder-Decoder With Soft Label-Decomposition for Mitochondria Segmentation in EM Images,2021,https://doi.org/10.3389/fnins.2021.687832,The input-section sweep was validated on EPFL.
+10,benchmark_test,Lucchi,Luo et al. [3],"HED-Net, 5 sections",94.7,89.9,85.0,Hierarchical Encoder-Decoder With Soft Label-Decomposition for Mitochondria Segmentation in EM Images,2021,https://doi.org/10.3389/fnins.2021.687832,The input-section sweep was validated on EPFL.
+11,benchmark_test,Lucchi,Luo et al. [3],"HED-Net, 7 sections",94.5,89.7,84.9,Hierarchical Encoder-Decoder With Soft Label-Decomposition for Mitochondria Segmentation in EM Images,2021,https://doi.org/10.3389/fnins.2021.687832,The input-section sweep was validated on EPFL.
+12,benchmark_test,Lucchi,This study,Residual U-Net (k = 0),93.34,87.51,84.48,,,,Reference observation Rd6f6de75ecef44.
+13,benchmark_test,Lucchi,This study,Residual U-Net (k = 1),93.40,87.63,85.05,,,,Reference observation R49edc59e5c5878.
+14,benchmark_test,Lucchi,This study,Residual U-Net (k = 2),93.40,87.63,85.17,,,,Reference observation R6227fd40f7d10a.
+15,benchmark_test,Lucchi,This study,Residual U-Net (k = 3),93.67,88.09,85.35,,,,Reference observation R3aceea4f3c13eb.
+16,benchmark_test,Lucchi++,Casser et al. [5],2D U-Net,,88.8,,Fast Mitochondria Detection for Connectomics,2020,https://proceedings.mlr.press/v121/casser20a.html,
+17,benchmark_test,Lucchi++,Casser et al. [5],2D U-Net with Z-filtering,,90.0,,Fast Mitochondria Detection for Connectomics,2020,https://proceedings.mlr.press/v121/casser20a.html,
+18,benchmark_test,Lucchi++,Franco-Barranco et al. [9],2D Residual U-Net,,90.4 (90.8),,Stable Deep Neural Network Architectures for Mitochondria Segmentation on Electron Microscopy Volumes,2022,https://doi.org/10.1007/s12021-021-09556-1,IoU in parentheses uses the paper’s post-processing.
+19,benchmark_test,Lucchi++,Franco-Barranco et al. [9],3D Residual U-Net,,91.9 (92.6),,Stable Deep Neural Network Architectures for Mitochondria Segmentation on Electron Microscopy Volumes,2022,https://doi.org/10.1007/s12021-021-09556-1,IoU in parentheses uses the paper’s post-processing.
+20,benchmark_test,Lucchi++,This study,Residual U-Net (k = 0),94.16,88.96,85.63,,,,Reference observation R96a135d988763b.
+21,benchmark_test,Lucchi++,This study,Residual U-Net (k = 3),94.84,90.18,88.09,,,,Reference observation R58d4f17d403231.
+22,benchmark_test,Kasthuri++,Casser et al. [5],2D U-Net,,84.5,,Fast Mitochondria Detection for Connectomics,2020,https://proceedings.mlr.press/v121/casser20a.html,
+23,benchmark_test,Kasthuri++,Casser et al. [5],2D U-Net with Z-filtering,,84.6,,Fast Mitochondria Detection for Connectomics,2020,https://proceedings.mlr.press/v121/casser20a.html,
+24,benchmark_test,Kasthuri++,Franco-Barranco et al. [9],2D Residual U-Net,,90.6 (90.8),,Stable Deep Neural Network Architectures for Mitochondria Segmentation on Electron Microscopy Volumes,2022,https://doi.org/10.1007/s12021-021-09556-1,IoU in parentheses uses the paper’s post-processing.
+25,benchmark_test,Kasthuri++,Franco-Barranco et al. [9],3D Residual U-Net,,93.3 (93.4),,Stable Deep Neural Network Architectures for Mitochondria Segmentation on Electron Microscopy Volumes,2022,https://doi.org/10.1007/s12021-021-09556-1,IoU in parentheses uses the paper’s post-processing.
+26,benchmark_test,Kasthuri++,Luo et al. [3],"HED-Net, 1 section",95.9,92.2,85.1,Hierarchical Encoder-Decoder With Soft Label-Decomposition for Mitochondria Segmentation in EM Images,2021,https://doi.org/10.3389/fnins.2021.687832,
+27,benchmark_test,Kasthuri++,Luo et al. [3],"HED-Net, 5 sections",96.1,92.6,86.6,Hierarchical Encoder-Decoder With Soft Label-Decomposition for Mitochondria Segmentation in EM Images,2021,https://doi.org/10.3389/fnins.2021.687832,
+28,benchmark_test,Kasthuri++,This study,Residual U-Net (k = 0),95.67,91.69,85.91,,,,Reference observation Rd86b29bbc2546e.
+29,benchmark_test,Kasthuri++,This study,Residual U-Net (k = 3),95.56,91.50,86.33,,,,Reference observation R6ad662906d2679.
+31,transfer,EPFL / Lucchi → MitoEM-R,Matskevych et al. [6],U-Net,73.8 (F1),,,From Shallow to Deep: Exploiting Feature-Based Classifiers for Domain Adaptation in Semantic Segmentation,2022,https://doi.org/10.3389/fcomp.2022.805166,F1 as reported. The evaluation split differs from this study’s released MitoEM validation split.
+32,transfer,EPFL / Lucchi → MitoEM-R,This study,"Residual U-Net, k = 0",77.74,63.59,,,,,Reference observation Re702ecd179f2a2.
+33,transfer,EPFL / Lucchi → MitoEM-R,This study,"Residual U-Net, k = 3",68.87,52.52,,,,,Reference observation Rebecda76891366.
+34,transfer,EPFL / Lucchi → MitoEM-H,Matskevych et al. [6],U-Net,59.1 (F1),,,From Shallow to Deep: Exploiting Feature-Based Classifiers for Domain Adaptation in Semantic Segmentation,2022,https://doi.org/10.3389/fcomp.2022.805166,F1 as reported. The evaluation split differs from this study’s released MitoEM validation split.
+35,transfer,EPFL / Lucchi → MitoEM-H,This study,"Residual U-Net, k = 0",65.54,48.75,,,,,Reference observation Rccb5de51b5aede.
+36,transfer,EPFL / Lucchi → MitoEM-H,This study,"Residual U-Net, k = 3",59.59,42.44,,,,,Reference observation Rca6163734b6e7e.

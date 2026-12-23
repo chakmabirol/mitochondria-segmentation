@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this software using the metadata below after the placeholders are confirmed."
+type: software
+title: "Effect of Neighboring Sections on Mitochondrial Segmentation in Volume Electron Microscopy"
+version: 0.1.0
+authors:
+  - family-names: "[Family name]"
+    given-names: "[Given names]"
+    affiliation: "[Affiliation]"
+# Replace the author fields and add the repository URL and DOI when confirmed.
